@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
+import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../learn/learn_screen.dart' show levelColor;
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
@@ -36,10 +37,16 @@ class GrammarLessonScreen extends StatefulWidget {
 class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   late final _quiz = buildGrammarQuiz(widget.lesson, widget.levelPoints, widget.random ?? math.Random());
   var _step = 0; // cards, then questions, then the result
-  int? _picked;
-  var _placed = <int>[]; // order: option indices in the order tapped
-  bool? _orderRight;
+  // Per step, so going back shows an answered question locked as it was.
+  final _picks = <int, int>{};
+  final _placedAt = <int, List<int>>{}; // order: option indices in the order tapped
+  final _orderRightAt = <int, bool>{};
   var _correct = 0;
+
+  int? get _picked => _picks[_step];
+  List<int> get _placed => _placedAt[_step] ?? const [];
+  set _placed(List<int> v) => _placedAt[_step] = v;
+  bool? get _orderRight => _orderRightAt[_step];
 
   int get _cards => widget.lesson.points.length;
   bool get _done => _step == _cards + _quiz.length;
@@ -56,7 +63,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   }
 
   void _pick(int i) => setState(() {
-    _picked = i;
+    _picks[_step] = i;
     if (i == _question!.answer) _correct++;
   });
 
@@ -64,7 +71,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
     final q = _question!;
     final right = orderIsRight(q, [for (final i in _placed) q.options[i]]);
     setState(() {
-      _orderRight = right;
+      _orderRightAt[_step] = right;
       if (right) _correct++;
     });
   }
@@ -74,13 +81,10 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
       Navigator.of(context).pop(_score);
       return;
     }
-    setState(() {
-      _step++;
-      _picked = null;
-      _placed = [];
-      _orderRight = null;
-    });
+    setState(() => _step++);
   }
+
+  void _back() => setState(() => _step--);
 
   @override
   Widget build(BuildContext context) {
@@ -161,18 +165,25 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Pressable(
-                  child: FilledButton(
-                    onPressed: withHaptic(onPressed),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: color,
-                      foregroundColor: Colors.white,
-                      minimumSize: const Size.fromHeight(54),
-                      shape: const StadiumBorder(),
-                      textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                child: Row(
+                  children: [
+                    if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
+                    Expanded(
+                      child: Pressable(
+                        child: FilledButton(
+                          onPressed: withHaptic(onPressed),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size.fromHeight(54),
+                            shape: const StadiumBorder(),
+                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                          ),
+                          child: Text(label),
+                        ),
+                      ),
                     ),
-                    child: Text(label),
-                  ),
+                  ],
                 ),
               ),
             ],

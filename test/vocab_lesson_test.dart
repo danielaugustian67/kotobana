@@ -86,6 +86,38 @@ void main() {
     expect(popped, [1 / 3]);
   });
 
+  testWidgets('Previous goes back a card or question; an answered question stays locked', (tester) async {
+    final popped = await open(tester, speak: (_) async {});
+    expect(find.byTooltip('Previous'), findsNothing, reason: 'nothing before the first card');
+    await tapAndSettle(tester, find.text('Next'));
+    await tapAndSettle(tester, find.byTooltip('Previous'));
+    expect(find.text('語0'), findsOneWidget);
+    for (final label in ['Next', 'Next', 'Start quiz']) {
+      await tapAndSettle(tester, find.text(label));
+    }
+
+    final quiz = buildQuiz(lesson, level, math.Random(1));
+    final q0 = quiz.first;
+    await tapAndSettle(tester, find.text(q0.options[(q0.answer + 1) % 4])); // wrong
+    await tapAndSettle(tester, find.text('Next'));
+    expect(find.text('Next'), findsOneWidget);
+    expect(tester.widget<FilledButton>(find.byType(FilledButton)).onPressed, isNull, reason: 'q1 not answered yet');
+    await tapAndSettle(tester, find.byTooltip('Previous'));
+    expect(find.byKey(const ValueKey('answer-wrong')), findsOneWidget, reason: 'the pick is still shown');
+    await tapAndSettle(tester, find.text(q0.options[q0.answer])); // locked: no second try
+    expect(find.byKey(const ValueKey('answer-wrong')), findsOneWidget);
+
+    await tapAndSettle(tester, find.text('Next'));
+    for (final (i, q) in quiz.indexed.skip(1)) {
+      await tapAndSettle(tester, find.text(q.options[q.answer]));
+      await tapAndSettle(tester, find.text(i == quiz.length - 1 ? 'See result' : 'Next'));
+    }
+    expect(find.text('2/3'), findsOneWidget);
+    expect(find.byTooltip('Previous'), findsNothing, reason: 'the result is final');
+    await tapAndSettle(tester, find.text('Done'));
+    expect(popped, [2 / 3]);
+  });
+
   Future<void> finishQuiz(WidgetTester tester) async {
     for (var i = 0; i < 2; i++) {
       await tapAndSettle(tester, find.text('Next'));

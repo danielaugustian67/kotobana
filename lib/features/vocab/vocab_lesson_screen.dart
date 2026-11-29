@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
+import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../learn/learn_screen.dart' show levelColor;
 import '../review/forget_toggle.dart';
@@ -53,9 +54,11 @@ class VocabLessonScreen extends StatefulWidget {
 class _VocabLessonScreenState extends State<VocabLessonScreen> {
   late final _quiz = buildQuiz(widget.lesson, widget.levelWords, widget.random ?? math.Random());
   var _step = 0; // cards, then questions, then the result
-  int? _picked;
+  final _picks = <int, int>{}; // step → option picked; kept so going back shows it locked
   var _correct = 0;
   var _audioFailed = false;
+
+  int? get _picked => _picks[_step];
 
   int get _cards => widget.lesson.words.length;
   bool get _done => _step == _cards + _quiz.length;
@@ -93,7 +96,7 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
   void _pick(int i) {
     final q = _question!;
     setState(() {
-      _picked = i;
+      _picks[_step] = i;
       if (i == q.answer) _correct++;
     });
     if (i != q.answer) widget.forgotten?.mark(q.word);
@@ -104,10 +107,12 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
       Navigator.of(context).pop(_score);
       return;
     }
-    setState(() {
-      _step++;
-      _picked = null;
-    });
+    setState(() => _step++);
+    _autoplay();
+  }
+
+  void _back() {
+    setState(() => _step--);
     _autoplay();
   }
 
@@ -188,18 +193,25 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Pressable(
-                  child: FilledButton(
-                    onPressed: q != null && _picked == null ? null : withHaptic(_next),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: color,
-                      foregroundColor: Colors.white,
-                      minimumSize: const Size.fromHeight(54),
-                      shape: const StadiumBorder(),
-                      textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                child: Row(
+                  children: [
+                    if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
+                    Expanded(
+                      child: Pressable(
+                        child: FilledButton(
+                          onPressed: q != null && _picked == null ? null : withHaptic(_next),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size.fromHeight(54),
+                            shape: const StadiumBorder(),
+                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                          ),
+                          child: Text(label),
+                        ),
+                      ),
                     ),
-                    child: Text(label),
-                  ),
+                  ],
                 ),
               ),
             ],

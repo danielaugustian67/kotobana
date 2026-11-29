@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
+import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../grammar/grammar_lesson_screen.dart' show AnswerTile, LessonComplete;
 import '../review/forget_toggle.dart';
@@ -75,8 +76,10 @@ class GoalCheckScreen extends StatefulWidget {
 class _GoalCheckScreenState extends State<GoalCheckScreen> {
   List<CheckQuestion> get _quiz => widget.questions;
   var _step = 0;
-  int? _picked;
+  final _picks = <int, int>{}; // step → option picked; kept so going back shows it locked
   var _correct = 0;
+
+  int? get _picked => _picks[_step];
 
   bool get _done => _step == _quiz.length;
   double get _score => _quiz.isEmpty ? 1 : _correct / _quiz.length;
@@ -101,7 +104,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
     final q = _quiz[_step];
     final right = i == q.answer;
     setState(() {
-      _picked = i;
+      _picks[_step] = i;
       if (right) _correct++;
     });
     if ((widget.forgotten, q.word) case (final forgotten?, final word?)) {
@@ -122,10 +125,12 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
       Navigator.of(context).pop(_score);
       return;
     }
-    setState(() {
-      _step++;
-      _picked = null;
-    });
+    setState(() => _step++);
+    _play();
+  }
+
+  void _back() {
+    setState(() => _step--);
     _play();
   }
 
@@ -166,18 +171,25 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
               Expanded(child: _done ? _result(color) : _question(_quiz[_step], color)),
               Padding(
                 padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Pressable(
-                  child: FilledButton(
-                    onPressed: withHaptic(_done || _picked != null ? _next : null),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: color,
-                      foregroundColor: Colors.white,
-                      minimumSize: const Size.fromHeight(54),
-                      shape: const StadiumBorder(),
-                      textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                child: Row(
+                  children: [
+                    if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
+                    Expanded(
+                      child: Pressable(
+                        child: FilledButton(
+                          onPressed: withHaptic(_done || _picked != null ? _next : null),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size.fromHeight(54),
+                            shape: const StadiumBorder(),
+                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                          ),
+                          child: Text(label),
+                        ),
+                      ),
                     ),
-                    child: Text(label),
-                  ),
+                  ],
                 ),
               ),
             ],
