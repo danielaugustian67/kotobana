@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "gym-notice",
+  "type": "notice",
+  "title": "スポーツセンターからの お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{来月|らいげつ}から {新|あたら}しい ヨガの クラスが {始|はじ}まります。",
+    "romaji": "raigetsu kara atarashii yoga no kurasu ga hajimarimasu",
+    "en": "A new yoga class starts next month."
+   },
+   {
+    "ja": "{毎週|まいしゅう} {水曜日|すいようび}の {夜|よる} {七時|しちじ}から {八時|はちじ}までです。",
+    "romaji": "maishuu suiyoubi no yoru shichiji kara hachiji made desu",
+    "en": "It is every Wednesday evening from seven to eight."
+   },
+   {
+    "ja": "{初|はじ}めての {人|ひと}でも {参加|さんか}できます。",
+    "romaji": "hajimete no hito demo sanka dekimasu",
+    "en": "Even first-timers can join."
+   },
+   {
+    "ja": "{参加|さんか}したい {人|ひと}は {受付|うけつけ}で {名前|なまえ}を {書|か}いて ください。",
+    "romaji": "sanka shitai hito wa uketsuke de namae o kaite kudasai",
+    "en": "If you want to join, please write your name at the front desk."
+   },
+   {
+    "ja": "タオルと {水|みず}を {持|も}って {来|き}て ください。",
+    "romaji": "taoru to mizu o motte kite kudasai",
+    "en": "Please bring a towel and water."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the yoga class?",
+    "options": [
+     "Wednesday evenings",
+     "Wednesday mornings",
+     "Every evening",
+     "Weekends"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Who can join?",
+    "options": [
+     "Anyone, even beginners",
+     "Only members with experience",
+     "Only teachers",
+     "Only children"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What should you do to join?",
+    "options": [
+     "Write your name at the front desk",
+     "Call the center",
+     "Send an email",
+     "Just come on the day"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "late-message",
+  "type": "message",
+  "title": "{田中|たなか}さんへ",
+  "sentences": [
+   {
+    "ja": "すみません、 {電車|でんしゃ}が {止|と}まって しまったので、 {少|すこ}し {遅|おく}れます。",
+    "romaji": "sumimasen, densha ga tomatte shimatta node, sukoshi okuremasu",
+    "en": "Sorry, the train has stopped, so I'll be a little late."
+   },
+   {
+    "ja": "{三十分|さんじゅっぷん}ぐらいで {着|つ}くと {思|おも}います。",
+    "romaji": "sanjuppun gurai de tsuku to omoimasu",
+    "en": "I think I will arrive in about thirty minutes."
+   },
+   {
+    "ja": "{先|さき}に {店|みせ}に {入|はい}って {待|ま}って いて ください。",
+    "romaji": "saki ni mise ni haitte matte ite kudasai",
+    "en": "Please go into the shop first and wait."
+   },
+   {
+    "ja": "{本当|ほんとう}に ごめんなさい。 {山田|やまだ}",
+    "romaji": "hontou ni gomen'nasai yamada",
+    "en": "I am really sorry. Yamada"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why will Yamada be late?",
+    "options": [
+     "The train stopped",
+     "They overslept",
+     "They got lost",
+     "They forgot the time"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "About how late will Yamada be?",
+    "options": [
+     "Thirty minutes",
+     "Three minutes",
+     "One hour",
+     "Three hours"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What does Yamada ask Tanaka to do?",
+    "options": [
+     "Go into the shop and wait",
+     "Go home",
+     "Come to the station",
+     "Call back"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "lost-umbrella",
+  "type": "story",
+  "title": "{忘|わす}れた {傘|かさ}",
+  "sentences": [
+   {
+    "ja": "きのうは {朝|あさ}から {雨|あめ}が {降|ふ}って いました。",
+    "romaji": "kinou wa asa kara ame ga futte imashita",
+    "en": "Yesterday it was raining from the morning."
+   },
+   {
+    "ja": "{私|わたし}は {傘|かさ}を {持|も}って {会社|かいしゃ}へ {行|い}きました。",
+    "romaji": "watashi wa kasa o motte kaisha e ikimashita",
+    "en": "I took an umbrella and went to work."
+   },
+   {
+    "ja": "でも、 {帰|かえ}りの {電車|でんしゃ}に {傘|かさ}を {忘|わす}れて しまいました。",
+    "romaji": "demo, kaeri no densha ni kasa o wasurete shimaimashita",
+    "en": "But I left my umbrella on the train home."
+   },
+   {
+    "ja": "{駅|えき}の {人|ひと}に {聞|き}いたら、 {次|つぎ}の {駅|えき}に ありました。",
+    "romaji": "eki no hito ni kiitara, tsugi no eki ni arimashita",
+    "en": "When I asked the station staff, it was at the next station."
+   },
+   {
+    "ja": "{親切|しんせつ}な {人|ひと}が {届|とど}けて くれたそうです。",
+    "romaji": "shinsetsu na hito ga todokete kuretasou desu",
+    "en": "Apparently a kind person had handed it in."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where did the writer leave the umbrella?",
+    "options": [
+     "On the train home",
+     "At the office",
+     "In a shop",
+     "At home"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Where was the umbrella found?",
+    "options": [
+     "At the next station",
+     "At the office",
+     "On the same train",
+     "At the police box"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "How did the umbrella get there?",
+    "options": [
+     "A kind person handed it in",
+     "The writer forgot it there",
+     "The staff took it",
+     "A friend brought it"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-curry",
+  "type": "notice",
+  "title": "かんたん カレーの {作|つく}り{方|かた}",
+  "sentences": [
+   {
+    "ja": "まず、 {野菜|やさい}と {肉|にく}を {小|ちい}さく {切|き}って おきます。",
+    "romaji": "mazu, yasai to niku o chiisaku kitte okimasu",
+    "en": "First, cut the vegetables and meat into small pieces."
+   },
+   {
+    "ja": "{次|つぎ}に、 {鍋|なべ}で {肉|にく}を {焼|や}いてから、 {野菜|やさい}を {入|い}れます。",
+    "romaji": "tsugi ni, nabe de niku o yaite kara, yasai o iremasu",
+    "en": "Next, cook the meat in a pot, then add the vegetables."
+   },
+   {
+    "ja": "{水|みず}を {入|い}れて {二十分|にじゅっぷん} {煮|に}ます。",
+    "romaji": "mizu o irete nijuppun nimasu",
+    "en": "Add water and simmer for twenty minutes."
+   },
+   {
+    "ja": "{最後|さいご}に カレーの {素|もと}を {入|い}れたら、 できあがりです。",
+    "romaji": "saigo ni karee no moto o iretara, dekiagari desu",
+    "en": "Finally, add the curry roux and it is done."
+   },
+   {
+    "ja": "{辛|から}いのが {苦手|にがて}な {人|ひと}は {牛乳|ぎゅうにゅう}を {少|すこ}し {入|い}れると いいですよ。",
+    "romaji": "karai no ga nigate na hito wa gyuunyuu o sukoshi ireru to ii desu yo",
+    "en": "If you don't like spicy food, adding a little milk helps."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What do you do first?",
+    "options": [
+     "Cut the vegetables and meat",
+     "Boil water",
+     "Add the curry roux",
+     "Cook the meat"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How long do you simmer it?",
+    "options": [
+     "Twenty minutes",
+     "Two minutes",
+     "Two hours",
+     "Ten minutes"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What helps people who dislike spicy food?",
+    "options": [
+     "Adding a little milk",
+     "Adding more water",
+     "Adding sugar",
+     "Cooking it longer"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "new-job",
+  "type": "story",
+  "title": "{新|あたら}しい アルバイト",
+  "sentences": [
+   {
+    "ja": "{先月|せんげつ}から {駅前|えきまえ}の パン{屋|や}で アルバイトを して います。",
+    "romaji": "sengetsu kara ekimae no panya de arubaito o shite imasu",
+    "en": "Since last month I have been working part-time at the bakery in front of the station."
+   },
+   {
+    "ja": "{朝|あさ} {早|はや}く {起|お}きなければ ならないので、 {最初|さいしょ}は {大変|たいへん}でした。",
+    "romaji": "asa hayaku okinakereba naranai node, saisho wa taihen deshita",
+    "en": "I have to get up early, so at first it was hard."
+   },
+   {
+    "ja": "でも、 {店長|てんちょう}が いろいろ {教|おし}えて くれました。",
+    "romaji": "demo, tenchou ga iroiro oshiete kuremashita",
+    "en": "But the manager taught me many things."
+   },
+   {
+    "ja": "{今|いま}では パンを {焼|や}く ことも できるように なりました。",
+    "romaji": "ima dewa pan o yaku koto mo dekiru you ni narimashita",
+    "en": "Now I can even bake bread."
+   },
+   {
+    "ja": "{将来|しょうらい}は {自分|じぶん}の {店|みせ}を {持|も}つ つもりです。",
+    "romaji": "shourai wa jibun no mise o motsu tsumori desu",
+    "en": "In the future I plan to have my own shop."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where does the writer work?",
+    "options": [
+     "At a bakery by the station",
+     "At a supermarket",
+     "At a station",
+     "At a restaurant"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "Why was it hard at first?",
+    "options": [
+     "They had to get up early",
+     "The manager was strict",
+     "The work was dangerous",
+     "The pay was low"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What is the writer's plan for the future?",
+    "options": [
+     "To have their own shop",
+     "To become a manager",
+     "To quit the job",
+     "To study abroad"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "apartment-rules",
+  "type": "notice",
+  "title": "ごみの {出|だ}し{方|かた}",
+  "sentences": [
+   {
+    "ja": "{燃|も}える ごみは {月曜日|げつようび}と {木曜日|もくようび}に {出|だ}して ください。",
+    "romaji": "moeru gomi wa getsuyoubi to mokuyoubi ni dashite kudasai",
+    "en": "Put out burnable trash on Mondays and Thursdays."
+   },
+   {
+    "ja": "{缶|かん}と びんは {水曜日|すいようび}です。",
+    "romaji": "kan to bin wa suiyoubi desu",
+    "en": "Cans and bottles go out on Wednesdays."
+   },
+   {
+    "ja": "{朝|あさ} {八時|はちじ}までに {出|だ}して ください。",
+    "romaji": "asa hachiji made ni dashite kudasai",
+    "en": "Please put it out by 8 a.m."
+   },
+   {
+    "ja": "{前|まえ}の {日|ひ}の {夜|よる}に {出|だ}しては いけません。",
+    "romaji": "mae no hi no yoru ni dashite wa ikemasen",
+    "en": "You must not put it out the night before."
+   },
+   {
+    "ja": "カラスに ごみを {食|た}べられて しまうからです。",
+    "romaji": "karasu ni gomi o taberarete shimau kara desu",
+    "en": "This is because crows eat the trash."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When do cans and bottles go out?",
+    "options": [
+     "Wednesday",
+     "Monday",
+     "Thursday",
+     "Every day"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "By what time must trash be put out?",
+    "options": [
+     "8 a.m.",
+     "8 p.m.",
+     "Noon",
+     "Midnight"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Why can't you put trash out the night before?",
+    "options": [
+     "Crows eat it",
+     "It is too noisy",
+     "The truck comes at night",
+     "It smells"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "birthday-present",
+  "type": "story",
+  "title": "{父|ちち}の {誕生日|たんじょうび}",
+  "sentences": [
+   {
+    "ja": "{来週|らいしゅう}は {父|ちち}の {誕生日|たんじょうび}です。",
+    "romaji": "raishuu wa chichi no tanjoubi desu",
+    "en": "Next week is my father's birthday."
+   },
+   {
+    "ja": "{姉|あね}と {一緒|いっしょ}に プレゼントを {選|えら}びに {行|い}きました。",
+    "romaji": "ane to issho ni purezento o erabi ni ikimashita",
+    "en": "I went with my older sister to choose a present."
+   },
+   {
+    "ja": "{父|ちち}は {料理|りょうり}が {好|す}きなので、 {新|あたら}しい {包丁|ほうちょう}を {買|か}う ことに しました。",
+    "romaji": "chichi wa ryouri ga suki na node, atarashii houchou o kau koto ni shimashita",
+    "en": "My father likes cooking, so we decided to buy a new kitchen knife."
+   },
+   {
+    "ja": "{少|すこ}し {高|たか}かったですが、 {二人|ふたり}で お{金|かね}を {出|だ}しました。",
+    "romaji": "sukoshi takakatta desu ga, futari de okane o dashimashita",
+    "en": "It was a bit expensive, but the two of us paid together."
+   },
+   {
+    "ja": "{父|ちち}が {喜|よろこ}んで くれると いいです。",
+    "romaji": "chichi ga yorokonde kureru to ii desu",
+    "en": "I hope my father will be happy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who went shopping with the writer?",
+    "options": [
+     "Their older sister",
+     "Their mother",
+     "Their father",
+     "A friend"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why did they choose a kitchen knife?",
+    "options": [
+     "Their father likes cooking",
+     "It was cheap",
+     "Their father asked for it",
+     "The old one broke"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How did they pay?",
+    "options": [
+     "They paid together",
+     "The sister paid",
+     "The writer paid alone",
+     "Their mother paid"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "clinic-hours",
+  "type": "sign",
+  "title": "やまもと クリニック",
+  "sentences": [
+   {
+    "ja": "{受付|うけつけ}{時間|じかん}：{午前|ごぜん}{九時|くじ}〜{十二時|じゅうにじ}、{午後|ごご}{三時|さんじ}〜{六時|ろくじ}",
+    "romaji": "uketsuke jikan: gozen kuji-juuniji, gogo sanji-rokuji",
+    "en": "Reception hours: 9 a.m. to 12 p.m., 3 p.m. to 6 p.m."
+   },
+   {
+    "ja": "{土曜日|どようび}は {午前|ごぜん}だけです。",
+    "romaji": "doyoubi wa gozen dake desu",
+    "en": "Saturdays are mornings only."
+   },
+   {
+    "ja": "{日曜日|にちようび}と {祝日|しゅくじつ}は {休|やす}みです。",
+    "romaji": "nichiyoubi to shukujitsu wa yasumi desu",
+    "en": "Closed on Sundays and public holidays."
+   },
+   {
+    "ja": "{初|はじ}めての {方|かた}は {保険証|ほけんしょう}を {見|み}せて ください。",
+    "romaji": "hajimete no kata wa hokenshou o misete kudasai",
+    "en": "First-time patients, please show your health insurance card."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the clinic open on Saturday?",
+    "options": [
+     "Only in the morning",
+     "All day",
+     "Only in the afternoon",
+     "It is closed"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "When is the clinic closed?",
+    "options": [
+     "Sundays and holidays",
+     "Saturdays",
+     "Mondays",
+     "Every afternoon"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What must first-time patients show?",
+    "options": [
+     "Their insurance card",
+     "Their passport",
+     "A letter",
+     "Their phone"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "trip-plan",
+  "type": "message",
+  "title": "{旅行|りょこう}の {相談|そうだん}",
+  "sentences": [
+   {
+    "ja": "{夏休|なつやす}みに みんなで {北海道|ほっかいどう}へ {行|い}こうと {思|おも}って います。",
+    "romaji": "natsuyasumi ni min'na de hokkaidou e ikou to omotte imasu",
+    "en": "I am thinking of everyone going to Hokkaido in the summer holidays."
+   },
+   {
+    "ja": "{飛行機|ひこうき}の {方|ほう}が {速|はや}いですが、 {船|ふね}の {方|ほう}が {安|やす}いそうです。",
+    "romaji": "hikouki no hou ga hayai desu ga, fune no hou ga yasuisou desu",
+    "en": "The plane is faster, but they say the ship is cheaper."
+   },
+   {
+    "ja": "どちらが いいか、 {意見|いけん}を {聞|き}かせて ください。",
+    "romaji": "dochira ga iika, iken o kikasete kudasai",
+    "en": "Please tell me which you think is better."
+   },
+   {
+    "ja": "{金曜日|きんようび}までに {返事|へんじ}を くれると {助|たす}かります。",
+    "romaji": "kin'youbi made ni henji o kureru to tasukarimasu",
+    "en": "It would help if you could reply by Friday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where are they planning to go?",
+    "options": [
+     "Hokkaido",
+     "Okinawa",
+     "Kyoto",
+     "Tokyo"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What is said about the ship?",
+    "options": [
+     "It is cheaper",
+     "It is faster",
+     "It is more comfortable",
+     "It is full"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "By when should people reply?",
+    "options": [
+     "By Friday",
+     "By Monday",
+     "Today",
+     "By the end of summer"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "rainy-season",
+  "type": "story",
+  "title": "つゆ",
+  "sentences": [
+   {
+    "ja": "{日本|にほん}には 「つゆ」という {雨|あめ}の {多|おお}い {季節|きせつ}が あります。",
+    "romaji": "nihon ni wa \"tsuyu\" to iu ame no ooi kisetsu ga arimasu",
+    "en": "Japan has a season with a lot of rain called \"tsuyu\"."
+   },
+   {
+    "ja": "だいたい {六月|ろくがつ}から {七月|しちがつ}まで {続|つづ}きます。",
+    "romaji": "daitai rokugatsu kara shichigatsu made tsuzukimasu",
+    "en": "It usually lasts from June to July."
+   },
+   {
+    "ja": "{毎日|まいにち} {雨|あめ}が {降|ふ}るので、 {洗濯物|せんたくもの}が なかなか {乾|かわ}きません。",
+    "romaji": "mainichi ame ga furu node, sentakumono ga nakanaka kawakimasen",
+    "en": "It rains every day, so laundry hardly dries."
+   },
+   {
+    "ja": "でも、 この {季節|きせつ}に きれいな あじさいの {花|はな}が {咲|さ}きます。",
+    "romaji": "demo, kono kisetsu ni kireina ajisai no hana ga sakimasu",
+    "en": "But beautiful hydrangea flowers bloom in this season."
+   },
+   {
+    "ja": "{雨|あめ}の {中|なか}で {見|み}る あじさいは とても {美|うつく}しいです。",
+    "romaji": "ame no naka de miru ajisai wa totemo utsukushii desu",
+    "en": "Hydrangeas seen in the rain are very beautiful."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is \"tsuyu\"?",
+    "options": [
+     "A season with a lot of rain",
+     "A summer festival",
+     "A kind of flower",
+     "A cold winter wind"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What is a problem during tsuyu?",
+    "options": [
+     "Laundry doesn't dry",
+     "Trains stop",
+     "Flowers die",
+     "It is very cold"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What blooms in this season?",
+    "options": [
+     "Hydrangeas",
+     "Cherry blossoms",
+     "Sunflowers",
+     "Roses"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "library-card",
+  "type": "notice",
+  "title": "{図書館|としょかん}カードを {作|つく}る {人|ひと}へ",
+  "sentences": [
+   {
+    "ja": "{市|し}に {住|す}んで いる {人|ひと}や、 {市|し}で {働|はたら}いて いる {人|ひと}は カードを {作|つく}れます。",
+    "romaji": "shi ni sunde iru hito ya, shi de hataraite iru hito wa kaado o tsukuremasu",
+    "en": "People who live or work in the city can make a card."
+   },
+   {
+    "ja": "{住所|じゅうしょ}が わかる ものを {持|も}って きて ください。",
+    "romaji": "juusho ga wakaru mono o motte kite kudasai",
+    "en": "Please bring something that shows your address."
+   },
+   {
+    "ja": "カードが あれば、 {本|ほん}を {十冊|じゅっさつ}まで {借|か}りられます。",
+    "romaji": "kaado ga areba, hon o jussatsu made kariraremasu",
+    "en": "With a card, you can borrow up to ten books."
+   },
+   {
+    "ja": "カードを なくしたら、 すぐに {連絡|れんらく}して ください。",
+    "romaji": "kaado o nakushitara, sugu ni renraku shite kudasai",
+    "en": "If you lose your card, please contact us right away."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who can make a card?",
+    "options": [
+     "People who live or work in the city",
+     "Only students",
+     "Anyone in Japan",
+     "Only children"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What should you bring?",
+    "options": [
+     "Something showing your address",
+     "A photo",
+     "Money",
+     "A book"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "How many books can you borrow?",
+    "options": [
+     "Up to ten",
+     "Up to two",
+     "Up to five",
+     "As many as you like"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "first-snow",
+  "type": "story",
+  "title": "はじめての {雪|ゆき}",
+  "sentences": [
+   {
+    "ja": "{私|わたし}は {南|みなみ}の {国|くに}から {来|き}たので、 {雪|ゆき}を {見|み}た ことが ありませんでした。",
+    "romaji": "watashi wa minami no kuni kara kita node, yuki o mita koto ga arimasen deshita",
+    "en": "I came from a southern country, so I had never seen snow."
+   },
+   {
+    "ja": "{去年|きょねん}の {冬|ふゆ}、 {朝|あさ} {起|お}きたら、 {外|そと}が {真|ま}っ{白|しろ}でした。",
+    "romaji": "kyonen no fuyu, asa okitara, soto ga masshiro deshita",
+    "en": "Last winter, when I woke up in the morning, it was all white outside."
+   },
+   {
+    "ja": "うれしくて、 すぐに {外|そと}へ {出|で}て {写真|しゃしん}を {撮|と}りました。",
+    "romaji": "ureshikute, sugu ni soto e dete shashin o torimashita",
+    "en": "I was so happy that I went outside right away and took photos."
+   },
+   {
+    "ja": "でも、 {寒|さむ}すぎて {十分|じゅっぷん}で {部屋|へや}に {戻|もど}って しまいました。",
+    "romaji": "demo, samusugite juppun de heya ni modotte shimaimashita",
+    "en": "But it was too cold, so I went back to my room after ten minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why had the writer never seen snow?",
+    "options": [
+     "They came from a southern country",
+     "They were too young",
+     "They always stayed inside",
+     "It never snows in Japan"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "When did the writer first see snow?",
+    "options": [
+     "Last winter, in the morning",
+     "Last spring",
+     "At night this year",
+     "On a trip to the mountains"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why did they go back to their room?",
+    "options": [
+     "It was too cold",
+     "Their camera broke",
+     "It started raining",
+     "A friend called"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "borrow-book",
+  "type": "message",
+  "title": "{本|ほん}を {貸|か}して くれて ありがとう",
+  "sentences": [
+   {
+    "ja": "{先週|せんしゅう} {貸|か}して くれた {本|ほん}、 {全部|ぜんぶ} {読|よ}みました。",
+    "romaji": "senshuu kashite kureta hon, zenbu yomimashita",
+    "en": "I read all of the book you lent me last week."
+   },
+   {
+    "ja": "{最後|さいご}が {意外|いがい}で、 びっくりしました。",
+    "romaji": "saigo ga igai de, bikkurishimashita",
+    "en": "The ending was unexpected and surprised me."
+   },
+   {
+    "ja": "{明日|あした}、 {学校|がっこう}で {返|かえ}しますね。",
+    "romaji": "ashita, gakkou de kaeshimasu ne",
+    "en": "I will give it back tomorrow at school."
+   },
+   {
+    "ja": "{同|おな}じ {作家|さっか}の ほかの {本|ほん}も あったら、 また {貸|か}して ほしいです。",
+    "romaji": "onaji sakka no hoka no hon mo attara, mata kashite hoshii desu",
+    "en": "If you have other books by the same writer, I would like to borrow them too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did the writer think of the ending?",
+    "options": [
+     "It was surprising",
+     "It was boring",
+     "It was sad",
+     "It was too long"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "When will they return the book?",
+    "options": [
+     "Tomorrow at school",
+     "Today",
+     "Next week",
+     "By mail"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What else do they want?",
+    "options": [
+     "Other books by the same writer",
+     "A different kind of book",
+     "A movie of the book",
+     "Nothing else"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "festival",
+  "type": "notice",
+  "title": "さくら{町|まち} {夏|なつ}まつり",
+  "sentences": [
+   {
+    "ja": "{八月|はちがつ} {十日|とおか}に さくら{公園|こうえん}で {夏|なつ}まつりを {行|おこな}います。",
+    "romaji": "hachigatsu tooka ni sakurakouen de natsumatsuri o okonaimasu",
+    "en": "A summer festival will be held in Sakura Park on August 10."
+   },
+   {
+    "ja": "{夕方|ゆうがた} {五時|ごじ}から {踊|おど}りや {屋台|やたい}が {楽|たの}しめます。",
+    "romaji": "yuugata goji kara odori ya yatai ga tanoshimemasu",
+    "en": "From 5 p.m. you can enjoy dancing and food stalls."
+   },
+   {
+    "ja": "{夜|よる} {八時|はちじ}には {花火|はなび}が {上|あ}がります。",
+    "romaji": "yoru hachiji ni wa hanabi ga agarimasu",
+    "en": "Fireworks go up at 8 p.m."
+   },
+   {
+    "ja": "{雨|あめ}が {降|ふ}ったら、 {次|つぎ}の {日|ひ}に {変|か}わります。",
+    "romaji": "ame ga futtara, tsugi no hi ni kawarimasu",
+    "en": "If it rains, it will move to the next day."
+   },
+   {
+    "ja": "{車|くるま}を {止|と}める ところは ないので、 {歩|ある}いて {来|き}て ください。",
+    "romaji": "kuruma o tomeru tokoro wa nai node, aruite kite kudasai",
+    "en": "There is no parking, so please come on foot."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What happens at 8 p.m.?",
+    "options": [
+     "Fireworks",
+     "Dancing starts",
+     "The stalls open",
+     "The festival ends"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What happens if it rains?",
+    "options": [
+     "It moves to the next day",
+     "It is cancelled",
+     "It moves indoors",
+     "It starts later"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "How should people come?",
+    "options": [
+     "On foot",
+     "By car",
+     "By bus",
+     "By bicycle"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "cooking-class",
+  "type": "story",
+  "title": "{料理|りょうり}{教室|きょうしつ}",
+  "sentences": [
+   {
+    "ja": "{先週|せんしゅう}から {料理|りょうり}{教室|きょうしつ}に {通|かよ}い{始|はじ}めました。",
+    "romaji": "senshuu kara ryouri kyoushitsu ni kayoihajimemashita",
+    "en": "Last week I started going to a cooking class."
+   },
+   {
+    "ja": "{一人|ひとり}で {住|す}んで いるので、 {自分|じぶん}で {作|つく}れるように なりたかったからです。",
+    "romaji": "hitori de sunde iru node, jibun de tsukureru you ni naritakatta kara desu",
+    "en": "I live alone, so I wanted to be able to cook for myself."
+   },
+   {
+    "ja": "{先生|せんせい}は {話|はな}しながら {上手|じょうず}に {料理|りょうり}を {作|つく}ります。",
+    "romaji": "sensei wa hanashinagara jouzu ni ryouri o tsukurimasu",
+    "en": "The teacher cooks skillfully while talking."
+   },
+   {
+    "ja": "{私|わたし}は {先生|せんせい}の ように うまく できませんが、 {楽|たの}しいです。",
+    "romaji": "watashi wa sensei no you ni umaku dekimasen ga, tanoshii desu",
+    "en": "I can't do it as well as the teacher, but it is fun."
+   },
+   {
+    "ja": "{今度|こんど}、 {友達|ともだち}に {作|つく}って あげたいです。",
+    "romaji": "kondo, tomodachi ni tsukutte agetai desu",
+    "en": "Next time I want to cook for my friends."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did the writer start the class?",
+    "options": [
+     "They live alone and want to cook",
+     "Their friend asked them",
+     "They want to be a chef",
+     "It was free"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What does the teacher do while cooking?",
+    "options": [
+     "Talks",
+     "Sings",
+     "Writes notes",
+     "Takes photos"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What does the writer want to do next?",
+    "options": [
+     "Cook for friends",
+     "Open a restaurant",
+     "Quit the class",
+     "Teach the class"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "phone-lost",
+  "type": "story",
+  "title": "なくした スマホ",
+  "sentences": [
+   {
+    "ja": "きのう、 {買|か}い{物|もの}を して いる {間|あいだ}に スマホを なくして しまいました。",
+    "romaji": "kinou, kaimono o shite iru aida ni sumaho o nakushite shimaimashita",
+    "en": "Yesterday I lost my smartphone while I was shopping."
+   },
+   {
+    "ja": "{店|みせ}の {中|なか}を {探|さが}しましたが、 {見|み}つかりませんでした。",
+    "romaji": "mise no naka o sagashimashita ga, mitsukarimasen deshita",
+    "en": "I searched inside the shop but couldn't find it."
+   },
+   {
+    "ja": "{家|いえ}に {帰|かえ}ってから、 {店|みせ}から {電話|でんわ}が ありました。",
+    "romaji": "ie ni kaette kara, mise kara denwa ga arimashita",
+    "en": "After I got home, the shop called me."
+   },
+   {
+    "ja": "トイレの {前|まえ}に {落|お}ちて いたそうです。",
+    "romaji": "toire no mae ni ochite itasou desu",
+    "en": "Apparently it had been dropped in front of the toilets."
+   },
+   {
+    "ja": "{次|つぎ}からは もっと {気|き}を つけようと {思|おも}います。",
+    "romaji": "tsugi kara wa motto ki o tsukeyou to omoimasu",
+    "en": "From now on I will be more careful."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did the writer lose the phone?",
+    "options": [
+     "While shopping",
+     "On the train",
+     "At school",
+     "At home"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How did they learn where it was?",
+    "options": [
+     "The shop called them",
+     "They found it themselves",
+     "A friend told them",
+     "The police called"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Where was the phone?",
+    "options": [
+     "In front of the toilets",
+     "At the cash register",
+     "In their bag",
+     "Outside the shop"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "bus-change",
+  "type": "notice",
+  "title": "バスの {時間|じかん}が {変|か}わります",
+  "sentences": [
+   {
+    "ja": "{四月|しがつ} {一日|ついたち}から {駅|えき}{行|い}きの バスの {時間|じかん}が {変|か}わります。",
+    "romaji": "shigatsu tsuitachi kara eki iki no basu no jikan ga kawarimasu",
+    "en": "From April 1, the times of buses to the station will change."
+   },
+   {
+    "ja": "{朝|あさ}の バスは {今|いま}より {多|おお}く なります。",
+    "romaji": "asa no basu wa ima yori ooku narimasu",
+    "en": "There will be more morning buses than now."
+   },
+   {
+    "ja": "しかし、 {夜|よる} {十時|じゅうじ}より {後|あと}の バスは なく なります。",
+    "romaji": "shikashi, yoru juuji yori ato no basu wa naku narimasu",
+    "en": "However, there will be no buses after 10 p.m."
+   },
+   {
+    "ja": "{新|あたら}しい {時間|じかん}{表|ひょう}は ホームページで {見|み}られます。",
+    "romaji": "atarashii jikan hyou wa hoomupeeji de miraremasu",
+    "en": "You can see the new timetable on the website."
+   }
+  ],
+  "questions": [
+   {
+    "q": "From when do the times change?",
+    "options": [
+     "April 1",
+     "March 1",
+     "April 10",
+     "May 1"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What happens to the morning buses?",
+    "options": [
+     "There will be more",
+     "There will be fewer",
+     "They stop",
+     "They become cheaper"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What happens after 10 p.m.?",
+    "options": [
+     "There are no buses",
+     "Buses become more frequent",
+     "Buses are free",
+     "Nothing changes"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "hospital-visit",
+  "type": "message",
+  "title": "お{見舞|みま}い",
+  "sentences": [
+   {
+    "ja": "{佐藤|さとう}さん、 {入院|にゅういん}したと {聞|き}いて、 びっくりしました。",
+    "romaji": "satou-san, nyuuin shita to kiite, bikkurishimashita",
+    "en": "Sato, I was surprised to hear you were in hospital."
+   },
+   {
+    "ja": "{具合|ぐあい}は どうですか。",
+    "romaji": "guai wa dou desu ka",
+    "en": "How are you feeling?"
+   },
+   {
+    "ja": "{日曜日|にちようび}に {会社|かいしゃ}の みんなで お{見舞|みま}いに {行|い}こうと {思|おも}います。",
+    "romaji": "nichiyoubi ni kaisha no min'na de omimai ni ikou to omoimasu",
+    "en": "I think everyone from the office will visit you on Sunday."
+   },
+   {
+    "ja": "{何|なに}か ほしい ものが あったら、 {教|おし}えて ください。",
+    "romaji": "nanika hoshii mono ga attara, oshiete kudasai",
+    "en": "If there is anything you want, please tell me."
+   },
+   {
+    "ja": "{早|はや}く よく なって ください。",
+    "romaji": "hayaku yoku natte kudasai",
+    "en": "Please get well soon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What happened to Sato?",
+    "options": [
+     "Sato went into hospital",
+     "Sato changed jobs",
+     "Sato moved house",
+     "Sato got married"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "When will people visit?",
+    "options": [
+     "On Sunday",
+     "Today",
+     "On Saturday",
+     "Next month"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What does the writer ask Sato?",
+    "options": [
+     "To say if they want anything",
+     "To call the office",
+     "To come back to work",
+     "To send photos"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "moving",
+  "type": "story",
+  "title": "{引|ひ}っ{越|こ}し",
+  "sentences": [
+   {
+    "ja": "{来月|らいげつ}、 {会社|かいしゃ}の {近|ちか}くに {引|ひ}っ{越|こ}す ことに なりました。",
+    "romaji": "raigetsu, kaisha no chikaku ni hikkosu koto ni narimashita",
+    "en": "Next month I will be moving near my office."
+   },
+   {
+    "ja": "{今|いま}は {毎日|まいにち} {電車|でんしゃ}で {一時間|いちじかん}も かかります。",
+    "romaji": "ima wa mainichi densha de ichijikan mo kakarimasu",
+    "en": "Right now it takes a whole hour by train every day."
+   },
+   {
+    "ja": "{新|あたら}しい {部屋|へや}は {狭|せま}いですが、 {会社|かいしゃ}まで {歩|ある}いて {十分|じゅっぷん}です。",
+    "romaji": "atarashii heya wa semai desu ga, kaisha made aruite juppun desu",
+    "en": "The new room is small, but it is ten minutes on foot to the office."
+   },
+   {
+    "ja": "{朝|あさ} ゆっくり {寝|ね}られるのが {楽|たの}しみです。",
+    "romaji": "asa yukkuri nerareru no ga tanoshimi desu",
+    "en": "I am looking forward to sleeping in in the morning."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the writer moving?",
+    "options": [
+     "To live near the office",
+     "To get a bigger room",
+     "To live with family",
+     "Because the rent went up"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How long does the commute take now?",
+    "options": [
+     "One hour",
+     "Ten minutes",
+     "Thirty minutes",
+     "Two hours"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What is the writer looking forward to?",
+    "options": [
+     "Sleeping longer in the morning",
+     "A bigger room",
+     "A new job",
+     "Meeting neighbors"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "dentist",
+  "type": "story",
+  "title": "{歯医者|はいしゃ}",
+  "sentences": [
+   {
+    "ja": "{先週|せんしゅう}から {歯|は}が {痛|いた}かったので、 {歯医者|はいしゃ}へ {行|い}きました。",
+    "romaji": "senshuu kara ha ga itakatta node, haisha e ikimashita",
+    "en": "My tooth had hurt since last week, so I went to the dentist."
+   },
+   {
+    "ja": "{子供|こども}の ころから {歯医者|はいしゃ}が {嫌|きら}いでした。",
+    "romaji": "kodomo no koro kara haisha ga kirai deshita",
+    "en": "I have disliked the dentist since I was a child."
+   },
+   {
+    "ja": "でも、 {先生|せんせい}が やさしくて、 あまり {痛|いた}く ありませんでした。",
+    "romaji": "demo, sensei ga yasashikute, amari itaku arimasen deshita",
+    "en": "But the dentist was gentle and it didn't hurt much."
+   },
+   {
+    "ja": "{甘|あま}い ものを {食|た}べすぎない ように {言|い}われました。",
+    "romaji": "amai mono o tabesuginai you ni iwaremashita",
+    "en": "I was told not to eat too many sweet things."
+   },
+   {
+    "ja": "これからは {気|き}を つけます。",
+    "romaji": "kore kara wa ki o tsukemasu",
+    "en": "I will be careful from now on."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did the writer go to the dentist?",
+    "options": [
+     "Their tooth hurt",
+     "For a checkup",
+     "Their child was sick",
+     "A friend asked them"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How was the treatment?",
+    "options": [
+     "It didn't hurt much",
+     "It was very painful",
+     "It took all day",
+     "It was expensive"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What was the writer told?",
+    "options": [
+     "Not to eat too many sweets",
+     "To come back every day",
+     "To brush less",
+     "To drink more milk"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ }
+]

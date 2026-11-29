@@ -1,0 +1,1318 @@
+[
+ {
+  "id": "library-rules",
+  "type": "sign",
+  "title": "{図書館|としょかん}の きまり",
+  "sentences": [
+   {
+    "ja": "{開館|かいかん}：{午前|ごぜん}{九時|くじ}〜{午後|ごご}{六時|ろくじ}",
+    "romaji": "kaikan: gozen kuji-gogo rokuji",
+    "en": "Open: 9 a.m. to 6 p.m."
+   },
+   {
+    "ja": "{月曜日|げつようび}は {休|やす}みです。",
+    "romaji": "getsuyoubi wa yasumi desu",
+    "en": "It is closed on Mondays."
+   },
+   {
+    "ja": "{中|なか}で {食|た}べたり {飲|の}んだり しないで ください。",
+    "romaji": "naka de tabetari nondari shinaide kudasai",
+    "en": "Please don't eat or drink inside."
+   },
+   {
+    "ja": "{本|ほん}は {二週間|にしゅうかん} {借|か}りる ことが できます。",
+    "romaji": "hon wa nishuukan kariru koto ga dekimasu",
+    "en": "You can borrow books for two weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the library closed?",
+    "options": [
+     "On Mondays",
+     "On Sundays",
+     "Every day after 9 p.m.",
+     "On weekends"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "How long can you borrow a book?",
+    "options": [
+     "Two weeks",
+     "Two days",
+     "One week",
+     "One month"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What time does the library open?",
+    "options": [
+     "9 a.m.",
+     "6 a.m.",
+     "9 p.m.",
+     "Noon"
+    ],
+    "answer": 0,
+    "from": 0
+   }
+  ]
+ },
+ {
+  "id": "bakery",
+  "type": "sign",
+  "title": "パンや さくら",
+  "sentences": [
+   {
+    "ja": "{火曜日|かようび}〜{日曜日|にちようび}：{朝|あさ}{七時|しちじ}〜{夜|よる}{七時|しちじ}",
+    "romaji": "kayoubi-nichiyoubi: asa shichiji-yoru shichiji",
+    "en": "Tuesday to Sunday: 7 a.m. to 7 p.m."
+   },
+   {
+    "ja": "{月曜日|げつようび}：お{休|やす}み",
+    "romaji": "getsuyoubi: oyasumi",
+    "en": "Monday: closed"
+   },
+   {
+    "ja": "{毎朝|まいあさ} {八時|はちじ}に {新|あたら}しい パンが {出|で}ます。",
+    "romaji": "maiasa hachiji ni atarashii pan ga demasu",
+    "en": "Fresh bread comes out every morning at eight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which day is the bakery closed?",
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Sunday",
+     "Saturday"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What happens at 8 every morning?",
+    "options": [
+     "Fresh bread comes out",
+     "The shop opens",
+     "The shop closes",
+     "Bread is half price"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When does the bakery close?",
+    "options": [
+     "At 7 p.m.",
+     "At 8 p.m.",
+     "At 7 a.m.",
+     "At noon"
+    ],
+    "answer": 0,
+    "from": 0
+   }
+  ]
+ },
+ {
+  "id": "park-rules",
+  "type": "sign",
+  "title": "さくら{公園|こうえん}",
+  "sentences": [
+   {
+    "ja": "ここで ボールで {遊|あそ}ばないで ください。",
+    "romaji": "koko de booru de asobanaide kudasai",
+    "en": "Please don't play with balls here."
+   },
+   {
+    "ja": "{犬|いぬ}と {一緒|いっしょ}に {入|はい}る ことが できます。",
+    "romaji": "inu to issho ni hairu koto ga dekimasu",
+    "en": "You can come in with your dog."
+   },
+   {
+    "ja": "ごみは {持|も}って {帰|かえ}って ください。",
+    "romaji": "gomi wa motte kaette kudasai",
+    "en": "Please take your trash home."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which of these is NOT allowed?",
+    "options": [
+     "Playing with a ball",
+     "Coming in with a dog",
+     "Taking trash home",
+     "Walking in the park"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "Can you bring your dog?",
+    "options": [
+     "Yes, you can",
+     "No, never",
+     "Only on weekends",
+     "Only small dogs"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What should you do with your trash?",
+    "options": [
+     "Take it home",
+     "Put it in the bin by the gate",
+     "Leave it under a tree",
+     "Give it to the staff"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "train-info",
+  "type": "sign",
+  "title": "{電車|でんしゃ}の ごあんない",
+  "sentences": [
+   {
+    "ja": "{東京|とうきょう}{行|い}き：{三番線|さんばんせん}",
+    "romaji": "toukyou iki: sanbansen",
+    "en": "For Tokyo: platform 3"
+   },
+   {
+    "ja": "つぎの {電車|でんしゃ}は {十時|じゅうじ}{十五分|じゅうごふん}です。",
+    "romaji": "tsugi no densha wa juuji juugofun desu",
+    "en": "The next train is at 10:15."
+   },
+   {
+    "ja": "{今日|きょう}は {雨|あめ}で、 {電車|でんしゃ}が {十分|じゅっぷん} おそく なります。",
+    "romaji": "kyou wa ame de, densha ga juppun osoku narimasu",
+    "en": "Today trains will be ten minutes late because of the rain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which platform is the train for Tokyo?",
+    "options": [
+     "Platform 3",
+     "Platform 1",
+     "Platform 10",
+     "Platform 5"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "When is the next train?",
+    "options": [
+     "10:15",
+     "10:50",
+     "3:15",
+     "10:00"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why are the trains late today?",
+    "options": [
+     "Because of the rain",
+     "Because of snow",
+     "Because of an accident",
+     "They are not late"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "lunch-menu",
+  "type": "sign",
+  "title": "ランチ メニュー",
+  "sentences": [
+   {
+    "ja": "カレーライス……{八百円|はっぴゃくえん}",
+    "romaji": "kareeraisu... happyakuen",
+    "en": "Curry rice: 800 yen"
+   },
+   {
+    "ja": "ラーメン……{七百円|ななひゃくえん}",
+    "romaji": "raamen... nanahyakuen",
+    "en": "Ramen: 700 yen"
+   },
+   {
+    "ja": "てんぷら{定食|ていしょく}……{千二百円|せんにひゃくえん}",
+    "romaji": "tenpurateishoku... sen'nihyakuen",
+    "en": "Tempura set meal: 1,200 yen"
+   },
+   {
+    "ja": "コーヒーは {百円|ひゃくえん}です。",
+    "romaji": "koohii wa hyakuen desu",
+    "en": "Coffee is 100 yen."
+   },
+   {
+    "ja": "ランチは {十一時|じゅういちじ}から {二時|にじ}までです。",
+    "romaji": "ranchi wa juuichiji kara niji made desu",
+    "en": "Lunch is from 11 to 2."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How much is curry rice and a coffee?",
+    "options": [
+     "900 yen",
+     "800 yen",
+     "1,000 yen",
+     "1,300 yen"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "Which dish is the cheapest?",
+    "options": [
+     "Ramen",
+     "Curry rice",
+     "The tempura set meal",
+     "They all cost the same"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Until what time is lunch served?",
+    "options": [
+     "2:00",
+     "11:00",
+     "12:00",
+     "3:00"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "note-from-mom",
+  "type": "message",
+  "title": "お{母|かあ}さんの メモ",
+  "sentences": [
+   {
+    "ja": "ゆみへ",
+    "romaji": "yumi e",
+    "en": "To Yumi,"
+   },
+   {
+    "ja": "お{母|かあ}さんは {今日|きょう} {仕事|しごと}で {遅|おそ}く なります。",
+    "romaji": "okaa-san wa kyou shigoto de osoku narimasu",
+    "en": "I'll be late from work today."
+   },
+   {
+    "ja": "{冷蔵庫|れいぞうこ}に カレーが あります。",
+    "romaji": "reizouko ni karee ga arimasu",
+    "en": "There's curry in the fridge."
+   },
+   {
+    "ja": "{温|あたた}めて {食|た}べて ください。",
+    "romaji": "atatamete tabete kudasai",
+    "en": "Please heat it up and eat."
+   },
+   {
+    "ja": "{七時|しちじ}ごろ {帰|かえ}ります。",
+    "romaji": "shichiji goro kaerimasu",
+    "en": "I'll be home around seven."
+   },
+   {
+    "ja": "{母|はは}より",
+    "romaji": "haha yori",
+    "en": "Mom"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why will Mom be late?",
+    "options": [
+     "Because of work",
+     "Because of shopping",
+     "Because of the rain",
+     "She is visiting a friend"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Where is the curry?",
+    "options": [
+     "In the fridge",
+     "On the table",
+     "At the store",
+     "In Mom's bag"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When will Mom come home?",
+    "options": [
+     "Around 7",
+     "Around 9",
+     "At noon",
+     "Not today"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "meeting-friend",
+  "type": "message",
+  "title": "{明日|あした}の {映画|えいが}",
+  "sentences": [
+   {
+    "ja": "ケンさん、 こんにちは。",
+    "romaji": "ken-san, konnichiwa",
+    "en": "Hi Ken."
+   },
+   {
+    "ja": "{明日|あした}の {映画|えいが}は {二時|にじ}からです。",
+    "romaji": "ashita no eiga wa niji kara desu",
+    "en": "Tomorrow's movie starts at two."
+   },
+   {
+    "ja": "{一時半|いちじはん}に {駅|えき}の {前|まえ}で {会|あ}いましょう。",
+    "romaji": "ichijihan ni eki no mae de aimashou",
+    "en": "Let's meet in front of the station at 1:30."
+   },
+   {
+    "ja": "{雨|あめ}の {時|とき}は バスで {行|い}きましょう。",
+    "romaji": "ame no toki wa basu de ikimashou",
+    "en": "If it rains, let's go by bus."
+   },
+   {
+    "ja": "たなか",
+    "romaji": "tanaka",
+    "en": "Tanaka"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What time does the movie start?",
+    "options": [
+     "2:00",
+     "1:30",
+     "12:00",
+     "3:00"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Where will they meet?",
+    "options": [
+     "In front of the station",
+     "At the cinema",
+     "At the bus stop",
+     "At Tanaka's house"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How will they go if it rains?",
+    "options": [
+     "By bus",
+     "By taxi",
+     "On foot",
+     "They won't go"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "no-class",
+  "type": "message",
+  "title": "{授業|じゅぎょう}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "みなさんへ",
+    "romaji": "minasan e",
+    "en": "To everyone,"
+   },
+   {
+    "ja": "{明日|あした}の {日本語|にほんご}の {授業|じゅぎょう}は ありません。",
+    "romaji": "ashita no nihongo no jugyou wa arimasen",
+    "en": "There is no Japanese class tomorrow."
+   },
+   {
+    "ja": "{先生|せんせい}が {病気|びょうき}だからです。",
+    "romaji": "sensei ga byouki da kara desu",
+    "en": "It is because the teacher is sick."
+   },
+   {
+    "ja": "{次|つぎ}の {授業|じゅぎょう}は {金曜日|きんようび}です。",
+    "romaji": "tsugi no jugyou wa kin'youbi desu",
+    "en": "The next class is on Friday."
+   },
+   {
+    "ja": "{宿題|しゅくだい}を {忘|わす}れないで ください。",
+    "romaji": "shukudai o wasurenaide kudasai",
+    "en": "Please don't forget your homework."
+   },
+   {
+    "ja": "{山田|やまだ}",
+    "romaji": "yamada",
+    "en": "Yamada"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is there no class tomorrow?",
+    "options": [
+     "The teacher is sick",
+     "It is a holiday",
+     "The room is closed",
+     "The students are on a trip"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When is the next class?",
+    "options": [
+     "Friday",
+     "Tomorrow",
+     "Monday",
+     "Next month"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What should students not forget?",
+    "options": [
+     "Their homework",
+     "Their textbook",
+     "Their lunch",
+     "Their umbrella"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "postcard-kyoto",
+  "type": "message",
+  "title": "{京都|きょうと}から",
+  "sentences": [
+   {
+    "ja": "リサさん、 お{元気|げんき}ですか。",
+    "romaji": "risa-san, ogenki desu ka",
+    "en": "Lisa, how are you?"
+   },
+   {
+    "ja": "{私|わたし}は {今|いま}、 {京都|きょうと}に います。",
+    "romaji": "watashi wa ima, kyouto ni imasu",
+    "en": "I'm in Kyoto now."
+   },
+   {
+    "ja": "{昨日|きのう}は {古|ふる}い お{寺|てら}を {見|み}ました。",
+    "romaji": "kinou wa furui otera o mimashita",
+    "en": "Yesterday I saw an old temple."
+   },
+   {
+    "ja": "{天気|てんき}が よくて、 とても きれいでした。",
+    "romaji": "tenki ga yokute, totemo kirei deshita",
+    "en": "The weather was good and it was very beautiful."
+   },
+   {
+    "ja": "{来週|らいしゅう}の {月曜日|げつようび}に {東京|とうきょう}へ {帰|かえ}ります。",
+    "romaji": "raishuu no getsuyoubi ni toukyou e kaerimasu",
+    "en": "I'll go back to Tokyo next Monday."
+   },
+   {
+    "ja": "マリア",
+    "romaji": "maria",
+    "en": "Maria"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is Maria now?",
+    "options": [
+     "Kyoto",
+     "Tokyo",
+     "Osaka",
+     "At home"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What did she do yesterday?",
+    "options": [
+     "She saw an old temple",
+     "She went shopping",
+     "She went back to Tokyo",
+     "She stayed in the hotel"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When will she go back to Tokyo?",
+    "options": [
+     "Next Monday",
+     "Tomorrow",
+     "Next month",
+     "This Sunday"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "phone-message",
+  "type": "message",
+  "title": "{電話|でんわ}の メモ",
+  "sentences": [
+   {
+    "ja": "{田中|たなか}さんへ",
+    "romaji": "tanaka-san e",
+    "en": "To Mr. Tanaka,"
+   },
+   {
+    "ja": "{十一時|じゅういちじ}に ABC{会社|がいしゃ}の {木村|きむら}さんから {電話|でんわ}が ありました。",
+    "romaji": "juuichiji ni ABCgaisha no kimura-san kara denwa ga arimashita",
+    "en": "At eleven, Mr. Kimura of ABC Company called."
+   },
+   {
+    "ja": "{午後|ごご}{三時|さんじ}までに {電話|でんわ}を ください。",
+    "romaji": "gogo sanji made ni denwa o kudasai",
+    "en": "Please call him by 3 p.m."
+   },
+   {
+    "ja": "{電話番号|でんわばんごう}は 03-1234-5678です。",
+    "romaji": "denwabangou wa 03-1234-5678 desu",
+    "en": "His number is 03-1234-5678."
+   },
+   {
+    "ja": "{鈴木|すずき}",
+    "romaji": "suzuki",
+    "en": "Suzuki"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who called?",
+    "options": [
+     "Mr. Kimura",
+     "Mr. Tanaka",
+     "Mr. Suzuki",
+     "Ms. Yamada"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What time did he call?",
+    "options": [
+     "At 11",
+     "At 3",
+     "At 1",
+     "At 5"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What should Tanaka do?",
+    "options": [
+     "Call back by 3 p.m.",
+     "Go to ABC Company at 11",
+     "Wait for another call",
+     "Send an email"
+    ],
+    "answer": 0,
+    "from": 2
+   }
+  ]
+ },
+ {
+  "id": "school-trip",
+  "type": "notice",
+  "title": "{遠足|えんそく}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{日|ひ}：{五月|ごがつ}{十日|とおか}（{水|すい}）",
+    "romaji": "hi: gogatsu tooka (sui)",
+    "en": "Date: May 10 (Wednesday)"
+   },
+   {
+    "ja": "{集合|しゅうごう}：{朝|あさ}{八時|はちじ}、 {学校|がっこう}の {前|まえ}",
+    "romaji": "shuugou: asa hachiji, gakkou no mae",
+    "en": "Meet: 8 a.m., in front of the school"
+   },
+   {
+    "ja": "{持|も}ち{物|もの}：お{弁当|べんとう}、 {水|みず}、 {帽子|ぼうし}",
+    "romaji": "mochimono: obentou, mizu, boushi",
+    "en": "Bring: a boxed lunch, water and a hat"
+   },
+   {
+    "ja": "{雨|あめ}の {日|ひ}は {学校|がっこう}で {勉強|べんきょう}します。",
+    "romaji": "ame no hi wa gakkou de benkyou shimasu",
+    "en": "If it rains, we will study at school."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the trip?",
+    "options": [
+     "May 10",
+     "May 1",
+     "May 11",
+     "October 5"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "Where do they meet?",
+    "options": [
+     "In front of the school",
+     "At the station",
+     "At the park",
+     "In the classroom"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What should students bring?",
+    "options": [
+     "Lunch, water and a hat",
+     "Money and a camera",
+     "Books and pens",
+     "Nothing"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What happens if it rains?",
+    "options": [
+     "They study at school",
+     "They go on the trip anyway",
+     "The trip moves to May 11",
+     "They stay home"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "garbage-days",
+  "type": "notice",
+  "title": "ごみの {日|ひ}",
+  "sentences": [
+   {
+    "ja": "{燃|も}える ごみ：{月曜日|げつようび}と {木曜日|もくようび}",
+    "romaji": "moeru gomi: getsuyoubi to mokuyoubi",
+    "en": "Burnable garbage: Monday and Thursday"
+   },
+   {
+    "ja": "びん・かん：{水曜日|すいようび}",
+    "romaji": "bin, kan: suiyoubi",
+    "en": "Bottles and cans: Wednesday"
+   },
+   {
+    "ja": "{朝|あさ}{八時|はちじ}までに {出|だ}して ください。",
+    "romaji": "asa hachiji made ni dashite kudasai",
+    "en": "Please put it out by 8 a.m."
+   },
+   {
+    "ja": "{日曜日|にちようび}には {出|だ}さないで ください。",
+    "romaji": "nichiyoubi ni wa dasanaide kudasai",
+    "en": "Please don't put garbage out on Sunday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When do bottles and cans go out?",
+    "options": [
+     "Wednesday",
+     "Monday",
+     "Thursday",
+     "Sunday"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "By what time should garbage go out?",
+    "options": [
+     "8 a.m.",
+     "8 p.m.",
+     "Noon",
+     "Any time"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "On which day can't you put garbage out?",
+    "options": [
+     "Sunday",
+     "Monday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "tennis-club",
+  "type": "notice",
+  "title": "テニス{部|ぶ}",
+  "sentences": [
+   {
+    "ja": "テニス{部|ぶ}に {入|はい}りませんか。",
+    "romaji": "tenisubu ni hairimasen ka",
+    "en": "Why not join the tennis club?"
+   },
+   {
+    "ja": "{毎週|まいしゅう} {火曜日|かようび}と {土曜日|どようび}に {練習|れんしゅう}します。",
+    "romaji": "maishuu kayoubi to doyoubi ni renshuu shimasu",
+    "en": "We practice every Tuesday and Saturday."
+   },
+   {
+    "ja": "{初|はじ}めての {人|ひと}も {大丈夫|だいじょうぶ}です。",
+    "romaji": "hajimete no hito mo daijoubu desu",
+    "en": "Beginners are welcome too."
+   },
+   {
+    "ja": "ラケットは {貸|か}します。",
+    "romaji": "raketto wa kashimasu",
+    "en": "We lend rackets."
+   },
+   {
+    "ja": "{興味|きょうみ}が ある {人|ひと}は {三階|さんがい}の {部室|ぶしつ}へ {来|き}て ください。",
+    "romaji": "kyoumi ga aru hito wa sangai no bushitsu e kite kudasai",
+    "en": "If you're interested, please come to the club room on the third floor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When does the club practice?",
+    "options": [
+     "Tuesdays and Saturdays",
+     "Every day",
+     "Only on Sundays",
+     "Mondays and Fridays"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What if you don't have a racket?",
+    "options": [
+     "The club lends you one",
+     "You must buy one first",
+     "You can't join",
+     "You only watch"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "Where should interested people go?",
+    "options": [
+     "The club room on the 3rd floor",
+     "The tennis court",
+     "The teacher's office",
+     "The lobby on the 1st floor"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "my-family",
+  "type": "story",
+  "title": "{私|わたし}の {家族|かぞく}",
+  "sentences": [
+   {
+    "ja": "{私|わたし}の {家族|かぞく}は {四人|よにん}です。",
+    "romaji": "watashi no kazoku wa yonin desu",
+    "en": "There are four people in my family."
+   },
+   {
+    "ja": "{父|ちち}と {母|はは}と {兄|あに}と {私|わたし}です。",
+    "romaji": "chichi to haha to ani to watashi desu",
+    "en": "My father, my mother, my older brother and me."
+   },
+   {
+    "ja": "{父|ちち}は {銀行|ぎんこう}で {働|はたら}いて います。",
+    "romaji": "chichi wa ginkou de hataraite imasu",
+    "en": "My father works at a bank."
+   },
+   {
+    "ja": "{母|はは}は {料理|りょうり}が {上手|じょうず}です。",
+    "romaji": "haha wa ryouri ga jouzu desu",
+    "en": "My mother is good at cooking."
+   },
+   {
+    "ja": "{兄|あに}は {大学生|だいがくせい}で、 {大阪|おおさか}に {住|す}んで います。",
+    "romaji": "ani wa daigakusei de, oosaka ni sunde imasu",
+    "en": "My brother is a university student and lives in Osaka."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How many people are in the family?",
+    "options": [
+     "Four",
+     "Three",
+     "Five",
+     "Two"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What is the mother good at?",
+    "options": [
+     "Cooking",
+     "Singing",
+     "Tennis",
+     "Driving"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "Where does the brother live?",
+    "options": [
+     "Osaka",
+     "Tokyo",
+     "With the family",
+     "Kyoto"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "my-sunday",
+  "type": "story",
+  "title": "{日曜日|にちようび}",
+  "sentences": [
+   {
+    "ja": "{日曜日|にちようび}は {朝|あさ} {十時|じゅうじ}に {起|お}きました。",
+    "romaji": "nichiyoubi wa asa juuji ni okimashita",
+    "en": "On Sunday I got up at ten."
+   },
+   {
+    "ja": "{午前中|ごぜんちゅう}は {部屋|へや}を {掃除|そうじ}しました。",
+    "romaji": "gozenchuu wa heya o souji shimashita",
+    "en": "In the morning I cleaned my room."
+   },
+   {
+    "ja": "{午後|ごご}、 {友|とも}だちと {公園|こうえん}へ {行|い}きました。",
+    "romaji": "gogo, tomodachi to kouen e ikimashita",
+    "en": "In the afternoon I went to the park with friends."
+   },
+   {
+    "ja": "{公園|こうえん}で サッカーを しました。",
+    "romaji": "kouen de sakkaa o shimashita",
+    "en": "We played soccer in the park."
+   },
+   {
+    "ja": "{夜|よる}は {疲|つか}れたので、 {早|はや}く {寝|ね}ました。",
+    "romaji": "yoru wa tsukareta node, hayaku nemashita",
+    "en": "At night I was tired, so I went to bed early."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did the writer do in the morning?",
+    "options": [
+     "Cleaned their room",
+     "Played soccer",
+     "Went to the park",
+     "Slept until noon"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What did they play in the park?",
+    "options": [
+     "Soccer",
+     "Tennis",
+     "Baseball",
+     "Basketball"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "Why did the writer go to bed early?",
+    "options": [
+     "They were tired",
+     "They had work the next day",
+     "They were sick",
+     "It was raining"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "present",
+  "type": "story",
+  "title": "{母|はは}の {誕生日|たんじょうび}",
+  "sentences": [
+   {
+    "ja": "{来週|らいしゅう}は {母|はは}の {誕生日|たんじょうび}です。",
+    "romaji": "raishuu wa haha no tanjoubi desu",
+    "en": "Next week is my mother's birthday."
+   },
+   {
+    "ja": "{昨日|きのう}、 デパートへ プレゼントを {買|か}いに {行|い}きました。",
+    "romaji": "kinou, depaato e purezento o kai ni ikimashita",
+    "en": "Yesterday I went to a department store to buy a present."
+   },
+   {
+    "ja": "{赤|あか}い かばんが ほしかったですが、 {高|たか}かったです。",
+    "romaji": "akai kaban ga hoshikatta desu ga, takakatta desu",
+    "en": "I wanted a red bag, but it was expensive."
+   },
+   {
+    "ja": "それで、 {白|しろ}い ハンカチを {買|か}いました。",
+    "romaji": "sore de, shiroi hankachi o kaimashita",
+    "en": "So I bought a white handkerchief."
+   },
+   {
+    "ja": "{母|はは}は きっと {喜|よろこ}ぶでしょう。",
+    "romaji": "haha wa kitto yorokobu deshou",
+    "en": "My mother will surely be happy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where did the writer go?",
+    "options": [
+     "A department store",
+     "A supermarket",
+     "A post office",
+     "A flower shop"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why didn't they buy the bag?",
+    "options": [
+     "It was expensive",
+     "It was the wrong color",
+     "The store was closed",
+     "Their mother doesn't like bags"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What did the writer buy?",
+    "options": [
+     "A white handkerchief",
+     "A red bag",
+     "A white bag",
+     "A red handkerchief"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "rainy-day",
+  "type": "story",
+  "title": "{雨|あめ}の {朝|あさ}",
+  "sentences": [
+   {
+    "ja": "{今朝|けさ}は {雨|あめ}が {降|ふ}って いました。",
+    "romaji": "kesa wa ame ga futte imashita",
+    "en": "It was raining this morning."
+   },
+   {
+    "ja": "{傘|かさ}を {持|も}って、 {学校|がっこう}へ {行|い}きました。",
+    "romaji": "kasa o motte, gakkou e ikimashita",
+    "en": "I took an umbrella and went to school."
+   },
+   {
+    "ja": "でも、 {午後|ごご}は {晴|は}れました。",
+    "romaji": "demo, gogo wa haremashita",
+    "en": "But it cleared up in the afternoon."
+   },
+   {
+    "ja": "{帰|かえ}る {時|とき}、 {傘|かさ}を {学校|がっこう}に {忘|わす}れました。",
+    "romaji": "kaeru toki, kasa o gakkou ni wasuremashita",
+    "en": "When I went home, I forgot my umbrella at school."
+   },
+   {
+    "ja": "{明日|あした} {取|と}りに {行|い}きます。",
+    "romaji": "ashita tori ni ikimasu",
+    "en": "I'll go and get it tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How was the weather in the afternoon?",
+    "options": [
+     "Clear",
+     "Rainy",
+     "Snowy",
+     "Windy"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Where is the umbrella now?",
+    "options": [
+     "At school",
+     "At home",
+     "On the train",
+     "Lost on the street"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "When will the writer get the umbrella?",
+    "options": [
+     "Tomorrow",
+     "Tonight",
+     "Next week",
+     "Never"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "my-town",
+  "type": "story",
+  "title": "{私|わたし}の {町|まち}",
+  "sentences": [
+   {
+    "ja": "{私|わたし}の {町|まち}は {小|ちい}さいですが、 {静|しず}かで いい {町|まち}です。",
+    "romaji": "watashi no machi wa chiisai desu ga, shizuka de ii machi desu",
+    "en": "My town is small, but it's a quiet, nice town."
+   },
+   {
+    "ja": "{駅|えき}の {近|ちか}くに スーパーと {病院|びょういん}が あります。",
+    "romaji": "eki no chikaku ni suupaa to byouin ga arimasu",
+    "en": "Near the station there's a supermarket and a hospital."
+   },
+   {
+    "ja": "{町|まち}の {北|きた}に {大|おお}きい {川|かわ}が あります。",
+    "romaji": "machi no kita ni ookii kawa ga arimasu",
+    "en": "There's a big river in the north of the town."
+   },
+   {
+    "ja": "{夏|なつ}は その {川|かわ}で {泳|およ}ぐ {人|ひと}が {多|おお}いです。",
+    "romaji": "natsu wa sono kawa de oyogu hito ga ooi desu",
+    "en": "In summer, many people swim in that river."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is near the station?",
+    "options": [
+     "A supermarket and a hospital",
+     "A big river",
+     "A school and a park",
+     "A department store"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Where is the river?",
+    "options": [
+     "North of the town",
+     "South of the town",
+     "Next to the station",
+     "In the next town"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What do many people do in summer?",
+    "options": [
+     "Swim in the river",
+     "Go skiing",
+     "Visit the hospital",
+     "Leave the town"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "first-day",
+  "type": "story",
+  "title": "{日本|にほん}の {一日目|いちにちめ}",
+  "sentences": [
+   {
+    "ja": "{今日|きょう}、 {日本|にほん}に {来|き}ました。",
+    "romaji": "kyou, nihon ni kimashita",
+    "en": "Today I came to Japan."
+   },
+   {
+    "ja": "{空港|くうこう}から ホテルまで タクシーで {行|い}きました。",
+    "romaji": "kuukou kara hoteru made takushii de ikimashita",
+    "en": "I went from the airport to the hotel by taxi."
+   },
+   {
+    "ja": "ホテルの {人|ひと}は とても {親切|しんせつ}でした。",
+    "romaji": "hoteru no hito wa totemo shinsetsu deshita",
+    "en": "The hotel staff were very kind."
+   },
+   {
+    "ja": "{晩|ばん}ご{飯|はん}に おすしを {食|た}べました。",
+    "romaji": "bangohan ni osushi o tabemashita",
+    "en": "I ate sushi for dinner."
+   },
+   {
+    "ja": "{少|すこ}し {高|たか}かったですが、 おいしかったです。",
+    "romaji": "sukoshi takakatta desu ga, oishikatta desu",
+    "en": "It was a little expensive, but it was delicious."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How did the writer get to the hotel?",
+    "options": [
+     "By taxi",
+     "By train",
+     "By bus",
+     "On foot"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What were the hotel staff like?",
+    "options": [
+     "Very kind",
+     "Not friendly",
+     "Very busy",
+     "Hard to understand"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What did they think of the sushi?",
+    "options": [
+     "A bit expensive but delicious",
+     "Cheap and delicious",
+     "Not very good",
+     "Too big to eat"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "my-hobby",
+  "type": "story",
+  "title": "{私|わたし}の {趣味|しゅみ}",
+  "sentences": [
+   {
+    "ja": "{私|わたし}の {趣味|しゅみ}は {写真|しゃしん}を {撮|と}る ことです。",
+    "romaji": "watashi no shumi wa shashin o toru koto desu",
+    "en": "My hobby is taking photos."
+   },
+   {
+    "ja": "{週末|しゅうまつ}は よく {山|やま}へ {行|い}きます。",
+    "romaji": "shuumatsu wa yoku yama e ikimasu",
+    "en": "On weekends I often go to the mountains."
+   },
+   {
+    "ja": "{山|やま}の {花|はな}や {鳥|とり}の {写真|しゃしん}を {撮|と}ります。",
+    "romaji": "yama no hana ya tori no shashin o torimasu",
+    "en": "I take photos of mountain flowers and birds."
+   },
+   {
+    "ja": "{去年|きょねん}、 {新|あたら}しい カメラを {買|か}いました。",
+    "romaji": "kyonen, atarashii kamera o kaimashita",
+    "en": "Last year I bought a new camera."
+   },
+   {
+    "ja": "{今度|こんど}は {海|うみ}の {写真|しゃしん}も {撮|と}りたいです。",
+    "romaji": "kondo wa umi no shashin mo toritai desu",
+    "en": "Next time I want to take photos of the sea too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the writer photograph in the mountains?",
+    "options": [
+     "Flowers and birds",
+     "The sea",
+     "People",
+     "Trains"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When did they buy their camera?",
+    "options": [
+     "Last year",
+     "Last week",
+     "This year",
+     "Ten years ago"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What do they want to do next time?",
+    "options": [
+     "Take photos of the sea",
+     "Buy a new camera",
+     "Climb a higher mountain",
+     "Sell their photos"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ }
+]

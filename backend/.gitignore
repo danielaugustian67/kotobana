@@ -1,0 +1,7 @@
+# Build output
+*.exe
+/api
+/bin/
+
+# Local databases
+*.db

@@ -1,0 +1,69 @@
+# Kotobana dev stack on the VPS, run by deploy-daniel from ~/apps/kotobana-dev (own DB, own API):
+#   docker compose -f compose.dev.yml --env-file .env.development up -d --build
+# Tests run in a Go container next to the DB, against the separate kotobana_test database:
+#   docker compose -f compose.dev.yml --env-file .env.development run --rm test
+# The API listens on 127.0.0.1:18082, served as https://kotobana-api-dev.studiodesign.live by the server's Caddy.
+# With SMTP_USER empty, password-reset codes are only written to the API log (docker compose ... logs api).
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  db:
+    image: 10.3.11.234:5000/postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kotobana
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env.development}
+      POSTGRES_DB: kotobana
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./dev-initdb.sql:/docker-entrypoint-initdb.d/dev-initdb.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kotobana -d kotobana"]
+      interval: 5s
+      retries: 20
+    mem_limit: 128m
+    cpus: 0.25
+    logging: *logging
+
+  api:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://kotobana:${POSTGRES_PASSWORD}@db:5432/kotobana?sslmode=disable
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      PORT: "8080"
+      GOMEMLIMIT: 48MiB # GC harder before the container memory cap
+    ports: ["127.0.0.1:18082:8080"]
+    depends_on:
+      db: { condition: service_healthy }
+    mem_limit: 64m
+    cpus: 0.25
+    logging: *logging
+
+  test:
+    profiles: [test]
+    image: 10.3.11.234:5000/golang:1.27-alpine
+    working_dir: /src
+    environment:
+      CGO_ENABLED: "0"
+      TEST_DATABASE_URL: postgres://kotobana:${POSTGRES_PASSWORD}@db:5432/kotobana_test?sslmode=disable
+    volumes:
+      - .:/src:ro
+      - gomod:/go/pkg/mod
+      - gocache:/root/.cache/go-build
+    command: ["sh", "-c", "go vet ./... && go test -count=1 ./..."]
+    depends_on:
+      db: { condition: service_healthy }
+    mem_limit: 768m
+    logging: *logging
+
+volumes:
+  pgdata:
+  gomod:
+  gocache:

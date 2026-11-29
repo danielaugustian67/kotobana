@@ -1,0 +1,7 @@
+*.exe
+*.db
+.env*
+compose*.yml
+Dockerfile
+docs/
+.superpowers/

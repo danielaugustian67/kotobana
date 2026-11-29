@@ -1,0 +1,8 @@
+{
+  "dictionary.db": {
+    "asset": "assets/db/dictionary.db.gz",
+    "sha256": "8a63d656c0e41cfaece5c2b86a93cbee5317e0d8f66b9b655d31d13933e14455",
+    "size": 44301970,
+    "version": "1.0.0"
+  }
+}

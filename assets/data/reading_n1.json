@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "ai-and-work",
+  "type": "story",
+  "title": "{人工|じんこう}{知能|ちのう}と {労働|ろうどう}",
+  "sentences": [
+   {
+    "ja": "{人工|じんこう}{知能|ちのう}の {急速|きゅうそく}な {発展|はってん}に {伴|ともな}い、 {多|おお}くの {仕事|しごと}が {機械|きかい}に {取|と}って{代|か}わられると {懸念|けねん}されて いる。",
+    "romaji": "jinkou chinou no kyuusoku na hatten ni tomonai, ooku no shigoto ga kikai ni tottekawarareru to kenen sarete iru",
+    "en": "With the rapid development of artificial intelligence, there is concern that many jobs will be replaced by machines."
+   },
+   {
+    "ja": "{確|たし}かに、 {定型的|ていけいてき}な {事務|じむ}{作業|さぎょう}は {既|すで}に {自動化|じどうか}が {進|すす}みつつ ある。",
+    "romaji": "tashika ni, teikeiteki na jimu sagyou wa sude ni jidouka ga susumitsutsu aru",
+    "en": "Certainly, routine office work is already becoming automated."
+   },
+   {
+    "ja": "しかし、 {歴史|れきし}を {振|ふ}り{返|かえ}れば、 {新|あら}たな {技術|ぎじゅつ}は {常|つね}に {新|あら}たな {職業|しょくぎょう}をも {生|う}み{出|だ}して きた。",
+    "romaji": "shikashi, rekishi o furikaereba, arata na gijutsu wa tsune ni arata na shokugyou o mo umidashite kita",
+    "en": "Yet looking back through history, new technology has always created new occupations as well."
+   },
+   {
+    "ja": "{問|と}われて いるのは、 {機械|きかい}に {任|まか}せられない {人間|にんげん}ならではの {能力|のうりょく}とは {何|なに}か という {点|てん}に ほかならない。",
+    "romaji": "towarete iru no wa, kikai ni makaserarenai ningen nara dewa no nouryoku to wa nanika to iu ten ni hokanaranai",
+    "en": "What is being asked is nothing other than what abilities are unique to humans and cannot be left to machines."
+   },
+   {
+    "ja": "{他者|たしゃ}への {共感|きょうかん}や、 {答|こた}えの ない {問|と}いに {向|む}き{合|あ}う {力|ちから}こそが、 {今後|こんご} ますます {重視|じゅうし}される だろう。",
+    "romaji": "tasha e no kyoukan ya, kotae no nai toi ni mukiau chikara koso ga, kongo masumasu juushi sareru darou",
+    "en": "Empathy for others and the ability to face questions without answers will likely be valued more and more."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What concern is mentioned first?",
+    "options": [
+     "Many jobs will be replaced by machines",
+     "AI is too expensive",
+     "Machines will stop working",
+     "People will not use AI"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What does history show, according to the writer?",
+    "options": [
+     "New technology also creates new jobs",
+     "Technology always destroys jobs",
+     "People reject new technology",
+     "Jobs never change"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What abilities does the writer expect to be valued?",
+    "options": [
+     "Empathy and facing questions without answers",
+     "Typing speed",
+     "Memorizing data",
+     "Physical strength"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "closing-store",
+  "type": "notice",
+  "title": "{閉店|へいてん}の ご{挨拶|あいさつ}",
+  "sentences": [
+   {
+    "ja": "{拝啓|はいけい}　{時下|じか} ますます ご{清栄|せいえい}の ことと お{慶|よろこ}び {申|もう}し{上|あ}げます。",
+    "romaji": "haikei jika masumasu goseiei no koto to oyorokobi moushiagemasu",
+    "en": "Dear customers, we trust this finds you in good health and prosperity."
+   },
+   {
+    "ja": "さて、 {当店|とうてん}は {昭和|しょうわ}{三十年|さんじゅうねん}の {創業|そうぎょう}{以来|いらい}、 {七十年|ななじゅうねん}に わたり {地域|ちいき}の {皆様|みなさま}に {支|ささ}えられて まいりました。",
+    "romaji": "sate, touten wa shouwa sanjuunen no sougyou irai, nanajuunen ni watari chiiki no minasama ni sasaerarete mairimashita",
+    "en": "Since its founding in 1955, our shop has been supported by the local community for seventy years."
+   },
+   {
+    "ja": "しかしながら、 {後継者|こうけいしゃ}{不足|ぶそく}と {建物|たてもの}の {老朽化|ろうきゅうか}に より、 {来|きた}る {三月|さんがつ}{末日|まつじつ}を もって {閉店|へいてん}を {余儀|よぎ}なく されました。",
+    "romaji": "shikashinagara, koukeisha busoku to tatemono no roukyuuka ni yori, kitaru sangatsu matsujitsu o motte heiten o yoginaku saremashita",
+    "en": "However, owing to the lack of a successor and the aging of the building, we have been forced to close at the end of this coming March."
+   },
+   {
+    "ja": "{長年|ながねん}の ご{愛顧|あいこ}に {心|こころ}より {御礼|おんれい} {申|もう}し{上|あ}げます。",
+    "romaji": "naganen no goaiko ni kokoro yori onrei moushiagemasu",
+    "en": "We express our heartfelt thanks for your patronage over the years."
+   },
+   {
+    "ja": "なお、 {閉店|へいてん}までの {期間|きかん}、 {全品|ぜんぴん} {二割|にわり}{引|び}きにて ご{奉仕|ほうし} いたします。　{敬具|けいぐ}",
+    "romaji": "nao, heiten made no kikan, zenpin niwari biki nite gohoushi itashimasu keigu",
+    "en": "Until we close, all items will be offered at 20 percent off. Sincerely,"
+   }
+  ],
+  "questions": [
+   {
+    "q": "How long has the shop been open?",
+    "options": [
+     "Seventy years",
+     "Thirty years",
+     "Ten years",
+     "One hundred years"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why is the shop closing?",
+    "options": [
+     "No successor and an aging building",
+     "Poor sales",
+     "A new law",
+     "The owner is moving abroad"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What will happen until the shop closes?",
+    "options": [
+     "Everything will be 20 percent off",
+     "The shop will close early each day",
+     "Only some items will be sold",
+     "Prices will go up"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "silence-culture",
+  "type": "story",
+  "title": "{沈黙|ちんもく}の {意味|いみ}",
+  "sentences": [
+   {
+    "ja": "{日本|にほん}の {会話|かいわ}に おいては、 {沈黙|ちんもく}が {必|かなら}ずしも {否定的|ひていてき}な {意味|いみ}を {持|も}つ わけでは ない。",
+    "romaji": "nihon no kaiwa ni oite wa, chinmoku ga kanarazushimo hiteiteki na imi o motsu wake dewa nai",
+    "en": "In Japanese conversation, silence does not necessarily carry a negative meaning."
+   },
+   {
+    "ja": "{相手|あいて}の {言葉|ことば}を {受|う}け{止|と}め、 {考|かんが}えて いる ことを {示|しめ}す {間|ま} として {機能|きのう}する ことも {多|おお}い。",
+    "romaji": "aite no kotoba o uketome, kangaete iru koto o shimesu ma toshite kinou suru koto mo ooi",
+    "en": "It often functions as a pause showing that one has taken in the other person's words and is thinking."
+   },
+   {
+    "ja": "ところが、 {沈黙|ちんもく}を {気|き}まずい ものと {捉|とら}える {文化|ぶんか}の {人|ひと}に とっては、 それが {無関心|むかんしん}や {拒絶|きょぜつ}と {映|うつ}りかねない。",
+    "romaji": "tokoro ga, chinmoku o kimazui mono to toraeru bunka no hito ni totte wa, sore ga mukanshin ya kyozetsu to utsurikanenai",
+    "en": "However, to people from cultures that see silence as awkward, it can appear to be indifference or rejection."
+   },
+   {
+    "ja": "{異文化|いぶんか}{間|かん}の {誤解|ごかい}は、 こうした {言葉|ことば}{以外|いがい}の {部分|ぶぶん}から {生|しょう}じる ことが {少|すく}なくない。",
+    "romaji": "ibunka kan no gokai wa, koushita kotoba igai no bubun kara shoujiru koto ga sukunakunai",
+    "en": "Misunderstandings between cultures often arise from such non-verbal aspects."
+   },
+   {
+    "ja": "{相手|あいて}の {沈黙|ちんもく}を {自分|じぶん}の {物差|ものさ}しだけで {判断|はんだん}しない {姿勢|しせい}が {求|もと}められる。",
+    "romaji": "aite no chinmoku o jibun no monosashi dake de handan shinai shisei ga motomerareru",
+    "en": "An attitude of not judging another person's silence by one's own yardstick alone is required."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What can silence show in Japanese conversation?",
+    "options": [
+     "That one is thinking about the other's words",
+     "Anger",
+     "Boredom only",
+     "That the talk is over"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "How might silence appear to people from other cultures?",
+    "options": [
+     "As indifference or rejection",
+     "As politeness",
+     "As agreement",
+     "As humor"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What attitude does the writer recommend?",
+    "options": [
+     "Not judging silence only by your own standards",
+     "Always filling silence",
+     "Avoiding conversation",
+     "Speaking louder"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "contract-notice",
+  "type": "message",
+  "title": "ご{契約|けいやく}{内容|ないよう}{変更|へんこう}の ご{案内|あんない}",
+  "sentences": [
+   {
+    "ja": "{会員|かいいん}{各位|かくい}",
+    "romaji": "kaiin kakui",
+    "en": "To all members,"
+   },
+   {
+    "ja": "{平素|へいそ}は {格別|かくべつ}の ご{高配|こうはい}を {賜|たまわ}り、 {厚|あつ}く {御礼|おんれい} {申|もう}し{上|あ}げます。",
+    "romaji": "heiso wa kakubetsu no gokouhai o tamawari, atsuku onrei moushiagemasu",
+    "en": "We thank you sincerely for your continued kind support."
+   },
+   {
+    "ja": "この{度|たび}、 {関係|かんけい}{法令|ほうれい}の {改正|かいせい}に {即|そく}して、 {利用|りよう}{規約|きやく}の {一部|いちぶ}を {改定|かいてい} いたします。",
+    "romaji": "konotabi, kankei hourei no kaisei ni sokushite, riyou kiyaku no ichibu o kaitei itashimasu",
+    "en": "In line with the revision of relevant laws, we will revise part of our terms of use."
+   },
+   {
+    "ja": "{主|おも}な {変更|へんこう}{点|てん}は、 {個人|こじん}{情報|じょうほう}の {取|と}り{扱|あつか}いと {解約|かいやく}{手続|てつづ}きに {関|かん}する {項目|こうもく}です。",
+    "romaji": "omo na henkou ten wa, kojin jouhou no toriatsukai to kaiyaku tetsuzuki ni kansuru koumoku desu",
+    "en": "The main changes concern the handling of personal information and the cancellation procedure."
+   },
+   {
+    "ja": "{改定|かいてい}{後|ご}の {規約|きやく}は、 {来月|らいげつ} {一日|ついたち}より {効力|こうりょく}を {生|しょう}じます。",
+    "romaji": "kaitei go no kiyaku wa, raigetsu tsuitachi yori kouryoku o shoujimasu",
+    "en": "The revised terms will take effect from the 1st of next month."
+   },
+   {
+    "ja": "{同日|どうじつ}{以降|いこう}も ご{利用|りよう}を {継続|けいぞく}された {場合|ばあい}、 {改定|かいてい}{内容|ないよう}に ご{同意|どうい} いただいた ものと みなします。",
+    "romaji": "doujitsu ikou mo goriyou o keizoku sareta baai, kaitei naiyou ni godoui itadaita mono to minashimasu",
+    "en": "If you continue to use the service on or after that date, you will be deemed to have agreed to the revisions."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why are the terms being revised?",
+    "options": [
+     "Relevant laws were revised",
+     "Members complained",
+     "Prices are going up",
+     "The company merged"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What do the main changes concern?",
+    "options": [
+     "Personal information and cancellation",
+     "Fees and discounts",
+     "Opening hours",
+     "Shipping"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What happens if members keep using the service?",
+    "options": [
+     "They are deemed to agree",
+     "Their contract is canceled",
+     "They must sign a form",
+     "They receive a refund"
+    ],
+    "answer": 0,
+    "from": 5
+   }
+  ]
+ },
+ {
+  "id": "craftsman",
+  "type": "story",
+  "title": "{職人|しょくにん}の {手|て}",
+  "sentences": [
+   {
+    "ja": "{祖父|そふ}は {六十年|ろくじゅうねん}{以上|いじょう}に わたって {漆器|しっき}を {作|つく}り{続|つづ}けて きた {職人|しょくにん}だ。",
+    "romaji": "sofu wa rokujuunen ijou ni watatte shikki o tsukuritsuzukete kita shokunin da",
+    "en": "My grandfather is a craftsman who has made lacquerware for over sixty years."
+   },
+   {
+    "ja": "{一|ひと}つの {器|うつわ}を {仕上|しあ}げる のに、 {数十回|すうじっかい}も {漆|うるし}を {塗|ぬ}っては {乾|かわ}かす {工程|こうてい}を {繰|く}り{返|かえ}す。",
+    "romaji": "hitotsu no utsuwa o shiageru noni, suujikkai mo urushi o nutte wa kawakasu koutei o kurikaesu",
+    "en": "To finish a single bowl, he repeats the process of applying and drying lacquer dozens of times."
+   },
+   {
+    "ja": "{機械|きかい}を {使|つか}えば はるかに {早|はや}く {作|つく}れる にも かかわらず、 {祖父|そふ}は {頑固|がんこ}に {手作業|てさぎょう}に こだわって きた。",
+    "romaji": "kikai o tsukaeba harukani hayaku tsukureru nimo kakawarazu, sofu wa ganko ni tesagyou ni kodawatte kita",
+    "en": "Although he could make them far faster with machines, my grandfather has stubbornly stuck to handwork."
+   },
+   {
+    "ja": "{理由|りゆう}を {尋|たず}ねると、 「{使|つか}う {人|ひと}の {顔|かお}を {思|おも}い{浮|う}かべながら {作|つく}らずには いられない」と {答|こた}えた。",
+    "romaji": "riyuu o tazuneru to, \"tsukau hito no kao o omoiukabenagara tsukurazu ni wa irarenai\" to kotaeta",
+    "en": "When I asked why, he answered, \"I cannot help making them while picturing the face of the person who will use them.\""
+   },
+   {
+    "ja": "その {言葉|ことば}に、 {効率|こうりつ}を {追|お}い{求|もと}める {現代|げんだい}が {見失|みうしな}いがちな {何|なに}かを {感|かん}じた。",
+    "romaji": "sono kotoba ni, kouritsu o oimotomeru gendai ga miushinaigachi na nanika o kanjita",
+    "en": "In those words, I sensed something that our efficiency-chasing age tends to lose sight of."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How does the grandfather finish a bowl?",
+    "options": [
+     "By applying and drying lacquer dozens of times",
+     "With a machine in one day",
+     "By painting it once",
+     "By buying parts from a factory"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why does he not use machines?",
+    "options": [
+     "He makes things picturing the user's face",
+     "Machines are too expensive",
+     "He cannot use machines",
+     "The law forbids it"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What did the writer feel from his words?",
+    "options": [
+     "Something modern society tends to lose",
+     "That he is old-fashioned",
+     "That machines are better",
+     "That he wants to retire"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "disaster-drill",
+  "type": "notice",
+  "title": "{総合|そうごう}{防災|ぼうさい}{訓練|くんれん}の {実施|じっし}に ついて",
+  "sentences": [
+   {
+    "ja": "{大規模|だいきぼ}{地震|じしん}の {発生|はっせい}に {備|そな}え、 {全|ぜん}{社員|しゃいん}を {対象|たいしょう}と した {防災|ぼうさい}{訓練|くんれん}を {実施|じっし}します。",
+    "romaji": "daikibo jishin no hassei ni sonae, zen shain o taishou to shita bousai kunren o jisshi shimasu",
+    "en": "In preparation for a major earthquake, we will hold a disaster drill for all employees."
+   },
+   {
+    "ja": "{訓練|くんれん}は {九月|くがつ} {一日|ついたち}、 {午前|ごぜん} {十時|じゅうじ}の {緊急|きんきゅう}{放送|ほうそう}を {合図|あいず}に {開始|かいし}します。",
+    "romaji": "kunren wa kugatsu tsuitachi, gozen juuji no kinkyuu housou o aizu ni kaishi shimasu",
+    "en": "The drill will start on September 1, signaled by an emergency announcement at 10 a.m."
+   },
+   {
+    "ja": "{放送|ほうそう}が {流|なが}れたら、 {直|ただ}ちに {机|つくえ}の {下|した}に {身|み}を {隠|かく}し、 {揺|ゆ}れが {収|おさ}まり {次第|しだい}、 {指定|してい}の {避難|ひなん}{経路|けいろ}で {屋外|おくがい}に {出|で}て ください。",
+    "romaji": "housou ga nagaretara, tadachi ni tsukue no shita ni mi o kakushi, yure ga osamari shidai, shitei no hinan keiro de okugai ni dete kudasai",
+    "en": "When the announcement plays, take cover under your desk immediately and, as soon as the shaking stops, go outside by the designated evacuation route."
+   },
+   {
+    "ja": "{来客|らいきゃく}{対応|たいおう}{中|ちゅう}の {社員|しゃいん}は、 お{客様|きゃくさま}の {誘導|ゆうどう}を {最優先|さいゆうせん}と して ください。",
+    "romaji": "raikyaku taiou chuu no shain wa, okyakusama no yuudou o saiyuusen to shite kudasai",
+    "en": "Employees attending to visitors should give top priority to guiding them."
+   },
+   {
+    "ja": "{業務|ぎょうむ}の {状況|じょうきょう} いかんに よらず、 {全員|ぜんいん}の {参加|さんか}を {原則|げんそく}と します。",
+    "romaji": "gyoumu no joukyou ikan ni yorazu, zen'in no sanka o gensoku to shimasu",
+    "en": "Regardless of work circumstances, everyone is required to participate as a rule."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What signals the start of the drill?",
+    "options": [
+     "An emergency announcement at 10 a.m.",
+     "A fire alarm at noon",
+     "An email from the manager",
+     "A siren outside"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What should employees with visitors do?",
+    "options": [
+     "Prioritize guiding the visitors",
+     "Continue the meeting",
+     "Leave the visitors behind",
+     "Call security"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "Who must participate?",
+    "options": [
+     "Everyone, regardless of workload",
+     "Only new employees",
+     "Only managers",
+     "Volunteers only"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "apology-letter",
+  "type": "message",
+  "title": "{納品|のうひん}{遅延|ちえん}に {関|かん}する お{詫|わ}び",
+  "sentences": [
+   {
+    "ja": "{株式会社|かぶしきがいしゃ} {東和|とうわ}{製作所|せいさくしょ} {購買部|こうばいぶ} {御中|おんちゅう}",
+    "romaji": "kabushikigaisha touwa seisakusho koubaibu onchuu",
+    "en": "To the Purchasing Department, Towa Manufacturing Co., Ltd."
+   },
+   {
+    "ja": "{先般|せんぱん} ご{発注|はっちゅう} いただきました {部品|ぶひん}に つきまして、 {納期|のうき}を {守|まも}る ことが できず、 {誠|まこと}に {申|もう}し{訳|わけ} ございません。",
+    "romaji": "senpan gohatchuu itadakimashita buhin ni tsukimashite, nouki o mamoru koto ga dekizu, makoto ni moushiwake gozaimasen",
+    "en": "We sincerely apologize for failing to meet the delivery date for the parts you recently ordered."
+   },
+   {
+    "ja": "{原因|げんいん}は、 {弊社|へいしゃ}{工場|こうじょう}の {設備|せつび}{故障|こしょう}に より、 {生産|せいさん}が {一時|いちじ} {停止|ていし}した ことに ございます。",
+    "romaji": "gen'in wa, heisha koujou no setsubi koshou ni yori, seisan ga ichiji teishi shita koto ni gozaimasu",
+    "en": "The cause was a temporary halt in production due to an equipment failure at our factory."
+   },
+   {
+    "ja": "{現在|げんざい}は {復旧|ふっきゅう}して おり、 {今週|こんしゅう}{金曜日|きんようび}までには {全数|ぜんすう}を {納品|のうひん}できる {見込|みこ}みです。",
+    "romaji": "genzai wa fukkyuu shite ori, konshuu kin'youbi made ni wa zensuu o nouhin dekiru mikomi desu",
+    "en": "It has now been repaired, and we expect to deliver the full quantity by this Friday."
+   },
+   {
+    "ja": "{今後|こんご}は {点検|てんけん}{体制|たいせい}を {強化|きょうか}し、 {再発|さいはつ}{防止|ぼうし}に {努|つと}めて まいる {所存|しょぞん}です。",
+    "romaji": "kongo wa tenken taisei o kyoukashi, saihatsu boushi ni tsutomete mairu shozon desu",
+    "en": "We intend to strengthen our inspection system and strive to prevent a recurrence."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the letter apologizing for?",
+    "options": [
+     "Missing the delivery date",
+     "Sending the wrong parts",
+     "A billing error",
+     "A rude employee"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What caused the problem?",
+    "options": [
+     "An equipment failure at the factory",
+     "A strike",
+     "A typhoon",
+     "A shortage of materials"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "When will the parts be delivered?",
+    "options": [
+     "By this Friday",
+     "Next month",
+     "Today",
+     "It is unknown"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "urban-forest",
+  "type": "story",
+  "title": "{都市|とし}の {森|もり}",
+  "sentences": [
+   {
+    "ja": "{高層|こうそう}ビルが {立|た}ち{並|なら}ぶ {都心|としん}の {一角|いっかく}に、 {百年|ひゃくねん}{前|まえ}に {人|ひと}の {手|て}で {植|う}えられた {森|もり}が ある。",
+    "romaji": "kousou biru ga tachinarabu toshin no ikkaku ni, hyakunen mae ni hito no te de uerareta mori ga aru",
+    "en": "In a corner of the city center lined with skyscrapers, there is a forest planted by hand a hundred years ago."
+   },
+   {
+    "ja": "{当時|とうじ}の {設計者|せっけいしゃ}たちは、 {百年|ひゃくねん}{後|ご}に {自然|しぜん}の {森|もり}と {見分|みわ}けが つかなく なる ことを {目指|めざ}したと いう。",
+    "romaji": "touji no sekkeishatachi wa, hyakunen go ni shizen no mori to miwake ga tsukanaku naru koto o mezashita to iu",
+    "en": "The designers of the time are said to have aimed for it to become indistinguishable from a natural forest in a hundred years."
+   },
+   {
+    "ja": "{目先|めさき}の {利益|りえき}を よそに、 {自分|じぶん}たちが {見|み}る ことの ない {未来|みらい}の {姿|すがた}を {思|おも}い{描|えが}いて いたのだ。",
+    "romaji": "mesaki no rieki o yosoni, jibuntachi ga miru koto no nai mirai no sugata o omoiegaite ita no da",
+    "en": "Ignoring short-term gain, they had envisioned a future they themselves would never see."
+   },
+   {
+    "ja": "{今|いま}では {多|おお}くの {野鳥|やちょう}が {住|す}み{着|つ}き、 {市民|しみん}の {憩|いこ}いの {場|ば}と なって いる。",
+    "romaji": "ima dewa ooku no yachou ga sumitsuki, shimin no ikoi no ba to natte iru",
+    "en": "Today many wild birds have settled there, and it has become a place of rest for citizens."
+   },
+   {
+    "ja": "{短期的|たんきてき}な {成果|せいか}ばかりが {求|もと}められる {今日|こんにち}、 その {長|なが}い {時間|じかん}{軸|じく}から {学|まな}ぶ べき ことは {多|おお}い。",
+    "romaji": "tankiteki na seika bakari ga motomerareru kon'nichi, sono nagai jikan jiku kara manabu beki koto wa ooi",
+    "en": "In today's world, where only short-term results are demanded, there is much to learn from that long time frame."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How was the forest created?",
+    "options": [
+     "It was planted by hand a hundred years ago",
+     "It grew naturally",
+     "It was moved from the mountains",
+     "It was planted ten years ago"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What did the designers aim for?",
+    "options": [
+     "A forest indistinguishable from a natural one",
+     "A park for sports",
+     "A quick profit",
+     "A garden of flowers"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What does the writer say we can learn?",
+    "options": [
+     "To think on a long time frame",
+     "To build more skyscrapers",
+     "To value short-term results",
+     "To avoid nature"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "translation-art",
+  "type": "story",
+  "title": "{翻訳|ほんやく}という {営|いとな}み",
+  "sentences": [
+   {
+    "ja": "{翻訳|ほんやく}とは、 {単|たん}に {言葉|ことば}を {置|お}き{換|か}える {作業|さぎょう}では ない。",
+    "romaji": "hon'yaku to wa, tan ni kotoba o okikaeru sagyou dewa nai",
+    "en": "Translation is not simply the work of replacing words."
+   },
+   {
+    "ja": "{原文|げんぶん}の {背後|はいご}に ある {文化|ぶんか}や {作者|さくしゃ}の {意図|いと}を {汲|く}み{取|と}り、 {別|べつ}の {言語|げんご}で {再構築|さいこうちく}する {営|いとな}みで ある。",
+    "romaji": "genbun no haigo ni aru bunka ya sakusha no ito o kumitori, betsu no gengo de saikouchiku suru itonami de aru",
+    "en": "It is the act of grasping the culture and the author's intent behind the original and rebuilding them in another language."
+   },
+   {
+    "ja": "{例|たと}えば、 {季節|きせつ}を {表|あらわ}す {言葉|ことば}{一|ひと}つ とっても、 {対応|たいおう}する {表現|ひょうげん}が {存在|そんざい}しない ことは {珍|めずら}しくない。",
+    "romaji": "tatoeba, kisetsu o arawasu kotoba hitotsu tottemo, taiou suru hyougen ga sonzai shinai koto wa mezurashikunai",
+    "en": "For example, even with a single word expressing a season, it is not unusual for no corresponding expression to exist."
+   },
+   {
+    "ja": "{熟練|じゅくれん}した {翻訳家|ほんやくか}と いえども、 {一|ひと}つの {訳語|やくご}を {決|き}める のに {何日|なんにち}も {悩|なや}む ことが ある。",
+    "romaji": "jukuren shita hon'yakuka to iedomo, hitotsu no yakugo o kimeru noni nan'nichi mo nayamu koto ga aru",
+    "en": "Even skilled translators sometimes agonize for days over choosing a single word."
+   },
+   {
+    "ja": "{優|すぐ}れた {翻訳|ほんやく}が {読者|どくしゃ}の {心|こころ}を {動|うご}かすのは、 その {見|み}えない {苦労|くろう}の {積|つ}み{重|かさ}ねが ある からに ほかならない。",
+    "romaji": "sugureta hon'yaku ga dokusha no kokoro o ugokasu no wa, sono mienai kurou no tsumikasane ga aru kara ni hokanaranai",
+    "en": "A fine translation moves readers precisely because of the accumulation of that unseen effort."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is translation, according to the writer?",
+    "options": [
+     "Rebuilding culture and intent in another language",
+     "Simply replacing words",
+     "Something machines do best",
+     "Copying the original"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What is said about seasonal words?",
+    "options": [
+     "They often have no corresponding expression",
+     "They are easy to translate",
+     "They are never used",
+     "They are the same in every language"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Why does a fine translation move readers?",
+    "options": [
+     "Because of the accumulated unseen effort",
+     "Because it is short",
+     "Because it is literal",
+     "Because it is cheap"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "board-meeting",
+  "type": "notice",
+  "title": "{定時|ていじ}{株主|かぶぬし}{総会|そうかい} {招集|しょうしゅう}ご{通知|つうち}",
+  "sentences": [
+   {
+    "ja": "{株主|かぶぬし}{各位|かくい}",
+    "romaji": "kabunushi kakui",
+    "en": "To all shareholders,"
+   },
+   {
+    "ja": "{当社|とうしゃ}{第|だい}{五十回|ごじっかい} {定時|ていじ}{株主|かぶぬし}{総会|そうかい}を {下記|かき}の とおり {開催|かいさい}いたします ので、 ご{出席|しゅっせき} くださいますよう ご{通知|つうち} {申|もう}し{上|あ}げます。",
+    "romaji": "tousha dai gojikkai teiji kabunushi soukai o kaki no toori kaisai itashimasu node, goshusseki kudasaimasuyou gotsuuchi moushiagemasu",
+    "en": "We hereby notify you that our 50th Annual General Meeting of Shareholders will be held as below, and request your attendance."
+   },
+   {
+    "ja": "{日時|にちじ}は {六月|ろくがつ} {二十六日|にじゅうろくにち}、 {午前|ごぜん} {十時|じゅうじ}、 {場所|ばしょ}は {本社|ほんしゃ} {八階|はちかい}{大会議室|だいかいぎしつ}です。",
+    "romaji": "nichiji wa rokugatsu nijuurokunichi, gozen juuji, basho wa honsha hachikai daikaigishitsu desu",
+    "en": "It will be held on June 26 at 10 a.m. in the large conference room on the eighth floor of the head office."
+   },
+   {
+    "ja": "{当日|とうじつ} ご{出席|しゅっせき}{願|ねが}えない {場合|ばあい}は、 {書面|しょめん}または インターネットに より {議決権|ぎけつけん}を {行使|こうし}する ことが できます。",
+    "romaji": "toujitsu goshusseki negaenai baai wa, shomen mata wa intaanetto ni yori giketsuken o koushi suru koto ga dekimasu",
+    "en": "If you cannot attend on the day, you may exercise your voting rights in writing or via the internet."
+   },
+   {
+    "ja": "その {際|さい}は、 {前日|ぜんじつ}の {午後|ごご} {五時|ごじ}までに {行使|こうし}して いただきますよう お{願|ねが}い{申|もう}し{上|あ}げます。",
+    "romaji": "sono sai wa, zenjitsu no gogo goji made ni koushi shite itadakimasuyou onegaimoushiagemasu",
+    "en": "In that case, please exercise them by 5 p.m. on the previous day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where will the meeting be held?",
+    "options": [
+     "The large conference room at head office",
+     "A hotel ballroom",
+     "Online only",
+     "A public hall"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How can shareholders vote if they cannot attend?",
+    "options": [
+     "In writing or via the internet",
+     "By phone",
+     "Through a friend only",
+     "They cannot vote"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What is the voting deadline for absentees?",
+    "options": [
+     "5 p.m. the day before",
+     "Noon on the day",
+     "One week before",
+     "Any time on the day"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "nursing-care",
+  "type": "story",
+  "title": "{介護|かいご}と {仕事|しごと}",
+  "sentences": [
+   {
+    "ja": "{高齢化|こうれいか}が {進|すす}む {中|なか}、 {親|おや}の {介護|かいご}の ために {離職|りしょく}を {余儀|よぎ}なく される {人|ひと}が {後|あと}を {絶|た}たない。",
+    "romaji": "koureika ga susumu naka, oya no kaigo no tame ni rishoku o yoginaku sareru hito ga ato o tatanai",
+    "en": "As society ages, there is no end to people forced to leave their jobs to care for their parents."
+   },
+   {
+    "ja": "{働|はたら}き{盛|ざか}りの {世代|せだい}が {職場|しょくば}を {去|さ}る ことは、 {本人|ほんにん}のみ ならず {企業|きぎょう}に とっても {大|おお}きな {損失|そんしつ}で ある。",
+    "romaji": "hatarakizakari no sedai ga shokuba o saru koto wa, hon'nin nomi narazu kigyou ni tottemo ooki na sonshitsu de aru",
+    "en": "Workers in their prime leaving the workplace is a great loss not only for them but also for companies."
+   },
+   {
+    "ja": "こうした {状況|じょうきょう}を {受|う}け、 {介護|かいご}{休暇|きゅうか}や {短時間|たんじかん}{勤務|きんむ}の {制度|せいど}を {整|ととの}える {企業|きぎょう}も {出|で}て きた。",
+    "romaji": "koushita joukyou o uke, kaigo kyuuka ya tanjikan kinmu no seido o totonoeru kigyou mo dete kita",
+    "en": "In response to this situation, some companies have begun putting in place care leave and shorter working-hour systems."
+   },
+   {
+    "ja": "とはいえ、 {制度|せいど}が あっても、 {周囲|しゅうい}への {遠慮|えんりょ}から {利用|りよう}を ためらう {社員|しゃいん}は {少|すく}なくない。",
+    "romaji": "to wa ie, seido ga attemo, shuui e no enryo kara riyou o tamerau shain wa sukunakunai",
+    "en": "Even so, many employees hesitate to use these systems out of consideration for those around them, even when they exist."
+   },
+   {
+    "ja": "{制度|せいど}を {作|つく}る だけでなく、 {誰|だれ}もが {気兼|きが}ね なく {使|つか}える {職場|しょくば}の {雰囲気|ふんいき}{作|づく}りが {欠|か}かせない。",
+    "romaji": "seido o tsukuru dake de naku, dare mo ga kigane naku tsukaeru shokuba no fun'iki zukuri ga kakasenai",
+    "en": "Besides creating systems, building a workplace atmosphere where anyone can use them without hesitation is essential."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem is described?",
+    "options": [
+     "People leaving jobs to care for parents",
+     "Companies hiring too many people",
+     "Young people refusing to work",
+     "Parents moving abroad"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "Why do some employees not use the systems?",
+    "options": [
+     "Out of consideration for those around them",
+     "The systems cost money",
+     "They do not know about them",
+     "Their parents refuse care"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What does the writer say is essential?",
+    "options": [
+     "An atmosphere where anyone can use the systems",
+     "Longer working hours",
+     "Fewer systems",
+     "Higher salaries only"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "award-speech",
+  "type": "message",
+  "title": "{受賞|じゅしょう}の ことば",
+  "sentences": [
+   {
+    "ja": "この{度|たび}は {栄|は}えある {賞|しょう}を {賜|たまわ}り、 {身|み}に {余|あま}る {光栄|こうえい}に {存|ぞん}じます。",
+    "romaji": "konotabi wa haearu shou o tamawari, mi ni amaru kouei ni zonjimasu",
+    "en": "I am deeply honored, more than I deserve, to receive this prestigious award."
+   },
+   {
+    "ja": "{本作|ほんさく}は、 {十年|じゅうねん}{前|まえ}に {故郷|こきょう}を {襲|おそ}った {水害|すいがい}を {題材|だいざい}と して います。",
+    "romaji": "honsaku wa, juunen mae ni kokyou o osotta suigai o daizai to shite imasu",
+    "en": "This work takes as its subject the flood that struck my hometown ten years ago."
+   },
+   {
+    "ja": "{執筆|しっぴつ}に {当|あ}たっては、 {被災|ひさい}された {方々|かたがた}の {記憶|きおく}を {傷|きず}つけまいと、 {何度|なんど}も {筆|ふで}が {止|と}まりました。",
+    "romaji": "shippitsu ni atatte wa, hisai sareta katagata no kioku o kizutsukemai to, nando mo fude ga tomarimashita",
+    "en": "While writing, my pen stopped many times as I tried not to hurt the memories of those affected."
+   },
+   {
+    "ja": "それでも {書|か}き{上|あ}げる ことが できたのは、 {取材|しゅざい}に {応|おう}じて くださった {皆様|みなさま}の おかげに ほかなりません。",
+    "romaji": "sore demo kakiageru koto ga dekita no wa, shuzai ni oujite kudasatta minasama no okage ni hokanarimasen",
+    "en": "That I was still able to finish it is entirely thanks to all those who agreed to be interviewed."
+   },
+   {
+    "ja": "この {賞|しょう}を {励|はげ}みに、 {今後|こんご}も {記憶|きおく}を {未来|みらい}へ {繋|つな}ぐ {作品|さくひん}を {書|か}き{続|つづ}けて まいります。",
+    "romaji": "kono shou o hagemi ni, kongo mo kioku o mirai e tsunagu sakuhin o kakitsuzukete mairimasu",
+    "en": "With this award as encouragement, I will keep writing works that pass memories on to the future."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the work about?",
+    "options": [
+     "A flood in the writer's hometown",
+     "A war abroad",
+     "A love story",
+     "A famous athlete"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Why did the writer's pen stop many times?",
+    "options": [
+     "They did not want to hurt survivors' memories",
+     "They were busy",
+     "They lost their notes",
+     "They were ill"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Whom does the writer thank for finishing the work?",
+    "options": [
+     "The people who agreed to be interviewed",
+     "Their publisher only",
+     "Their family only",
+     "The award committee"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "data-privacy",
+  "type": "story",
+  "title": "{便利|べんり}さの {代償|だいしょう}",
+  "sentences": [
+   {
+    "ja": "{無料|むりょう}で {使|つか}える {検索|けんさく}サービスや {地図|ちず}アプリは、 {今|いま}や {生活|せいかつ}に {欠|か}かせない {存在|そんざい}と なった。",
+    "romaji": "muryou de tsukaeru kensaku saabisu ya chizu apuri wa, ima ya seikatsu ni kakasenai sonzai to natta",
+    "en": "Free search services and map apps have now become indispensable to daily life."
+   },
+   {
+    "ja": "だが、 {我々|われわれ}は {本当|ほんとう}に {何|なに}も {支払|しはら}って いない のだろうか。",
+    "romaji": "da ga, wareware wa hontou ni nani mo shiharatte inai no darou ka",
+    "en": "But are we really paying nothing?"
+   },
+   {
+    "ja": "{実際|じっさい}には、 {行動|こうどう}{履歴|りれき}や {興味|きょうみ}{関心|かんしん}と いった {個人|こじん}{情報|じょうほう}が、 {広告|こうこく}の {精度|せいど}を {高|たか}める ために {収集|しゅうしゅう}されて いる。",
+    "romaji": "jissai ni wa, koudou rireki ya kyoumi kanshin to itta kojin jouhou ga, koukoku no seido o takameru tame ni shuushuu sarete iru",
+    "en": "In reality, personal information such as our activity history and interests is being collected to make advertising more precise."
+   },
+   {
+    "ja": "{便利|べんり}さと {引|ひ}き{換|か}えに、 {自|みずか}らの {情報|じょうほう}を {差|さ}し{出|だ}して いる と {言|い}っても {過言|かごん}では ない。",
+    "romaji": "benrisa to hikikae ni, mizukara no jouhou o sashidashite iru to ittemo kagon dewa nai",
+    "en": "It is no exaggeration to say that we are handing over our own information in exchange for convenience."
+   },
+   {
+    "ja": "サービスを {拒|こば}む のは {現実的|げんじつてき}で ない に せよ、 {少|すく}なくとも その {仕組|しく}みを {理解|りかい}した {上|うえ}で {利用|りよう}すべき だろう。",
+    "romaji": "saabisu o kobamu no wa genjitsuteki de nai ni seyo, sukunakutomo sono shikumi o rikai shita ue de riyou subeki darou",
+    "en": "Even if refusing these services is unrealistic, we should at least use them with an understanding of how they work."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What has become indispensable?",
+    "options": [
+     "Free search and map services",
+     "Paid newspapers",
+     "Landline phones",
+     "Paper maps"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What is collected, according to the writer?",
+    "options": [
+     "Personal information such as activity history",
+     "Only names",
+     "Bank passwords",
+     "Nothing at all"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What does the writer recommend?",
+    "options": [
+     "Using the services with understanding of how they work",
+     "Refusing all services",
+     "Paying for every app",
+     "Never using maps"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "scholarship",
+  "type": "notice",
+  "title": "{給付型|きゅうふがた}{奨学金|しょうがくきん} {募集|ぼしゅう}{要項|ようこう}",
+  "sentences": [
+   {
+    "ja": "{本|ほん}{財団|ざいだん}では、 {経済的|けいざいてき}な {理由|りゆう}に より {修学|しゅうがく}が {困難|こんなん}な {学生|がくせい}を {対象|たいしょう}に、 {返済|へんさい}{不要|ふよう}の {奨学金|しょうがくきん}を {給付|きゅうふ}します。",
+    "romaji": "hon zaidan dewa, keizaiteki na riyuu ni yori shuugaku ga kon'nan na gakusei o taishou ni, hensai fuyou no shougakukin o kyuufu shimasu",
+    "en": "Our foundation provides scholarships that need not be repaid to students for whom study is difficult for financial reasons."
+   },
+   {
+    "ja": "{給付|きゅうふ}{額|がく}は {月額|げつがく} {五万円|ごまんえん}で、 {卒業|そつぎょう}までの {最長|さいちょう} {四年間|よねんかん} {支給|しきゅう}されます。",
+    "romaji": "kyuufu gaku wa getsugaku goman'en de, sotsugyou made no saichou yonenkan shikyuu saremasu",
+    "en": "The amount is 50,000 yen a month, paid for up to four years until graduation."
+   },
+   {
+    "ja": "{応募|おうぼ}に {当|あ}たっては、 {成績|せいせき}{証明書|しょうめいしょ}に {加|くわ}え、 {将来|しょうらい}の {目標|もくひょう}に {関|かん}する {小論文|しょうろんぶん}の {提出|ていしゅつ}を {求|もと}めます。",
+    "romaji": "oubo ni atatte wa, seiseki shoumeisho ni kuwae, shourai no mokuhyou ni kansuru shouronbun no teishutsu o motomemasu",
+    "en": "To apply, in addition to an academic transcript, you must submit a short essay about your future goals."
+   },
+   {
+    "ja": "{選考|せんこう}は {書類|しょるい}{審査|しんさ}と {面接|めんせつ}に より {行|おこな}い、 {国籍|こくせき}の いかんを {問|と}いません。",
+    "romaji": "senkou wa shorui shinsa to mensetsu ni yori okonai, kokuseki no ikan o toimasen",
+    "en": "Selection is by document screening and interview, regardless of nationality."
+   },
+   {
+    "ja": "{提出|ていしゅつ}{期限|きげん}を {過|す}ぎた {書類|しょるい}は、 {理由|りゆう}の いかんに かかわらず {受理|じゅり}しません ので ご{注意|ちゅうい} ください。",
+    "romaji": "teishutsu kigen o sugita shorui wa, riyuu no ikan ni kakawarazu juri shimasen node gochuui kudasai",
+    "en": "Please note that documents received after the deadline will not be accepted for any reason."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who is the scholarship for?",
+    "options": [
+     "Students who struggle to study for financial reasons",
+     "Top athletes only",
+     "Foreign students only",
+     "Graduate students only"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What must applicants submit besides a transcript?",
+    "options": [
+     "An essay about future goals",
+     "A letter from a parent",
+     "A photo",
+     "A bank statement"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What happens to late documents?",
+    "options": [
+     "They are not accepted for any reason",
+     "They are accepted with a fee",
+     "They are reviewed next year",
+     "They are accepted if the reason is good"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "mentor-letter",
+  "type": "message",
+  "title": "{恩師|おんし}への {手紙|てがみ}",
+  "sentences": [
+   {
+    "ja": "{拝啓|はいけい}　{木々|きぎ}の {緑|みどり}が {深|ふか}まる {季節|きせつ}と なりましたが、 {先生|せんせい}には お{変|か}わり なく お{過|す}ごしの ことと {存|ぞん}じます。",
+    "romaji": "haikei kigi no midori ga fukamaru kisetsu to narimashita ga, sensei ni wa okawari naku osugoshi no koto to zonjimasu",
+    "en": "Dear Professor, the trees are growing deeper green, and I trust you are as well as ever."
+   },
+   {
+    "ja": "{先日|せんじつ}、 {研究|けんきゅう}{成果|せいか}が {学会|がっかい}で {評価|ひょうか}され、 {賞|しょう}を いただく ことが できました。",
+    "romaji": "senjitsu, kenkyuu seika ga gakkai de hyouka sare, shou o itadaku koto ga dekimashita",
+    "en": "The other day my research results were recognized at an academic conference, and I received an award."
+   },
+   {
+    "ja": "{振|ふ}り{返|かえ}れば、 {研究|けんきゅう}が {行|い}き{詰|づ}まり、 {諦|あきら}めかけた {私|わたし}を {励|はげ}まして くださったのは {先生|せんせい}でした。",
+    "romaji": "furikaereba, kenkyuu ga ikizumari, akiramekaketa watashi o hagemashite kudasatta no wa sensei deshita",
+    "en": "Looking back, it was you who encouraged me when my research had hit a wall and I was about to give up."
+   },
+   {
+    "ja": "「{結果|けっか}より {問|と}いを {立|た}て{続|つづ}ける ことが {大切|たいせつ}だ」という お{言葉|ことば}は、 {今|いま}も {私|わたし}の {支|ささ}えと なって います。",
+    "romaji": "\"kekka yori toi o tatetsuzukeru koto ga taisetsuda\" to iu okotoba wa, ima mo watashi no sasae to natte imasu",
+    "en": "Your words, \"Continuing to ask questions matters more than results,\" still support me today."
+   },
+   {
+    "ja": "{改|あらた}めて {心|こころ}より {感謝|かんしゃ} {申|もう}し{上|あ}げます。　{敬具|けいぐ}",
+    "romaji": "aratamete kokoro yori kansha moushiagemasu keigu",
+    "en": "Once again, I thank you from the bottom of my heart. Sincerely,"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What news does the writer share?",
+    "options": [
+     "They received an award for their research",
+     "They are getting married",
+     "They changed jobs",
+     "They are moving abroad"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "When did the teacher encourage the writer?",
+    "options": [
+     "When their research hit a wall",
+     "Before an entrance exam",
+     "During a sports match",
+     "After graduation"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What words still support the writer?",
+    "options": [
+     "Asking questions matters more than results",
+     "Results are everything",
+     "Never take a rest",
+     "Work faster than others"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "local-dialect",
+  "type": "story",
+  "title": "{方言|ほうげん}の {行方|ゆくえ}",
+  "sentences": [
+   {
+    "ja": "テレビや インターネットの {普及|ふきゅう}に より、 {若|わか}い {世代|せだい}を {中心|ちゅうしん}に {方言|ほうげん}を {話|はな}す {人|ひと}が {減|へ}りつつ ある。",
+    "romaji": "terebi ya intaanetto no fukyuu ni yori, wakai sedai o chuushin ni hougen o hanasu hito ga heritsutsu aru",
+    "en": "With the spread of television and the internet, fewer people, mainly young ones, speak dialects."
+   },
+   {
+    "ja": "{標準語|ひょうじゅんご}が {全国|ぜんこく} どこでも {通|つう}じる {便利|べんり}さは {言|い}うまでも ない。",
+    "romaji": "hyoujungo ga zenkoku doko demo tsuujiru benrisa wa iu made mo nai",
+    "en": "The convenience of standard Japanese being understood anywhere in the country goes without saying."
+   },
+   {
+    "ja": "しかし、 {方言|ほうげん}には、 その {土地|とち}ならではの {暮|く}らしや {感覚|かんかく}が {刻|きざ}み{込|こ}まれて いる。",
+    "romaji": "shikashi, hougen ni wa, sono tochi nara dewa no kurashi ya kankaku ga kizamikomarete iru",
+    "en": "But dialects carry the way of life and sensibilities unique to their region."
+   },
+   {
+    "ja": "{一|ひと}つの {方言|ほうげん}が {失|うしな}われる ことは、 {一|ひと}つの {文化|ぶんか}が {消|き}える ことに {等|ひと}しい と {言|い}う {研究者|けんきゅうしゃ}も いる。",
+    "romaji": "hitotsu no hougen ga ushinawareru koto wa, hitotsu no bunka ga kieru koto ni hitoshii to iu kenkyuusha mo iru",
+    "en": "Some researchers say that losing a dialect is equivalent to a culture disappearing."
+   },
+   {
+    "ja": "{近年|きんねん}、 {地元|じもと}の {高校生|こうこうせい}が {方言|ほうげん}で {劇|げき}を {演|えん}じる など、 {継承|けいしょう}の {試|こころ}みも {始|はじ}まって いる。",
+    "romaji": "kin'nen, jimoto no koukousei ga hougen de geki o enjiru nado, keishou no kokoromi mo hajimatte iru",
+    "en": "In recent years, efforts to pass dialects on have begun, such as local high school students performing plays in dialect."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why are fewer people speaking dialects?",
+    "options": [
+     "TV and the internet spread",
+     "Schools ban them",
+     "Dialects are hard",
+     "People move abroad"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What do dialects carry, according to the passage?",
+    "options": [
+     "Local ways of life and sensibilities",
+     "Only old words",
+     "Foreign influence",
+     "Nothing important"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What effort is mentioned at the end?",
+    "options": [
+     "High school students performing plays in dialect",
+     "A new dialect dictionary app",
+     "A law to protect dialects",
+     "Dialect classes for adults"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "lab-safety",
+  "type": "notice",
+  "title": "{実験室|じっけんしつ} {利用|りよう}{上|じょう}の {注意|ちゅうい}",
+  "sentences": [
+   {
+    "ja": "{実験室|じっけんしつ}への {入室|にゅうしつ}に {際|さい}しては、 {必|かなら}ず {白衣|はくい}と {保護|ほご}{眼鏡|めがね}を {着用|ちゃくよう}する こと。",
+    "romaji": "jikkenshitsu e no nyuushitsu ni saishite wa, kanarazu hakui to hogo megane o chakuyou suru koto",
+    "en": "When entering the laboratory, always wear a lab coat and safety glasses."
+   },
+   {
+    "ja": "{薬品|やくひん}を {使用|しよう}する {際|さい}は、 {事前|じぜん}に {指導|しどう}{教員|きょういん}の {許可|きょか}を {得|え}なければ ならない。",
+    "romaji": "yakuhin o shiyou suru sai wa, jizen ni shidou kyouin no kyoka o enakereba naranai",
+    "en": "Before using chemicals, you must obtain permission from your supervising instructor."
+   },
+   {
+    "ja": "{夜間|やかん}および {休日|きゅうじつ}に {単独|たんどく}で {実験|じっけん}を {行|おこな}う ことは、 {理由|りゆう}の いかんを {問|と}わず {禁止|きんし}する。",
+    "romaji": "yakan oyobi kyuujitsu ni tandoku de jikken o okonau koto wa, riyuu no ikan o towazu kinshi suru",
+    "en": "Conducting experiments alone at night or on holidays is prohibited for any reason."
+   },
+   {
+    "ja": "{万一|まんいち}、 {薬品|やくひん}が {皮膚|ひふ}に {付着|ふちゃく}した {場合|ばあい}は、 {直|ただ}ちに {大量|たいりょう}の {水|みず}で {洗|あら}い{流|なが}す こと。",
+    "romaji": "man'ichi, yakuhin ga hifu ni fuchaku shita baai wa, tadachi ni tairyou no mizu de arainagasu koto",
+    "en": "If a chemical gets on your skin, wash it off immediately with plenty of water."
+   },
+   {
+    "ja": "{事故|じこ}が {発生|はっせい}した {際|さい}は、 {規模|きぼ}の {大小|だいしょう}に かかわらず {速|すみ}やかに {報告|ほうこく}する こと。",
+    "romaji": "jiko ga hassei shita sai wa, kibo no daishou ni kakawarazu sumiyaka ni houkoku suru koto",
+    "en": "If an accident occurs, report it promptly regardless of its size."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What must be worn in the lab?",
+    "options": [
+     "A lab coat and safety glasses",
+     "Gloves only",
+     "A mask only",
+     "Nothing special"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What is prohibited?",
+    "options": [
+     "Experimenting alone at night or on holidays",
+     "Using water",
+     "Working in groups",
+     "Reporting accidents"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What should you do after an accident?",
+    "options": [
+     "Report it promptly, whatever its size",
+     "Report only large accidents",
+     "Clean up and say nothing",
+     "Wait until the next day"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "slow-reading",
+  "type": "story",
+  "title": "{遅読|ちどく}の すすめ",
+  "sentences": [
+   {
+    "ja": "{情報|じょうほう}が {溢|あふ}れる {現代|げんだい}に おいて、 {速読|そくどく}の {技術|ぎじゅつ}が もてはやされて {久|ひさ}しい。",
+    "romaji": "jouhou ga afureru gendai ni oite, sokudoku no gijutsu ga motehayasarete hisashii",
+    "en": "In our information-flooded age, speed-reading techniques have long been in vogue."
+   },
+   {
+    "ja": "{確|たし}かに、 {大量|たいりょう}の {資料|しりょう}を {短時間|たんじかん}で {処理|しょり}する には {有効|ゆうこう}だろう。",
+    "romaji": "tashika ni, tairyou no shiryou o tanjikan de shori suru ni wa yuukou darou",
+    "en": "Certainly, they are probably effective for processing large amounts of material in a short time."
+   },
+   {
+    "ja": "だが、 {優|すぐ}れた {文学|ぶんがく}{作品|さくひん}とも なると、 {急|いそ}いで {読|よ}む ことは かえって {損|そん}に なりかねない。",
+    "romaji": "da ga, sugureta bungaku sakuhin to mo naru to, isoide yomu koto wa kaette son ni narikanenai",
+    "en": "But when it comes to great works of literature, reading in a hurry can actually be a loss."
+   },
+   {
+    "ja": "{一文|いちぶん}ごとに {立|た}ち{止|ど}まり、 {作者|さくしゃ}が なぜ その {言葉|ことば}を {選|えら}んだのかを {考|かんが}えて こそ、 {作品|さくひん}の {奥行|おくゆ}きが {見|み}えて くる。",
+    "romaji": "ichibun goto ni tachidomari, sakusha ga naze sono kotoba o eranda no ka o kangaete koso, sakuhin no okuyuki ga miete kuru",
+    "en": "Only by pausing at each sentence and thinking about why the author chose those words does the depth of the work come into view."
+   },
+   {
+    "ja": "{時|とき}には {時計|とけい}を {気|き}に せず、 {一冊|いっさつ}の {本|ほん}と じっくり {向|む}き{合|あ}って みては どうだろうか。",
+    "romaji": "toki ni wa tokei o ki ni sezu, issatsu no hon to jikkuri mukiatte mite wa dou darou ka",
+    "en": "Why not occasionally forget the clock and take your time with a single book?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "When are speed-reading techniques useful?",
+    "options": [
+     "For processing a lot of material quickly",
+     "For reading poetry",
+     "For learning to write",
+     "For memorizing books"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What reveals the depth of a literary work?",
+    "options": [
+     "Pausing to think about the author's word choices",
+     "Reading as many books as possible",
+     "Reading reviews first",
+     "Skipping difficult parts"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What does the writer suggest?",
+    "options": [
+     "Taking your time with a single book",
+     "Learning speed reading",
+     "Reading only summaries",
+     "Reading on a schedule"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "policy-change",
+  "type": "message",
+  "title": "{人事|じんじ}{制度|せいど}{改定|かいてい}に ついて",
+  "sentences": [
+   {
+    "ja": "{社員|しゃいん}{各位|かくい}",
+    "romaji": "shain kakui",
+    "en": "To all employees,"
+   },
+   {
+    "ja": "{働|はたら}き{方|かた}の {多様化|たようか}に {対応|たいおう}する ため、 {来年度|らいねんど}より {評価|ひょうか}{制度|せいど}を {抜本的|ばっぽんてき}に {見直|みなお}す ことと しました。",
+    "romaji": "hatarakikata no tayouka ni taiou suru tame, rainendo yori hyouka seido o bapponteki ni minaosu koto to shimashita",
+    "en": "To respond to the diversification of working styles, we have decided to fundamentally review the evaluation system from next fiscal year."
+   },
+   {
+    "ja": "{従来|じゅうらい}の {年功|ねんこう}{序列|じょれつ}を {改|あらた}め、 {年齢|ねんれい}や {勤続|きんぞく}{年数|ねんすう}の いかんに よらず、 {成果|せいか}と {役割|やくわり}に {応|おう}じて {処遇|しょぐう}を {決定|けってい}します。",
+    "romaji": "juurai no nenkou joretsu o aratame, nenrei ya kinzoku nensuu no ikan ni yorazu, seika to yakuwari ni oujite shoguu o kettei shimasu",
+    "en": "Replacing the traditional seniority system, treatment will be decided according to results and roles, regardless of age or years of service."
+   },
+   {
+    "ja": "{評価|ひょうか}は {年|ねん}{二回|にかい}、 {上司|じょうし}との {面談|めんだん}を {経|へ}て {行|おこな}われます。",
+    "romaji": "hyouka wa nen nikai, joushi to no mendan o hete okonawaremasu",
+    "en": "Evaluations will take place twice a year, after a meeting with one's supervisor."
+   },
+   {
+    "ja": "{制度|せいど}の {詳細|しょうさい}に ついては、 {各|かく}{部署|ぶしょ}で {説明会|せつめいかい}を {開催|かいさい}します ので、 {必|かなら}ず ご{参加|さんか} ください。　{人事部|じんじぶ}",
+    "romaji": "seido no shousai ni tsuite wa, kaku busho de setsumeikai o kaisai shimasu node, kanarazu gosanka kudasai jinjibu",
+    "en": "Briefings on the details of the system will be held in each department, so please be sure to attend. Human Resources"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What will treatment be based on?",
+    "options": [
+     "Results and roles",
+     "Age",
+     "Years of service",
+     "Education"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How often will evaluations be held?",
+    "options": [
+     "Twice a year",
+     "Once a month",
+     "Every three years",
+     "Once a year"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "How will employees learn the details?",
+    "options": [
+     "At briefings in each department",
+     "By reading a website only",
+     "From the newspaper",
+     "At a company trip"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "grief-and-tea",
+  "type": "story",
+  "title": "{一服|いっぷく}の {茶|ちゃ}",
+  "sentences": [
+   {
+    "ja": "{母|はは}を {亡|な}くして {以来|いらい}、 {私|わたし}は {何|なに}を して いても {心|こころ}が {晴|は}れない {日々|ひび}を {送|おく}って いた。",
+    "romaji": "haha o nakushite irai, watashi wa nani o shite itemo kokoro ga harenai hibi o okutte ita",
+    "en": "Since losing my mother, I had been living days when nothing could lift my spirits."
+   },
+   {
+    "ja": "そんな {折|おり}、 {母|はは}が {長年|ながねん} {通|かよ}って いた {茶道|さどう}{教室|きょうしつ}の {先生|せんせい}から {一通|いっつう}の {手紙|てがみ}が {届|とど}いた。",
+    "romaji": "son'na ori, haha ga naganen kayotte ita sadou kyoushitsu no sensei kara ittsuu no tegami ga todoita",
+    "en": "At such a time, a letter arrived from the teacher of the tea ceremony class my mother had attended for many years."
+   },
+   {
+    "ja": "{誘|さそ}われる ままに {教室|きょうしつ}を {訪|おとず}れると、 {先生|せんせい}は {黙|だま}って {一服|いっぷく}の お{茶|ちゃ}を {点|た}てて くれた。",
+    "romaji": "sasowareru mama ni kyoushitsu o otozureru to, sensei wa damatte ippuku no ocha o tatete kureta",
+    "en": "When I visited the class as invited, the teacher silently prepared a bowl of tea for me."
+   },
+   {
+    "ja": "{湯|ゆ}の {沸|わ}く {音|おと}を {聞|き}きながら {茶碗|ちゃわん}を {手|て}に {取|と}ると、 {不思議|ふしぎ}と {涙|なみだ}が {溢|あふ}れずには いられなかった。",
+    "romaji": "yu no waku oto o kikinagara chawan o te ni toru to, fushigi to namida ga afurezu ni wa irarenakatta",
+    "en": "As I held the tea bowl listening to the sound of boiling water, strangely, I could not hold back my tears."
+   },
+   {
+    "ja": "{言葉|ことば}を {尽|つ}くす より {深|ふか}い {慰|なぐさ}めが ある ことを、 {私|わたし}は その {日|ひ} {初|はじ}めて {知|し}った。",
+    "romaji": "kotoba o tsukusu yori fukai nagusame ga aru koto o, watashi wa sono hi hajimete shitta",
+    "en": "That day, I learned for the first time that there is a consolation deeper than any words."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who sent the letter?",
+    "options": [
+     "The mother's tea ceremony teacher",
+     "A childhood friend",
+     "The writer's boss",
+     "A doctor"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What did the teacher do when the writer visited?",
+    "options": [
+     "Silently prepared a bowl of tea",
+     "Gave a long speech",
+     "Showed old photos",
+     "Asked the writer to join the class"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What did the writer learn that day?",
+    "options": [
+     "There is consolation deeper than words",
+     "Tea ceremony is difficult",
+     "Their mother kept secrets",
+     "Grief passes quickly"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ }
+]

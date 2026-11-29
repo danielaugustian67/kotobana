@@ -1,0 +1,45 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+*.iml
+.idea/
+/coverage/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Kept local: the old app, backups and working notes, downloaded sources, build output
+/Previous-app/
+/backup/
+/.superpowers/
+/backend/.superpowers/
+/dataset/JMdict_e.gz
+/dataset/kanjivg-*.zip
+/tool/dictionary/output/
+/tool/dictionary/sources/
+/backend/backend.exe
+/backend/kotobana.db
+/backend/.env*
+!/backend/.env.development.example
+# Not part of Kotobana: a separate Playwright script (has a login) and its tooling; Kotlin crash logs
+/tests/
+/package.json
+/package-lock.json
+/playwright.config.ts
+/node_modules/
+/playwright-report/
+/test-results/
+/android/.kotlin/

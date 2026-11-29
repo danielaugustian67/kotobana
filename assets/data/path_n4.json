@@ -1,0 +1,5955 @@
+[
+ {
+  "id": "goal-n4-casual-talk",
+  "title": "Casual talk",
+  "canDo": "Talk with friends in plain, casual Japanese.",
+  "words": [
+   "僕",
+   "君|きみ",
+   "君|くん",
+   "ちゃん",
+   "彼",
+   "彼女",
+   "彼ら",
+   "うん",
+   "ああ",
+   "こう",
+   "あんな",
+   "そんな",
+   "そんなに",
+   "あ"
+  ],
+  "kanji": [
+   {
+    "kanji": "同",
+    "meaning": "same; agree",
+    "words": [
+     [
+      "同じ",
+      "おなじ"
+     ],
+     [
+      "共同",
+      "きょうどう"
+     ]
+    ]
+   },
+   {
+    "kanji": "広",
+    "meaning": "wide; broad",
+    "words": [
+     [
+      "背広",
+      "せびろ"
+     ],
+     [
+      "広い",
+      "ひろい"
+     ]
+    ]
+   },
+   {
+    "kanji": "古",
+    "meaning": "old",
+    "words": [
+     [
+      "古い",
+      "ふるい"
+     ],
+     [
+      "中古",
+      "ちゅうこ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "plain-form",
+   "darou"
+  ],
+  "sentences": [
+   {
+    "ja": "{僕|ぼく}は / {明日|あした} / {学校|がっこう}へ{行|い}く。",
+    "romaji": "boku wa / ashita / gakkou e iku",
+    "en": "I'm going to school tomorrow."
+   },
+   {
+    "ja": "うん、 / {彼女|かのじょ}は / {来|こ}ない。",
+    "romaji": "un / kanojo wa / konai",
+    "en": "Yeah, she isn't coming."
+   },
+   {
+    "ja": "{彼|かれ}は / たぶん / {来|く}るだろう。",
+    "romaji": "kare wa / tabun / kuru darou",
+    "en": "He'll probably come."
+   },
+   {
+    "ja": "あ、 / {雨|あめ}だ。",
+    "romaji": "a / ame da",
+    "en": "Oh, it's raining."
+   },
+   {
+    "ja": "{君|きみ}も / {一緒|いっしょ}に{行|い}く？",
+    "romaji": "kimi mo / issho ni iku",
+    "en": "Are you coming too?"
+   },
+   {
+    "ja": "{田中|たなか}{君|くん}は / どこにいる？",
+    "romaji": "tanaka kun wa / doko ni iru",
+    "en": "Where is Tanaka?"
+   },
+   {
+    "ja": "ゆみちゃんは / そんなに{高|たか}い{本|ほん}を / {買|か}ったの？",
+    "romaji": "yumi chan wa / sonnani takai hon o / katta no",
+    "en": "Did Yumi buy such an expensive book?"
+   },
+   {
+    "ja": "ああ、 / そんな{人|ひと}は / {知|し}らない。",
+    "romaji": "aa / sonna hito wa / shiranai",
+    "en": "Oh, I don't know anyone like that."
+   },
+   {
+    "ja": "{名前|なまえ}は / こう{書|か}く。",
+    "romaji": "namae wa / kou kaku",
+    "en": "You write the name like this."
+   },
+   {
+    "ja": "{彼ら|かれら}は / あんな{大|おお}きい{家|いえ}に / {住|す}んでいるだろう。",
+    "romaji": "karera wa / anna ookii ie ni / sunde iru darou",
+    "en": "They probably live in a big house like that."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-oops",
+  "title": "Oops!",
+  "canDo": "Say that something broke, got lost or was left as it was.",
+  "words": [
+   "壊す",
+   "壊れる",
+   "割れる",
+   "折る",
+   "折れる",
+   "落す",
+   "落る",
+   "無くなる",
+   "忘れ物",
+   "汚れる",
+   "ぬれる",
+   "乾く",
+   "鏡",
+   "ガラス",
+   "ごみ",
+   "捨てる"
+  ],
+  "kanji": [
+   {
+    "kanji": "問",
+    "meaning": "question; ask",
+    "words": [
+     [
+      "質問",
+      "しつもん"
+     ],
+     [
+      "問題",
+      "もんだい"
+     ]
+    ]
+   },
+   {
+    "kanji": "有",
+    "meaning": "possess; have",
+    "words": [
+     [
+      "有名",
+      "ゆうめい"
+     ],
+     [
+      "有る",
+      "ある"
+     ]
+    ]
+   },
+   {
+    "kanji": "悪",
+    "meaning": "bad; vice",
+    "words": [
+     [
+      "悪い",
+      "わるい"
+     ],
+     [
+      "悪魔",
+      "あくま"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-shimau",
+   "ta-mama"
+  ],
+  "sentences": [
+   {
+    "ja": "{鏡|かがみ}が / {割|わ}れてしまいました。",
+    "romaji": "kagami ga / warete shimaimashita",
+    "en": "The mirror broke."
+   },
+   {
+    "ja": "{弟|おとうと}が / {私|わたし}のカメラを / {壊|こわ}してしまいました。",
+    "romaji": "otouto ga / watashi no kamera o / kowashite shimaimashita",
+    "en": "My little brother broke my camera."
+   },
+   {
+    "ja": "{財布|さいふ}が / {無|な}くなってしまいました。",
+    "romaji": "saifu ga / nakunatte shimaimashita",
+    "en": "My wallet is gone."
+   },
+   {
+    "ja": "ガラスの{窓|まど}を / {開|あ}けたまま / {出|で}かけました。",
+    "romaji": "garasu no mado o / aketa mama / dekakemashita",
+    "en": "I went out leaving the glass window open."
+   },
+   {
+    "ja": "{雨|あめ}で / {服|ふく}が / ぬれてしまいました。",
+    "romaji": "ame de / fuku ga / nurete shimaimashita",
+    "en": "My clothes got wet in the rain."
+   },
+   {
+    "ja": "{鏡|かがみ}は / {割|わ}れたままです。",
+    "romaji": "kagami wa / wareta mama desu",
+    "en": "The mirror is still broken."
+   },
+   {
+    "ja": "{古|ふる}い{雑誌|ざっし}を / {捨|す}ててしまいました。",
+    "romaji": "furui zasshi o / sutete shimaimashita",
+    "en": "I threw away the old magazines."
+   },
+   {
+    "ja": "{電車|でんしゃ}に / {忘れ物|わすれもの}を / しました。",
+    "romaji": "densha ni / wasuremono o / shimashita",
+    "en": "I left something on the train."
+   },
+   {
+    "ja": "ごみを / {道|みち}に / {捨|す}てないでください。",
+    "romaji": "gomi o / michi ni / sutenaide kudasai",
+    "en": "Please don't throw rubbish on the road."
+   },
+   {
+    "ja": "{傘|かさ}が / {風|かぜ}で / {折|お}れてしまいました。",
+    "romaji": "kasa ga / kaze de / orete shimaimashita",
+    "en": "My umbrella broke in the wind."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-getting-ready",
+  "title": "Getting ready",
+  "canDo": "Get things ready ahead of time and keep to a deadline.",
+  "words": [
+   "準備",
+   "用意",
+   "支度",
+   "予約",
+   "計画",
+   "予定",
+   "スーツケース",
+   "必要",
+   "足りる",
+   "十分",
+   "できるだけ",
+   "なるべく",
+   "間に合う",
+   "遅れる"
+  ],
+  "kanji": [
+   {
+    "kanji": "京",
+    "meaning": "capital; 10**16",
+    "words": [
+     [
+      "上京",
+      "じょうきょう"
+     ],
+     [
+      "帰京",
+      "ききょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "意",
+    "meaning": "idea; mind",
+    "words": [
+     [
+      "意味",
+      "いみ"
+     ],
+     [
+      "意見",
+      "いけん"
+     ]
+    ]
+   },
+   {
+    "kanji": "計",
+    "meaning": "plot; plan",
+    "words": [
+     [
+      "時計",
+      "とけい"
+     ],
+     [
+      "計画",
+      "けいかく"
+     ]
+    ]
+   },
+   {
+    "kanji": "足",
+    "meaning": "leg; foot",
+    "words": [
+     [
+      "足",
+      "あし"
+     ],
+     [
+      "足す",
+      "たす"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-oku",
+   "made-ni"
+  ],
+  "sentences": [
+   {
+    "ja": "{旅行|りょこう}の{前|まえ}に / ホテルを / {予約|よやく}しておきます。",
+    "romaji": "ryokou no mae ni / hoteru o / yoyaku shite okimasu",
+    "en": "I'll book a hotel before the trip."
+   },
+   {
+    "ja": "{金曜日|きんようび}までに / {準備|じゅんび}しておいてください。",
+    "romaji": "kinyoubi made ni / junbi shite oite kudasai",
+    "en": "Please have it ready by Friday."
+   },
+   {
+    "ja": "スーツケースに / {服|ふく}を / {入|い}れておきました。",
+    "romaji": "suutsukeesu ni / fuku o / irete okimashita",
+    "en": "I put clothes in the suitcase in advance."
+   },
+   {
+    "ja": "{六時|ろくじ}までに / {支度|したく}を / してください。",
+    "romaji": "rokuji made ni / shitaku o / shite kudasai",
+    "en": "Please get ready by six."
+   },
+   {
+    "ja": "{飲み物|のみもの}を / {用意|ようい}しておきましょう。",
+    "romaji": "nomimono o / youi shite okimashou",
+    "en": "Let's get the drinks ready."
+   },
+   {
+    "ja": "{夏休み|なつやすみ}の{予定|よてい}は / ありますか。",
+    "romaji": "natsuyasumi no yotei wa / arimasu ka",
+    "en": "Do you have plans for the summer holiday?"
+   },
+   {
+    "ja": "{時間|じかん}が / {足|た}りません。",
+    "romaji": "jikan ga / tarimasen",
+    "en": "There isn't enough time."
+   },
+   {
+    "ja": "{電車|でんしゃ}に / {間に合|まにあ}いませんでした。",
+    "romaji": "densha ni / maniaimasen deshita",
+    "en": "I didn't make the train."
+   },
+   {
+    "ja": "なるべく{早|はや}く / {来|き}てください。",
+    "romaji": "narubeku hayaku / kite kudasai",
+    "en": "Please come as early as you can."
+   },
+   {
+    "ja": "{明日|あした}は / できるだけ{早|はや}く / {起|お}きます。",
+    "romaji": "ashita wa / dekirudake hayaku / okimasu",
+    "en": "I'll get up as early as I can tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-free-time",
+  "title": "Free time",
+  "canDo": "Talk about your hobbies and try something new.",
+  "words": [
+   "趣味",
+   "水泳",
+   "柔道",
+   "テニス",
+   "ピアノ",
+   "漫画",
+   "番組",
+   "ステレオ",
+   "楽しみ",
+   "楽む",
+   "踊り",
+   "踊る",
+   "人形",
+   "おもちゃ"
+  ],
+  "kanji": [
+   {
+    "kanji": "歌",
+    "meaning": "song; sing",
+    "words": [
+     [
+      "歌",
+      "うた"
+     ],
+     [
+      "歌う",
+      "うたう"
+     ]
+    ]
+   },
+   {
+    "kanji": "楽",
+    "meaning": "music; comfort",
+    "words": [
+     [
+      "音楽",
+      "おんがく"
+     ],
+     [
+      "楽しい",
+      "たのしい"
+     ]
+    ]
+   },
+   {
+    "kanji": "画",
+    "meaning": "brush-stroke; picture",
+    "words": [
+     [
+      "映画",
+      "えいが"
+     ],
+     [
+      "映画館",
+      "えいがかん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-miru",
+   "nagara"
+  ],
+  "sentences": [
+   {
+    "ja": "{私|わたし}の{趣味|しゅみ}は / {水泳|すいえい}です。",
+    "romaji": "watashi no shumi wa / suiei desu",
+    "en": "My hobby is swimming."
+   },
+   {
+    "ja": "{柔道|じゅうどう}を / やってみたいです。",
+    "romaji": "juudou o / yatte mitai desu",
+    "en": "I'd like to try judo."
+   },
+   {
+    "ja": "この{漫画|まんが}を / {読|よ}んでみてください。",
+    "romaji": "kono manga o / yonde mite kudasai",
+    "en": "Try reading this manga."
+   },
+   {
+    "ja": "{音楽|おんがく}を{聞|き}きながら / {勉強|べんきょう}します。",
+    "romaji": "ongaku o kikinagara / benkyou shimasu",
+    "en": "I study while listening to music."
+   },
+   {
+    "ja": "テレビの{番組|ばんぐみ}を{見|み}ながら / {晩|ばん}ご{飯|はん}を{食|た}べました。",
+    "romaji": "terebi no bangumi o minagara / bangohan o tabemashita",
+    "en": "I ate dinner while watching a TV program."
+   },
+   {
+    "ja": "{初|はじ}めて / テニスを / してみました。",
+    "romaji": "hajimete / tenisu o / shite mimashita",
+    "en": "I tried tennis for the first time."
+   },
+   {
+    "ja": "{妹|いもうと}は / ピアノを{弾|ひ}きながら / {歌|うた}います。",
+    "romaji": "imouto wa / piano o hikinagara / utaimasu",
+    "en": "My sister sings while playing the piano."
+   },
+   {
+    "ja": "{夏休み|なつやすみ}が / {楽|たの}しみです。",
+    "romaji": "natsuyasumi ga / tanoshimi desu",
+    "en": "I'm looking forward to the summer holiday."
+   },
+   {
+    "ja": "みんなで / {踊|おど}ってみましょう。",
+    "romaji": "minna de / odotte mimashou",
+    "en": "Let's all try dancing."
+   },
+   {
+    "ja": "{子供|こども}のとき / {人形|にんぎょう}で / よく{遊|あそ}びました。",
+    "romaji": "kodomo no toki / ningyou de / yoku asobimashita",
+    "en": "I often played with dolls as a child."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-my-room",
+  "title": "My room",
+  "canDo": "Describe how your room is set up and choose things for it.",
+  "words": [
+   "押し入れ",
+   "畳",
+   "布団",
+   "棚",
+   "引き出し",
+   "カーテン",
+   "壁",
+   "隅",
+   "電灯",
+   "掛ける",
+   "飾る",
+   "塗る",
+   "片付ける",
+   "暖房",
+   "冷房"
+  ],
+  "kanji": [
+   {
+    "kanji": "目",
+    "meaning": "eye; class",
+    "words": [
+     [
+      "目",
+      "め"
+     ],
+     [
+      "科目",
+      "かもく"
+     ]
+    ]
+   },
+   {
+    "kanji": "少",
+    "meaning": "few; little",
+    "words": [
+     [
+      "少し",
+      "すこし"
+     ],
+     [
+      "少ない",
+      "すくない"
+     ]
+    ]
+   },
+   {
+    "kanji": "図",
+    "meaning": "map; drawing",
+    "words": [
+     [
+      "地図",
+      "ちず"
+     ],
+     [
+      "図書館",
+      "としょかん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-aru",
+   "ni-suru"
+  ],
+  "sentences": [
+   {
+    "ja": "{壁|かべ}に / {絵|え}が / {掛|か}けてあります。",
+    "romaji": "kabe ni / e ga / kakete arimasu",
+    "en": "A picture is hung on the wall."
+   },
+   {
+    "ja": "{棚|たな}の{上|うえ}に / {花|はな}が / {飾|かざ}ってあります。",
+    "romaji": "tana no ue ni / hana ga / kazatte arimasu",
+    "en": "Flowers are displayed on the shelf."
+   },
+   {
+    "ja": "{布団|ふとん}は / {押し入れ|おしいれ}に / しまってあります。",
+    "romaji": "futon wa / oshiire ni / shimatte arimasu",
+    "en": "The futon is put away in the closet."
+   },
+   {
+    "ja": "カーテンは / {青|あお}にします。",
+    "romaji": "kaaten wa / ao ni shimasu",
+    "en": "I'll go with blue for the curtains."
+   },
+   {
+    "ja": "{部屋|へや}の{隅|すみ}に / {机|つくえ}が / {置|お}いてあります。",
+    "romaji": "heya no sumi ni / tsukue ga / oite arimasu",
+    "en": "A desk has been placed in the corner of the room."
+   },
+   {
+    "ja": "{暖房|だんぼう}が / つけてあります。",
+    "romaji": "danbou ga / tsukete arimasu",
+    "en": "The heating has been turned on."
+   },
+   {
+    "ja": "{壁|かべ}を / {白|しろ}に{塗|ぬ}りました。",
+    "romaji": "kabe o / shiro ni nurimashita",
+    "en": "I painted the wall white."
+   },
+   {
+    "ja": "{部屋|へや}は / {畳|たたみ}の{部屋|へや}にします。",
+    "romaji": "heya wa / tatami no heya ni shimasu",
+    "en": "I'll go with a tatami room."
+   },
+   {
+    "ja": "{引き出し|ひきだし}の{中|なか}を / {片付|かたづ}けました。",
+    "romaji": "hikidashi no naka o / katazukemashita",
+    "en": "I tidied up the inside of the drawer."
+   },
+   {
+    "ja": "{夏|なつ}は / {冷房|れいぼう}を / つけて{寝|ね}ます。",
+    "romaji": "natsu wa / reibou o / tsukete nemasu",
+    "en": "In summer I sleep with the air conditioner on."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-coming-and-going",
+  "title": "Coming and going",
+  "canDo": "Say where you go, where you come back from and who you bring.",
+  "words": [
+   "通う",
+   "戻る",
+   "寄る",
+   "向かう",
+   "迎える",
+   "連れる",
+   "届ける",
+   "運ぶ",
+   "送る",
+   "帰り",
+   "途中",
+   "遠く",
+   "移る",
+   "引っ越す"
+  ],
+  "kanji": [
+   {
+    "kanji": "言",
+    "meaning": "say; word",
+    "words": [
+     [
+      "言う",
+      "いう"
+     ],
+     [
+      "言葉",
+      "ことば"
+     ]
+    ]
+   },
+   {
+    "kanji": "町",
+    "meaning": "town; village",
+    "words": [
+     [
+      "町",
+      "まち"
+     ],
+     [
+      "下町",
+      "したまち"
+     ]
+    ]
+   },
+   {
+    "kanji": "送",
+    "meaning": "escort; send",
+    "words": [
+     [
+      "送る",
+      "おくる"
+     ],
+     [
+      "放送",
+      "ほうそう"
+     ]
+    ]
+   },
+   {
+    "kanji": "帰",
+    "meaning": "homecoming; arrive at",
+    "words": [
+     [
+      "帰る",
+      "かえる"
+     ],
+     [
+      "帰り",
+      "かえり"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-iku",
+   "te-kuru"
+  ],
+  "sentences": [
+   {
+    "ja": "{毎日|まいにち} / バスで{学校|がっこう}に / {通|かよ}っています。",
+    "romaji": "mainichi / basu de gakkou ni / kayotte imasu",
+    "en": "I go to school by bus every day."
+   },
+   {
+    "ja": "{帰|かえ}りに / スーパーに{寄|よ}っていきます。",
+    "romaji": "kaeri ni / suupaa ni yotte ikimasu",
+    "en": "I'll stop by the supermarket on the way home."
+   },
+   {
+    "ja": "{犬|いぬ}を / {公園|こうえん}に / {連|つ}れていきました。",
+    "romaji": "inu o / kouen ni / tsurete ikimashita",
+    "en": "I took the dog to the park."
+   },
+   {
+    "ja": "{駅|えき}まで / {友達|ともだち}を / {迎|むか}えに{行|い}きます。",
+    "romaji": "eki made / tomodachi o / mukaeni ikimasu",
+    "en": "I'll go to the station to meet my friend."
+   },
+   {
+    "ja": "{帰|かえ}りに / パンを / {買|か}ってきてください。",
+    "romaji": "kaeri ni / pan o / katte kite kudasai",
+    "en": "Please buy some bread on your way back."
+   },
+   {
+    "ja": "{遠|とお}くから / {友達|ともだち}が / {会|あ}いに{来|き}ました。",
+    "romaji": "tooku kara / tomodachi ga / aini kimashita",
+    "en": "A friend came from far away to see me."
+   },
+   {
+    "ja": "{荷物|にもつ}を / {部屋|へや}まで / {運|はこ}んでください。",
+    "romaji": "nimotsu o / heya made / hakonde kudasai",
+    "en": "Please carry the luggage to the room."
+   },
+   {
+    "ja": "{国|くに}の{母|はは}に / {手紙|てがみ}を / {送|おく}りました。",
+    "romaji": "kuni no haha ni / tegami o / okurimashita",
+    "en": "I sent a letter to my mother back home."
+   },
+   {
+    "ja": "{途中|とちゅう}で / {家|いえ}に / {戻|もど}ってきました。",
+    "romaji": "tochuu de / ie ni / modotte kimashita",
+    "en": "I turned back halfway and came home."
+   },
+   {
+    "ja": "{来月|らいげつ} / {大阪|おおさか}に / {引っ越|ひっこ}します。",
+    "romaji": "raigetsu / oosaka ni / hikkoshimasu",
+    "en": "I'm moving to Osaka next month."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-gifts",
+  "title": "Gifts",
+  "canDo": "Give presents and say who gave you what.",
+  "words": [
+   "あげる",
+   "くれる",
+   "もらう",
+   "贈り物",
+   "プレゼント",
+   "お土産",
+   "お祝い",
+   "お礼",
+   "包む",
+   "指輪",
+   "アクセサリー",
+   "ハンドバッグ",
+   "喜ぶ"
+  ],
+  "kanji": [
+   {
+    "kanji": "題",
+    "meaning": "topic; subject",
+    "words": [
+     [
+      "宿題",
+      "しゅくだい"
+     ],
+     [
+      "問題",
+      "もんだい"
+     ]
+    ]
+   },
+   {
+    "kanji": "病",
+    "meaning": "ill; sick",
+    "words": [
+     [
+      "病院",
+      "びょういん"
+     ],
+     [
+      "病気",
+      "びょうき"
+     ]
+    ]
+   },
+   {
+    "kanji": "歩",
+    "meaning": "walk; counter for steps",
+    "words": [
+     [
+      "歩く",
+      "あるく"
+     ],
+     [
+      "散歩",
+      "さんぽする"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ageru-give",
+   "kureru-give",
+   "morau-receive"
+  ],
+  "sentences": [
+   {
+    "ja": "{私|わたし}は / {妹|いもうと}に / {本|ほん}をあげました。",
+    "romaji": "watashi wa / imouto ni / hon o agemashita",
+    "en": "I gave my sister a book."
+   },
+   {
+    "ja": "{父|ちち}が / {私|わたし}に / {時計|とけい}をくれました。",
+    "romaji": "chichi ga / watashi ni / tokei o kuremashita",
+    "en": "My father gave me a watch."
+   },
+   {
+    "ja": "{友達|ともだち}に / {花|はな}を / もらいました。",
+    "romaji": "tomodachi ni / hana o / moraimashita",
+    "en": "I got flowers from a friend."
+   },
+   {
+    "ja": "{誕生日|たんじょうび}に / {彼|かれ}が / {指輪|ゆびわ}をくれました。",
+    "romaji": "tanjoubi ni / kare ga / yubiwa o kuremashita",
+    "en": "He gave me a ring for my birthday."
+   },
+   {
+    "ja": "{旅行|りょこう}のお{土産|みやげ}を / みんなに / あげました。",
+    "romaji": "ryokou no omiyage o / minna ni / agemashita",
+    "en": "I gave everyone souvenirs from my trip."
+   },
+   {
+    "ja": "{母|はは}は / {私|わたし}のプレゼントを / とても{喜|よろこ}びました。",
+    "romaji": "haha wa / watashi no purezento o / totemo yorokobimashita",
+    "en": "My mother was very happy with my present."
+   },
+   {
+    "ja": "この{箱|はこ}を / {紙|かみ}で / {包|つつ}んでください。",
+    "romaji": "kono hako o / kami de / tsutsunde kudasai",
+    "en": "Please wrap this box in paper."
+   },
+   {
+    "ja": "{結婚|けっこん}のお{祝|いわ}いを / {田中|たなか}さんから / もらいました。",
+    "romaji": "kekkon no oiwai o / tanaka san kara / moraimashita",
+    "en": "I received a wedding gift from Mr. Tanaka."
+   },
+   {
+    "ja": "お{礼|れい}に / {友達|ともだち}に / お{菓子|かし}をあげました。",
+    "romaji": "orei ni / tomodachi ni / okashi o agemashita",
+    "en": "I gave my friend sweets as thanks."
+   },
+   {
+    "ja": "{姉|あね}は / {彼|かれ}から / アクセサリーをもらいました。",
+    "romaji": "ane wa / kare kara / akusesarii o moraimashita",
+    "en": "My older sister got an accessory from him."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-helping-out",
+  "title": "Helping out",
+  "canDo": "Say who did a favour for whom.",
+  "words": [
+   "手伝う",
+   "世話",
+   "親切",
+   "優しい",
+   "案内",
+   "説明",
+   "紹介",
+   "拾う",
+   "写す",
+   "代わり",
+   "取り替える",
+   "調べる",
+   "直す",
+   "直る"
+  ],
+  "kanji": [
+   {
+    "kanji": "手",
+    "meaning": "hand",
+    "words": [
+     [
+      "手",
+      "て"
+     ],
+     [
+      "切手",
+      "きって"
+     ]
+    ]
+   },
+   {
+    "kanji": "明",
+    "meaning": "bright; light",
+    "words": [
+     [
+      "明い",
+      "あかるい"
+     ],
+     [
+      "説明",
+      "せつめい"
+     ]
+    ]
+   },
+   {
+    "kanji": "世",
+    "meaning": "generation; world",
+    "words": [
+     [
+      "世界",
+      "せかい"
+     ],
+     [
+      "世話",
+      "せわ"
+     ]
+    ]
+   },
+   {
+    "kanji": "切",
+    "meaning": "cut; cutoff",
+    "words": [
+     [
+      "切手",
+      "きって"
+     ],
+     [
+      "切符",
+      "きっぷ"
+     ]
+    ]
+   },
+   {
+    "kanji": "写",
+    "meaning": "copy; be photographed",
+    "words": [
+     [
+      "写真",
+      "しゃしん"
+     ],
+     [
+      "写す",
+      "うつす"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-ageru",
+   "te-kureru",
+   "te-morau"
+  ],
+  "sentences": [
+   {
+    "ja": "{弟|おとうと}の{宿題|しゅくだい}を / {手伝|てつだ}ってあげました。",
+    "romaji": "otouto no shukudai o / tetsudatte agemashita",
+    "en": "I helped my little brother with his homework."
+   },
+   {
+    "ja": "{友達|ともだち}が / {町|まち}を / {案内|あんない}してくれました。",
+    "romaji": "tomodachi ga / machi o / annai shite kuremashita",
+    "en": "My friend showed me around the town."
+   },
+   {
+    "ja": "{先生|せんせい}に / {意味|いみ}を / {説明|せつめい}してもらいました。",
+    "romaji": "sensei ni / imi o / setsumei shite moraimashita",
+    "en": "I had the teacher explain the meaning."
+   },
+   {
+    "ja": "{田中|たなか}さんが / {彼女|かのじょ}を / {紹介|しょうかい}してくれました。",
+    "romaji": "tanaka san ga / kanojo o / shoukai shite kuremashita",
+    "en": "Mr. Tanaka introduced her to me."
+   },
+   {
+    "ja": "{父|ちち}に / {自転車|じてんしゃ}を / {直|なお}してもらいました。",
+    "romaji": "chichi ni / jitensha o / naoshite moraimashita",
+    "en": "I had my father fix my bicycle."
+   },
+   {
+    "ja": "{犬|いぬ}の{世話|せわ}を / してあげてください。",
+    "romaji": "inu no sewa o / shite agete kudasai",
+    "en": "Please look after the dog."
+   },
+   {
+    "ja": "{知|し}らない{人|ひと}が / {財布|さいふ}を / {拾|ひろ}ってくれました。",
+    "romaji": "shiranai hito ga / saifu o / hirotte kuremashita",
+    "en": "A stranger picked up my wallet for me."
+   },
+   {
+    "ja": "{友達|ともだち}のノートを / {写|うつ}しました。",
+    "romaji": "tomodachi no nooto o / utsushimashita",
+    "en": "I copied my friend's notes."
+   },
+   {
+    "ja": "{店|みせ}の{人|ひと}は / とても{親切|しんせつ}でした。",
+    "romaji": "mise no hito wa / totemo shinsetsu deshita",
+    "en": "The shop clerk was very kind."
+   },
+   {
+    "ja": "{電話番号|でんわばんごう}を / {調|しら}べてあげましょうか。",
+    "romaji": "denwabangou o / shirabete agemashou ka",
+    "en": "Shall I look up the phone number for you?"
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-new-habits",
+  "title": "New habits",
+  "canDo": "Talk about habits you are building and how you have changed.",
+  "words": [
+   "習慣",
+   "慣れる",
+   "増える",
+   "太る",
+   "痩せる",
+   "運動",
+   "生活",
+   "寝坊",
+   "眠い",
+   "眠る",
+   "食事",
+   "日記",
+   "必ず",
+   "普通"
+  ],
+  "kanji": [
+   {
+    "kanji": "動",
+    "meaning": "move; motion",
+    "words": [
+     [
+      "動物",
+      "どうぶつ"
+     ],
+     [
+      "自動車",
+      "じどうしゃ"
+     ]
+    ]
+   },
+   {
+    "kanji": "質",
+    "meaning": "substance; quality",
+    "words": [
+     [
+      "質問",
+      "しつもん"
+     ],
+     [
+      "質",
+      "しつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "紙",
+    "meaning": "paper",
+    "words": [
+     [
+      "紙",
+      "かみ"
+     ],
+     [
+      "手紙",
+      "てがみ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "you-ni-naru",
+   "you-ni-suru"
+  ],
+  "sentences": [
+   {
+    "ja": "{日本|にほん}の{生活|せいかつ}に / {慣|な}れました。",
+    "romaji": "nihon no seikatsu ni / naremashita",
+    "en": "I've got used to life in Japan."
+   },
+   {
+    "ja": "{毎日|まいにち} / {運動|うんどう}するように / しています。",
+    "romaji": "mainichi / undou suru you ni / shite imasu",
+    "en": "I make sure to exercise every day."
+   },
+   {
+    "ja": "{日本|にほん}の{生活|せいかつ}で / {早|はや}く{起|お}きるように / なりました。",
+    "romaji": "nihon no seikatsu de / hayaku okiru you ni / narimashita",
+    "en": "Living in Japan, I've started getting up early."
+   },
+   {
+    "ja": "{寝|ね}る{前|まえ}に / {必|かなら}ず / {日記|にっき}を{書|か}きます。",
+    "romaji": "neru mae ni / kanarazu / nikki o kakimasu",
+    "en": "I always write in my diary before bed."
+   },
+   {
+    "ja": "{少|すこ}し / {太|ふと}りました。",
+    "romaji": "sukoshi / futorimashita",
+    "en": "I've put on a little weight."
+   },
+   {
+    "ja": "{食事|しょくじ}のとき / {野菜|やさい}を{食|た}べるように / しています。",
+    "romaji": "shokuji no toki / yasai o taberu you ni / shite imasu",
+    "en": "I try to eat vegetables at meals."
+   },
+   {
+    "ja": "{寝坊|ねぼう}しないように / してください。",
+    "romaji": "nebou shinai you ni / shite kudasai",
+    "en": "Please make sure not to oversleep."
+   },
+   {
+    "ja": "{運動|うんどう}して / {三|さん}キロ{痩|や}せました。",
+    "romaji": "undou shite / san kiro yasemashita",
+    "en": "I exercised and lost three kilos."
+   },
+   {
+    "ja": "{子供|こども}が / {普通|ふつう}に / {野菜|やさい}を{食|た}べるようになりました。",
+    "romaji": "kodomo ga / futsuu ni / yasai o taberu you ni narimashita",
+    "en": "My child now eats vegetables normally."
+   },
+   {
+    "ja": "{昨日|きのう}は / {遅|おそ}く{寝|ね}たから / {眠|ねむ}いです。",
+    "romaji": "kinou wa / osoku neta kara / nemui desu",
+    "en": "I went to bed late yesterday, so I'm sleepy."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-studying-for-a-test",
+  "title": "Studying for a test",
+  "canDo": "Say what you do so that you pass a test.",
+  "words": [
+   "復習",
+   "予習",
+   "試験",
+   "発音",
+   "文法",
+   "辞典",
+   "テキスト",
+   "字",
+   "一生懸命",
+   "しっかり",
+   "間違える",
+   "答",
+   "簡単",
+   "複雑",
+   "消しゴム"
+  ],
+  "kanji": [
+   {
+    "kanji": "発",
+    "meaning": "departure; discharge",
+    "words": [
+     [
+      "出発",
+      "しゅっぱつ"
+     ],
+     [
+      "発音",
+      "はつおん"
+     ]
+    ]
+   },
+   {
+    "kanji": "文",
+    "meaning": "sentence; literature",
+    "words": [
+     [
+      "作文",
+      "さくぶん"
+     ],
+     [
+      "文章",
+      "ぶんしょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "試",
+    "meaning": "test; try",
+    "words": [
+     [
+      "試合",
+      "しあい"
+     ],
+     [
+      "試験",
+      "しけん"
+     ]
+    ]
+   },
+   {
+    "kanji": "字",
+    "meaning": "character; letter",
+    "words": [
+     [
+      "漢字",
+      "かんじ"
+     ],
+     [
+      "字引",
+      "じびき"
+     ]
+    ]
+   },
+   {
+    "kanji": "答",
+    "meaning": "solution; answer",
+    "words": [
+     [
+      "答える",
+      "こたえる"
+     ],
+     [
+      "答",
+      "こたえ"
+     ]
+    ]
+   },
+   {
+    "kanji": "習",
+    "meaning": "learn",
+    "words": [
+     [
+      "習う",
+      "ならう"
+     ],
+     [
+      "練習",
+      "れんしゅうする"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "you-ni-purpose",
+   "tame-ni"
+  ],
+  "sentences": [
+   {
+    "ja": "{試験|しけん}のために / {毎晩|まいばん} / {勉強|べんきょう}しています。",
+    "romaji": "shiken no tame ni / maiban / benkyou shite imasu",
+    "en": "I'm studying every night for the test."
+   },
+   {
+    "ja": "{忘|わす}れないように / {毎日|まいにち}{復習|ふくしゅう}します。",
+    "romaji": "wasurenai you ni / mainichi fukushuu shimasu",
+    "en": "I review every day so I don't forget."
+   },
+   {
+    "ja": "{毎晩|まいばん} / テキストを / {予習|よしゅう}します。",
+    "romaji": "maiban / tekisuto o / yoshuu shimasu",
+    "en": "I prepare from the textbook every night."
+   },
+   {
+    "ja": "{間違|まちが}えないように / ゆっくり{書|か}きました。",
+    "romaji": "machigaenai you ni / yukkuri kakimashita",
+    "en": "I wrote slowly so as not to make mistakes."
+   },
+   {
+    "ja": "{日本|にほん}へ{行|い}くために / {一生懸命|いっしょうけんめい} / {勉強|べんきょう}しています。",
+    "romaji": "nihon e iku tame ni / isshoukenmei / benkyou shite imasu",
+    "en": "I'm studying hard to go to Japan."
+   },
+   {
+    "ja": "{文法|ぶんぽう}は / {複雑|ふくざつ}ですが / {面白|おもしろ}いです。",
+    "romaji": "bunpou wa / fukuzatsu desu ga / omoshiroi desu",
+    "en": "Grammar is complicated but interesting."
+   },
+   {
+    "ja": "{答|こた}えを / {消しゴム|けしゴム}で / {消|け}しました。",
+    "romaji": "kotae o / keshigomu de / keshimashita",
+    "en": "I erased the answer with an eraser."
+   },
+   {
+    "ja": "この{問題|もんだい}は / {簡単|かんたん}です。",
+    "romaji": "kono mondai wa / kantan desu",
+    "en": "This question is easy."
+   },
+   {
+    "ja": "{分|わ}からない{言葉|ことば}は / {辞典|じてん}で / {調|しら}べます。",
+    "romaji": "wakaranai kotoba wa / jiten de / shirabemasu",
+    "en": "I look up words I don't know in the dictionary."
+   },
+   {
+    "ja": "{試験|しけん}に / {遅|おく}れないように / {早|はや}く{家|いえ}を{出|で}ました。",
+    "romaji": "shiken ni / okurenai you ni / hayaku ie o demashita",
+    "en": "I left home early so I wouldn't be late for the test."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-feelings",
+  "title": "Feelings",
+  "canDo": "Say how you feel and why.",
+  "words": [
+   "うれしい",
+   "悲しい",
+   "寂しい",
+   "怖い",
+   "恥ずかしい",
+   "驚く",
+   "びっくり",
+   "怒る",
+   "泣く",
+   "笑う",
+   "残念",
+   "心配",
+   "安心",
+   "気持ち",
+   "謝る",
+   "けんか"
+  ],
+  "kanji": [
+   {
+    "kanji": "作",
+    "meaning": "make; production",
+    "words": [
+     [
+      "作文",
+      "さくぶん"
+     ],
+     [
+      "作る",
+      "つくる"
+     ]
+    ]
+   },
+   {
+    "kanji": "持",
+    "meaning": "hold; have",
+    "words": [
+     [
+      "持つ",
+      "もつ"
+     ],
+     [
+      "気持ち",
+      "きもち"
+     ]
+    ]
+   },
+   {
+    "kanji": "心",
+    "meaning": "heart; mind",
+    "words": [
+     [
+      "心",
+      "こころ"
+     ],
+     [
+      "安心",
+      "あんしん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "noni",
+   "node"
+  ],
+  "sentences": [
+   {
+    "ja": "{母|はは}が{元気|げんき}になったので / {安心|あんしん}しました。",
+    "romaji": "haha ga genki ni natta node / anshin shimashita",
+    "en": "My mother got better, so I was relieved."
+   },
+   {
+    "ja": "{友達|ともだち}が{国|くに}へ{帰|かえ}ったので / {寂|さび}しいです。",
+    "romaji": "tomodachi ga kuni e kaetta node / sabishii desu",
+    "en": "My friend went back to their country, so I'm lonely."
+   },
+   {
+    "ja": "{来|く}ると{言|い}ったのに / {彼|かれ}が{来|こ}なくて / {悲|かな}しいです。",
+    "romaji": "kuru to itta noni / kare ga konakute / kanashii desu",
+    "en": "He said he would come, but he didn't, and I'm sad."
+   },
+   {
+    "ja": "{子供|こども}が / まだ{帰|かえ}ってこないので / {心配|しんぱい}です。",
+    "romaji": "kodomo ga / mada kaette konai node / shinpai desu",
+    "en": "My child still hasn't come home, so I'm worried."
+   },
+   {
+    "ja": "{暗|くら}い{道|みち}は / {怖|こわ}いので / {一人|ひとり}で{歩|ある}きません。",
+    "romaji": "kurai michi wa / kowai node / hitori de arukimasen",
+    "en": "Dark roads are scary, so I don't walk alone."
+   },
+   {
+    "ja": "{夜|よる}{遅|おそ}く{電話|でんわ}が{来|き}て / びっくりしました。",
+    "romaji": "yoru osoku denwa ga kite / bikkuri shimashita",
+    "en": "I got a call late at night and was startled."
+   },
+   {
+    "ja": "{映画|えいが}を{見|み}て / {泣|な}いたり{笑|わら}ったりしました。",
+    "romaji": "eiga o mite / naitari warattari shimashita",
+    "en": "I cried and laughed watching the film."
+   },
+   {
+    "ja": "{弟|おとうと}とけんかをしたので / {父|ちち}が{怒|おこ}りました。",
+    "romaji": "otouto to kenka o shita node / chichi ga okorimashita",
+    "en": "I had a fight with my little brother, so my father got angry."
+   },
+   {
+    "ja": "{悪|わる}いことをしたのに / {彼|かれ}は{謝|あやま}りません。",
+    "romaji": "warui koto o shita noni / kare wa ayamarimasen",
+    "en": "He did something bad, yet he won't apologise."
+   },
+   {
+    "ja": "{楽|たの}しみにしていたのに / パーティーがなくなって / {残念|ざんねん}です。",
+    "romaji": "tanoshimi ni shite ita noni / paatii ga nakunatte / zannen desu",
+    "en": "I was looking forward to the party, but it was called off, which is a shame."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-weather",
+  "title": "Weather",
+  "canDo": "Talk about the weather and what might happen.",
+  "words": [
+   "台風",
+   "地震",
+   "雲",
+   "星",
+   "光",
+   "光る",
+   "空気",
+   "天気予報",
+   "季節",
+   "冷える",
+   "暮れる",
+   "降り出す",
+   "止む",
+   "揺れる"
+  ],
+  "kanji": [
+   {
+    "kanji": "春",
+    "meaning": "springtime; spring (season)",
+    "words": [
+     [
+      "春",
+      "はる"
+     ],
+     [
+      "青春",
+      "せいしゅん"
+     ]
+    ]
+   },
+   {
+    "kanji": "夏",
+    "meaning": "summer",
+    "words": [
+     [
+      "夏",
+      "なつ"
+     ],
+     [
+      "夏休み",
+      "なつやすみ"
+     ]
+    ]
+   },
+   {
+    "kanji": "秋",
+    "meaning": "autumn",
+    "words": [
+     [
+      "秋",
+      "あき"
+     ],
+     [
+      "今秋",
+      "こんしゅう"
+     ]
+    ]
+   },
+   {
+    "kanji": "冬",
+    "meaning": "winter",
+    "words": [
+     [
+      "冬",
+      "ふゆ"
+     ],
+     [
+      "冬眠",
+      "とうみん"
+     ]
+    ]
+   },
+   {
+    "kanji": "風",
+    "meaning": "wind; air",
+    "words": [
+     [
+      "風",
+      "かぜ"
+     ],
+     [
+      "風邪",
+      "かぜ"
+     ]
+    ]
+   },
+   {
+    "kanji": "台",
+    "meaning": "pedestal; a stand",
+    "words": [
+     [
+      "台所",
+      "だいどころ"
+     ],
+     [
+      "台風",
+      "たいふう"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "tara",
+   "kamoshirenai"
+  ],
+  "sentences": [
+   {
+    "ja": "{天気予報|てんきよほう}では / {明日|あした}は / {雪|ゆき}が{降|ふ}るかもしれません。",
+    "romaji": "tenkiyohou dewa / ashita wa / yuki ga furu kamoshiremasen",
+    "en": "According to the forecast, it might snow tomorrow."
+   },
+   {
+    "ja": "{今週|こんしゅう} / {台風|たいふう}が{来|く}るかもしれません。",
+    "romaji": "konshuu / taifuu ga kuru kamoshiremasen",
+    "en": "A typhoon may come this week."
+   },
+   {
+    "ja": "{雲|くも}が{多|おお}いので / {雨|あめ}が{降|ふ}るかもしれません。",
+    "romaji": "kumo ga ooi node / ame ga furu kamoshiremasen",
+    "en": "There are a lot of clouds, so it may rain."
+   },
+   {
+    "ja": "{雨|あめ}が{止|や}んだら / {出|で}かけましょう。",
+    "romaji": "ame ga yandara / dekakemashou",
+    "en": "Let's go out when the rain stops."
+   },
+   {
+    "ja": "{夜|よる}になったら / {空|そら}に / {星|ほし}が{光|ひか}ります。",
+    "romaji": "yoru ni nattara / sora ni / hoshi ga hikarimasu",
+    "en": "When night comes, stars shine in the sky."
+   },
+   {
+    "ja": "{地震|じしん}で / {家|いえ}が{揺|ゆ}れました。",
+    "romaji": "jishin de / ie ga yuremashita",
+    "en": "The house shook in the earthquake."
+   },
+   {
+    "ja": "{急|きゅう}に / {雨|あめ}が{降|ふ}り{出|だ}しました。",
+    "romaji": "kyuu ni / ame ga furidashimashita",
+    "en": "Suddenly it started to rain."
+   },
+   {
+    "ja": "{冬|ふゆ}は / {早|はや}く{暮|く}れて / {朝|あさ}は{冷|ひ}えます。",
+    "romaji": "fuyu wa / hayaku kurete / asa wa hiemasu",
+    "en": "In winter it gets dark early and the mornings are cold."
+   },
+   {
+    "ja": "{一番|いちばん}{好|す}きな{季節|きせつ}は / {夏|なつ}です。",
+    "romaji": "ichiban suki na kisetsu wa / natsu desu",
+    "en": "My favourite season is summer."
+   },
+   {
+    "ja": "{台風|たいふう}が{来|き}たら / {窓|まど}を{閉|し}めてください。",
+    "romaji": "taifuu ga kitara / mado o shimete kudasai",
+    "en": "If a typhoon comes, please close the windows."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-shopping",
+  "title": "Shopping",
+  "canDo": "Shop around, compare prices and pay.",
+  "words": [
+   "売り場",
+   "レジ",
+   "おつり",
+   "ねだん",
+   "品物",
+   "払う",
+   "億",
+   "倍",
+   "足す",
+   "割合",
+   "食料品",
+   "店員",
+   "選ぶ",
+   "比べる"
+  ],
+  "kanji": [
+   {
+    "kanji": "買",
+    "meaning": "buy",
+    "words": [
+     [
+      "買う",
+      "かう"
+     ],
+     [
+      "買い物",
+      "かいもの"
+     ]
+    ]
+   },
+   {
+    "kanji": "売",
+    "meaning": "sell",
+    "words": [
+     [
+      "売る",
+      "うる"
+     ],
+     [
+      "売り場",
+      "うりば"
+     ]
+    ]
+   },
+   {
+    "kanji": "品",
+    "meaning": "goods; refinement",
+    "words": [
+     [
+      "品物",
+      "しなもの"
+     ],
+     [
+      "食料品",
+      "しょくりょうひん"
+     ]
+    ]
+   },
+   {
+    "kanji": "店",
+    "meaning": "store; shop",
+    "words": [
+     [
+      "店",
+      "みせ"
+     ],
+     [
+      "喫茶店",
+      "きっさてん"
+     ]
+    ]
+   },
+   {
+    "kanji": "料",
+    "meaning": "fee; materials",
+    "words": [
+     [
+      "料理",
+      "りょうり"
+     ],
+     [
+      "食料品",
+      "しょくりょうひん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ba-conditional",
+   "nara"
+  ],
+  "sentences": [
+   {
+    "ja": "{靴|くつ}の{売|う}り{場|ば}は / {何階|なんがい}ですか。",
+    "romaji": "kutsu no uriba wa / nangai desu ka",
+    "en": "Which floor is the shoe department on?"
+   },
+   {
+    "ja": "ねだんが{安|やす}ければ / {買|か}います。",
+    "romaji": "nedan ga yasukereba / kaimasu",
+    "en": "If the price is low, I'll buy it."
+   },
+   {
+    "ja": "{食料品|しょくりょうひん}なら / {地下|ちか}の{売|う}り{場|ば}です。",
+    "romaji": "shokuryouhin nara / chika no uriba desu",
+    "en": "For groceries, it's the basement floor."
+   },
+   {
+    "ja": "{店員|てんいん}に{聞|き}けば / {分|わ}かります。",
+    "romaji": "tenin ni kikeba / wakarimasu",
+    "en": "If you ask a shop clerk, you'll find out."
+   },
+   {
+    "ja": "レジで / お{金|かね}を{払|はら}いました。",
+    "romaji": "reji de / okane o haraimashita",
+    "en": "I paid at the register."
+   },
+   {
+    "ja": "おつりを / もらうのを{忘|わす}れました。",
+    "romaji": "otsuri o / morau no o wasuremashita",
+    "en": "I forgot to get my change."
+   },
+   {
+    "ja": "{二|ふた}つの{店|みせ}のねだんを / {比|くら}べてみました。",
+    "romaji": "futatsu no mise no nedan o / kurabete mimashita",
+    "en": "I compared the prices at the two shops."
+   },
+   {
+    "ja": "この{品物|しなもの}は / {前|まえ}の{倍|ばい}のねだんです。",
+    "romaji": "kono shinamono wa / mae no bai no nedan desu",
+    "en": "This item costs twice as much as before."
+   },
+   {
+    "ja": "プレゼントを{選|えら}ぶなら / この{店|みせ}が / いいですよ。",
+    "romaji": "purezento o erabu nara / kono mise ga / ii desu yo",
+    "en": "If you're choosing a present, this shop is good."
+   },
+   {
+    "ja": "{料理|りょうり}に{塩|しお}を{足|た}せば / もっとおいしくなります。",
+    "romaji": "ryouri ni shio o taseba / motto oishiku narimasu",
+    "en": "If you add salt to the dish, it will taste better."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-machines",
+  "title": "Machines",
+  "canDo": "Use computers and machines and change their settings.",
+  "words": [
+   "パソコン",
+   "コンピュータ",
+   "コンピューター",
+   "ワープロ",
+   "ファックス",
+   "ソフト",
+   "タイプ",
+   "動く",
+   "故障",
+   "付く",
+   "音",
+   "ベル",
+   "鳴る",
+   "利用",
+   "スクリーン"
+  ],
+  "kanji": [
+   {
+    "kanji": "強",
+    "meaning": "strong",
+    "words": [
+     [
+      "強い",
+      "つよい"
+     ],
+     [
+      "勉強",
+      "べんきょうする"
+     ]
+    ]
+   },
+   {
+    "kanji": "族",
+    "meaning": "tribe; family",
+    "words": [
+     [
+      "家族",
+      "かぞく"
+     ],
+     [
+      "貴族",
+      "きぞく"
+     ]
+    ]
+   },
+   {
+    "kanji": "音",
+    "meaning": "sound; noise",
+    "words": [
+     [
+      "音楽",
+      "おんがく"
+     ],
+     [
+      "音",
+      "おと"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "to-conditional",
+   "ku-suru"
+  ],
+  "sentences": [
+   {
+    "ja": "このボタンを{強|つよ}く{押|お}すと / パソコンが{動|うご}きます。",
+    "romaji": "kono botan o tsuyoku osu to / pasokon ga ugokimasu",
+    "en": "If you press this button hard, the computer starts."
+   },
+   {
+    "ja": "ここを{押|お}すと / {電気|でんき}が{付|つ}きます。",
+    "romaji": "koko o osu to / denki ga tsukimasu",
+    "en": "When you press here, the light comes on."
+   },
+   {
+    "ja": "{六時|ろくじ}になると / ベルが{鳴|な}ります。",
+    "romaji": "rokuji ni naru to / beru ga narimasu",
+    "en": "When it gets to six, the bell rings."
+   },
+   {
+    "ja": "{音|おと}が{小|ちい}さいので / {大|おお}きくしてください。",
+    "romaji": "oto ga chiisai node / ookiku shite kudasai",
+    "en": "The sound is quiet, so please turn it up."
+   },
+   {
+    "ja": "スクリーンの{字|じ}を / {大|おお}きくしました。",
+    "romaji": "sukuriin no ji o / ookiku shimashita",
+    "en": "I made the letters on the screen bigger."
+   },
+   {
+    "ja": "テレビの{音|おと}を / {小|ちい}さくしました。",
+    "romaji": "terebi no oto o / chiisaku shimashita",
+    "en": "I turned the TV down."
+   },
+   {
+    "ja": "ファックスが / {故障|こしょう}しています。",
+    "romaji": "fakkusu ga / koshou shite imasu",
+    "en": "The fax machine is out of order."
+   },
+   {
+    "ja": "{新|あたら}しいソフトを / パソコンに{入|い}れました。",
+    "romaji": "atarashii sofuto o / pasokon ni iremashita",
+    "en": "I installed new software on the computer."
+   },
+   {
+    "ja": "{父|ちち}は / ワープロで{手紙|てがみ}を{書|か}きます。",
+    "romaji": "chichi wa / waapuro de tegami o kakimasu",
+    "en": "My father writes letters on a word processor."
+   },
+   {
+    "ja": "{家族|かぞく}みんなで / このパソコンを{利用|りよう}しています。",
+    "romaji": "kazoku minna de / kono pasokon o riyou shite imasu",
+    "en": "The whole family uses this computer."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-weekend-plans",
+  "title": "Weekend plans",
+  "canDo": "Say what you are going to do on your days off.",
+  "words": [
+   "見物",
+   "花見",
+   "お祭り",
+   "コンサート",
+   "展覧会",
+   "美術館",
+   "動物園",
+   "神社",
+   "寺",
+   "教会",
+   "招待",
+   "さ来週",
+   "さ来月",
+   "今度",
+   "会場"
+  ],
+  "kanji": [
+   {
+    "kanji": "会",
+    "meaning": "meeting; meet",
+    "words": [
+     [
+      "会う",
+      "あう"
+     ],
+     [
+      "会社",
+      "かいしゃ"
+     ]
+    ]
+   },
+   {
+    "kanji": "度",
+    "meaning": "degrees; occurrence",
+    "words": [
+     [
+      "もう一度",
+      "もういちど"
+     ],
+     [
+      "一度",
+      "いちど"
+     ]
+    ]
+   },
+   {
+    "kanji": "物",
+    "meaning": "thing; object",
+    "words": [
+     [
+      "物",
+      "もの"
+     ],
+     [
+      "果物",
+      "くだもの"
+     ]
+    ]
+   },
+   {
+    "kanji": "待",
+    "meaning": "wait; depend on",
+    "words": [
+     [
+      "待つ",
+      "まつ"
+     ],
+     [
+      "招待",
+      "しょうたい"
+     ]
+    ]
+   },
+   {
+    "kanji": "花",
+    "meaning": "flower",
+    "words": [
+     [
+      "花",
+      "はな"
+     ],
+     [
+      "花瓶",
+      "かびん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "volitional",
+   "ou-to-omou"
+  ],
+  "sentences": [
+   {
+    "ja": "{今度|こんど}の{日曜日|にちようび} / {花見|はなみ}に{行|い}こう。",
+    "romaji": "kondo no nichiyoubi / hanami ni ikou",
+    "en": "Let's go cherry-blossom viewing this Sunday."
+   },
+   {
+    "ja": "{土曜日|どようび}は / {美術館|びじゅつかん}へ{行|い}こうと{思|おも}います。",
+    "romaji": "doyoubi wa / bijutsukan e ikou to omoimasu",
+    "en": "I'm thinking of going to the art museum on Saturday."
+   },
+   {
+    "ja": "{京都|きょうと}の{寺|てら}を / {見物|けんぶつ}しようと{思|おも}います。",
+    "romaji": "kyouto no tera o / kenbutsu shiyou to omoimasu",
+    "en": "I'm thinking of sightseeing at the temples in Kyoto."
+   },
+   {
+    "ja": "さ{来週|らいしゅう} / {神社|じんじゃ}でお{祭|まつ}りがあります。",
+    "romaji": "saraishuu / jinja de omatsuri ga arimasu",
+    "en": "There's a festival at the shrine the week after next."
+   },
+   {
+    "ja": "{友達|ともだち}を / コンサートに{招待|しょうたい}しようと{思|おも}います。",
+    "romaji": "tomodachi o / konsaato ni shoutai shiyou to omoimasu",
+    "en": "I'm thinking of inviting a friend to a concert."
+   },
+   {
+    "ja": "{展覧会|てんらんかい}の{会場|かいじょう}は / {駅|えき}の{近|ちか}くです。",
+    "romaji": "tenrankai no kaijou wa / eki no chikaku desu",
+    "en": "The exhibition venue is near the station."
+   },
+   {
+    "ja": "{日曜日|にちようび}に / {教会|きょうかい}へ{行|い}きます。",
+    "romaji": "nichiyoubi ni / kyoukai e ikimasu",
+    "en": "I go to church on Sundays."
+   },
+   {
+    "ja": "さ{来月|らいげつ} / {動物園|どうぶつえん}に{行|い}こうよ。",
+    "romaji": "saraigetsu / doubutsuen ni ikou yo",
+    "en": "Let's go to the zoo the month after next."
+   },
+   {
+    "ja": "{花見|はなみ}の{場所|ばしょ}で / みんなを{待|ま}とう。",
+    "romaji": "hanami no basho de / minna o matou",
+    "en": "Let's wait for everyone at the cherry-blossom spot."
+   },
+   {
+    "ja": "{今度|こんど}の{休|やす}みは / {家|いえ}で / ゆっくりしようと{思|おも}います。",
+    "romaji": "kondo no yasumi wa / ie de / yukkuri shiyou to omoimasu",
+    "en": "I'm thinking of taking it easy at home on my next day off."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-school-life",
+  "title": "School life",
+  "canDo": "Talk about your school and what you plan to do after it.",
+  "words": [
+   "将来",
+   "大学生",
+   "入学",
+   "卒業",
+   "高校",
+   "高校生",
+   "高等学校",
+   "中学校",
+   "小学校",
+   "校長",
+   "先輩",
+   "これから",
+   "研究",
+   "研究室",
+   "つもり"
+  ],
+  "kanji": [
+   {
+    "kanji": "野",
+    "meaning": "plains; field",
+    "words": [
+     [
+      "野菜",
+      "やさい"
+     ],
+     [
+      "野",
+      "の"
+     ]
+    ]
+   },
+   {
+    "kanji": "研",
+    "meaning": "polish; study of",
+    "words": [
+     [
+      "研究",
+      "けんきゅう"
+     ],
+     [
+      "研究室",
+      "けんきゅうしつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "究",
+    "meaning": "research; study",
+    "words": [
+     [
+      "研究",
+      "けんきゅう"
+     ],
+     [
+      "研究室",
+      "けんきゅうしつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "室",
+    "meaning": "room; apartment",
+    "words": [
+     [
+      "教室",
+      "きょうしつ"
+     ],
+     [
+      "会議室",
+      "かいぎしつ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "tsumori",
+   "yotei"
+  ],
+  "sentences": [
+   {
+    "ja": "{将来|しょうらい} / {医者|いしゃ}になるつもりです。",
+    "romaji": "shourai / isha ni naru tsumori desu",
+    "en": "I intend to become a doctor in the future."
+   },
+   {
+    "ja": "{高校|こうこう}を{卒業|そつぎょう}したら / {大学|だいがく}に / {入|はい}るつもりです。",
+    "romaji": "koukou o sotsugyou shitara / daigaku ni / hairu tsumori desu",
+    "en": "After I finish high school, I plan to go to university."
+   },
+   {
+    "ja": "{弟|おとうと}は / {来年|らいねん}{小学校|しょうがっこう}に / {入学|にゅうがく}する{予定|よてい}です。",
+    "romaji": "otouto wa / rainen shougakkou ni / nyuugaku suru yotei desu",
+    "en": "My little brother is due to start primary school next year."
+   },
+   {
+    "ja": "{姉|あね}は / {大学生|だいがくせい}で / {野菜|やさい}の{研究|けんきゅう}をしています。",
+    "romaji": "ane wa / daigakusei de / yasai no kenkyuu o shite imasu",
+    "en": "My older sister is a university student and does research on vegetables."
+   },
+   {
+    "ja": "{先輩|せんぱい}は / {毎日|まいにち}{研究室|けんきゅうしつ}にいます。",
+    "romaji": "senpai wa / mainichi kenkyuushitsu ni imasu",
+    "en": "My senior is in the lab every day."
+   },
+   {
+    "ja": "{校長|こうちょう}{先生|せんせい}の{話|はなし}は / {長|なが}いです。",
+    "romaji": "kouchou sensei no hanashi wa / nagai desu",
+    "en": "The principal's talks are long."
+   },
+   {
+    "ja": "{妹|いもうと}は / {中学校|ちゅうがっこう}を{卒業|そつぎょう}する{予定|よてい}です。",
+    "romaji": "imouto wa / chuugakkou o sotsugyou suru yotei desu",
+    "en": "My younger sister is due to graduate from junior high school."
+   },
+   {
+    "ja": "これから / {図書館|としょかん}で{勉強|べんきょう}するつもりです。",
+    "romaji": "korekara / toshokan de benkyou suru tsumori desu",
+    "en": "I'm going to study at the library now."
+   },
+   {
+    "ja": "{高校生|こうこうせい}のとき / {野球|やきゅう}をしていました。",
+    "romaji": "koukousei no toki / yakyuu o shite imashita",
+    "en": "I played baseball when I was a high school student."
+   },
+   {
+    "ja": "{兄|あに}は / {高等学校|こうとうがっこう}の{先生|せんせい}です。",
+    "romaji": "ani wa / koutougakkou no sensei desu",
+    "en": "My older brother teaches at a senior high school."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-what-i-can-do",
+  "title": "What I can do",
+  "canDo": "Say what you can and cannot do, and what you do now and then.",
+  "words": [
+   "泳ぎ方",
+   "運転",
+   "運転手",
+   "オートバイ",
+   "自由",
+   "技術",
+   "うまい",
+   "生きる",
+   "打つ",
+   "噛む",
+   "見える",
+   "聞こえる",
+   "似る",
+   "役に立つ"
+  ],
+  "kanji": [
+   {
+    "kanji": "自",
+    "meaning": "oneself",
+    "words": [
+     [
+      "自分",
+      "じぶん"
+     ],
+     [
+      "自転車",
+      "じてんしゃ"
+     ]
+    ]
+   },
+   {
+    "kanji": "運",
+    "meaning": "carry; luck",
+    "words": [
+     [
+      "運転",
+      "うんてん"
+     ],
+     [
+      "運動",
+      "うんどう"
+     ]
+    ]
+   },
+   {
+    "kanji": "転",
+    "meaning": "revolve; turn around",
+    "words": [
+     [
+      "自転車",
+      "じてんしゃ"
+     ],
+     [
+      "運転",
+      "うんてん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "potential",
+   "ru-koto-ga-aru"
+  ],
+  "sentences": [
+   {
+    "ja": "{私|わたし}は / {車|くるま}を{運転|うんてん}できます。",
+    "romaji": "watashi wa / kuruma o unten dekimasu",
+    "en": "I can drive a car."
+   },
+   {
+    "ja": "{兄|あに}は / オートバイに{乗|の}れます。",
+    "romaji": "ani wa / ootobai ni noremasu",
+    "en": "My older brother can ride a motorbike."
+   },
+   {
+    "ja": "{泳|およ}ぎ{方|かた}を{習|なら}って / {泳|およ}げるようになりました。",
+    "romaji": "oyogikata o naratte / oyogeru you ni narimashita",
+    "en": "I learned how to swim and now I can swim."
+   },
+   {
+    "ja": "{日曜日|にちようび}は / {自由|じゆう}に{出|で}かけられます。",
+    "romaji": "nichiyoubi wa / jiyuu ni dekakeraremasu",
+    "en": "On Sundays I can go out freely."
+   },
+   {
+    "ja": "ここから / {富士山|ふじさん}が{見|み}えます。",
+    "romaji": "koko kara / fujisan ga miemasu",
+    "en": "You can see Mt Fuji from here."
+   },
+   {
+    "ja": "{隣|となり}の{部屋|へや}から / {音楽|おんがく}が{聞|き}こえることがあります。",
+    "romaji": "tonari no heya kara / ongaku ga kikoeru koto ga arimasu",
+    "en": "Sometimes I can hear music from the room next door."
+   },
+   {
+    "ja": "{彼女|かのじょ}は / {料理|りょうり}がうまいです。",
+    "romaji": "kanojo wa / ryouri ga umai desu",
+    "en": "She's good at cooking."
+   },
+   {
+    "ja": "{私|わたし}は / {母|はは}に{似|に}ています。",
+    "romaji": "watashi wa / haha ni nite imasu",
+    "en": "I look like my mother."
+   },
+   {
+    "ja": "{日本語|にほんご}は / {仕事|しごと}で{役|やく}に{立|た}ちます。",
+    "romaji": "nihongo wa / shigoto de yaku ni tachimasu",
+    "en": "Japanese is useful at work."
+   },
+   {
+    "ja": "{犬|いぬ}が / {人|ひと}を{噛|か}むことがあります。",
+    "romaji": "inu ga / hito o kamu koto ga arimasu",
+    "en": "Dogs sometimes bite people."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-a-bad-day",
+  "title": "A bad day",
+  "canDo": "Say what someone did to you.",
+  "words": [
+   "泥棒",
+   "すり",
+   "盗む",
+   "逃げる",
+   "捕まえる",
+   "警察",
+   "しかる",
+   "いじめる",
+   "踏む",
+   "騒ぐ",
+   "じゃま",
+   "ひどい",
+   "夢"
+  ],
+  "kanji": [
+   {
+    "kanji": "多",
+    "meaning": "many; frequent",
+    "words": [
+     [
+      "多い",
+      "おおい"
+     ],
+     [
+      "多少",
+      "たしょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "銀",
+    "meaning": "silver",
+    "words": [
+     [
+      "銀行",
+      "ぎんこう"
+     ],
+     [
+      "銀",
+      "ぎん"
+     ]
+    ]
+   },
+   {
+    "kanji": "走",
+    "meaning": "run",
+    "words": [
+     [
+      "走る",
+      "はしる"
+     ],
+     [
+      "御馳走",
+      "ごちそう"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "passive"
+  ],
+  "sentences": [
+   {
+    "ja": "{電車|でんしゃ}で / すりに{財布|さいふ}を{盗|ぬす}まれました。",
+    "romaji": "densha de / suri ni saifu o nusumaremashita",
+    "en": "I had my wallet stolen by a pickpocket on the train."
+   },
+   {
+    "ja": "{泥棒|どろぼう}は / {走|はし}って{逃|に}げました。",
+    "romaji": "dorobou wa / hashitte nigemashita",
+    "en": "The thief ran away."
+   },
+   {
+    "ja": "{警察|けいさつ}が / {泥棒|どろぼう}を{捕|つか}まえました。",
+    "romaji": "keisatsu ga / dorobou o tsukamaemashita",
+    "en": "The police caught the thief."
+   },
+   {
+    "ja": "{電車|でんしゃ}の{中|なか}で / {足|あし}を{踏|ふ}まれました。",
+    "romaji": "densha no naka de / ashi o fumaremashita",
+    "en": "Someone stepped on my foot on the train."
+   },
+   {
+    "ja": "{宿題|しゅくだい}を{忘|わす}れて / {先生|せんせい}にしかられました。",
+    "romaji": "shukudai o wasurete / sensei ni shikararemashita",
+    "en": "I forgot my homework and got told off by the teacher."
+   },
+   {
+    "ja": "{弟|おとうと}は / {学校|がっこう}でいじめられました。",
+    "romaji": "otouto wa / gakkou de ijimeraremashita",
+    "en": "My little brother was bullied at school."
+   },
+   {
+    "ja": "{隣|となり}の{人|ひと}に / {夜|よる}{遅|おそ}くまで{騒|さわ}がれました。",
+    "romaji": "tonari no hito ni / yoru osoku made sawagaremashita",
+    "en": "My neighbours were noisy until late at night."
+   },
+   {
+    "ja": "{銀行|ぎんこう}の{前|まえ}に / {車|くるま}が{多|おお}くて / じゃまです。",
+    "romaji": "ginkou no mae ni / kuruma ga ookute / jama desu",
+    "en": "There are lots of cars in front of the bank, and they're in the way."
+   },
+   {
+    "ja": "{雨|あめ}に{降|ふ}られて / ひどい{一日|いちにち}でした。",
+    "romaji": "ame ni furarete / hidoi ichinichi deshita",
+    "en": "I got caught in the rain; it was an awful day."
+   },
+   {
+    "ja": "{昨日|きのう} / {怖|こわ}い{夢|ゆめ}を{見|み}ました。",
+    "romaji": "kinou / kowai yume o mimashita",
+    "en": "I had a scary dream yesterday."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-at-the-office",
+  "title": "At the office",
+  "canDo": "Talk about work and what the boss makes you do.",
+  "words": [
+   "会議",
+   "会議室",
+   "課長",
+   "部長",
+   "社長",
+   "事務所",
+   "公務員",
+   "受付",
+   "アルバイト",
+   "パート",
+   "用事",
+   "用",
+   "都合",
+   "レポート",
+   "リポート"
+  ],
+  "kanji": [
+   {
+    "kanji": "事",
+    "meaning": "matter; thing",
+    "words": [
+     [
+      "仕事",
+      "しごと"
+     ],
+     [
+      "火事",
+      "かじ"
+     ]
+    ]
+   },
+   {
+    "kanji": "員",
+    "meaning": "employee; member",
+    "words": [
+     [
+      "店員",
+      "てんいん"
+     ],
+     [
+      "公務員",
+      "こうむいん"
+     ]
+    ]
+   },
+   {
+    "kanji": "用",
+    "meaning": "utilize; business",
+    "words": [
+     [
+      "用",
+      "よう"
+     ],
+     [
+      "用意",
+      "ようい"
+     ]
+    ]
+   },
+   {
+    "kanji": "公",
+    "meaning": "public; prince",
+    "words": [
+     [
+      "公園",
+      "こうえん"
+     ],
+     [
+      "公務員",
+      "こうむいん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "causative"
+  ],
+  "sentences": [
+   {
+    "ja": "{部長|ぶちょう}は / {私|わたし}に{会議|かいぎ}の{準備|じゅんび}をさせました。",
+    "romaji": "buchou wa / watashi ni kaigi no junbi o sasemashita",
+    "en": "The department head made me prepare for the meeting."
+   },
+   {
+    "ja": "{課長|かちょう}は / {私|わたし}にレポートを{書|か}かせました。",
+    "romaji": "kachou wa / watashi ni repooto o kakasemashita",
+    "en": "The section chief had me write a report."
+   },
+   {
+    "ja": "{会議室|かいぎしつ}は / {三階|さんがい}にあります。",
+    "romaji": "kaigishitsu wa / sangai ni arimasu",
+    "en": "The meeting room is on the third floor."
+   },
+   {
+    "ja": "{社長|しゃちょう}は / みんなに / {毎朝|まいあさ}{部屋|へや}を{掃除|そうじ}させます。",
+    "romaji": "shachou wa / minna ni / maiasa heya o souji sasemasu",
+    "en": "The company president makes everyone clean the room every morning."
+   },
+   {
+    "ja": "{受付|うけつけ}で / {名前|なまえ}を{書|か}いてください。",
+    "romaji": "uketsuke de / namae o kaite kudasai",
+    "en": "Please write your name at reception."
+   },
+   {
+    "ja": "{兄|あに}は / {公務員|こうむいん}です。",
+    "romaji": "ani wa / koumuin desu",
+    "en": "My older brother is a civil servant."
+   },
+   {
+    "ja": "{今日|きょう}は / {用事|ようじ}があるので / {早|はや}く{帰|かえ}ります。",
+    "romaji": "kyou wa / youji ga aru node / hayaku kaerimasu",
+    "en": "I have something to do today, so I'll go home early."
+   },
+   {
+    "ja": "{明日|あした}の{都合|つごう}は / どうですか。",
+    "romaji": "ashita no tsugou wa / dou desu ka",
+    "en": "How does tomorrow suit you?"
+   },
+   {
+    "ja": "{事務所|じむしょ}で / アルバイトをしています。",
+    "romaji": "jimusho de / arubaito o shite imasu",
+    "en": "I work part-time at the office."
+   },
+   {
+    "ja": "{課長|かちょう}は / {私|わたし}を{受付|うけつけ}に{行|い}かせました。",
+    "romaji": "kachou wa / watashi o uketsuke ni ikasemashita",
+    "en": "The section chief sent me to reception."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-looks-tasty",
+  "title": "Looks tasty",
+  "canDo": "Say how food looks and tastes.",
+  "words": [
+   "ステーキ",
+   "サラダ",
+   "サンドイッチ",
+   "ケーキ",
+   "ジャム",
+   "味噌",
+   "米",
+   "ぶどう",
+   "味",
+   "苦い",
+   "焼く",
+   "焼ける",
+   "固い",
+   "堅い",
+   "硬い",
+   "そう"
+  ],
+  "kanji": [
+   {
+    "kanji": "牛",
+    "meaning": "cow",
+    "words": [
+     [
+      "牛肉",
+      "ぎゅうにく"
+     ],
+     [
+      "牛乳",
+      "ぎゅうにゅう"
+     ]
+    ]
+   },
+   {
+    "kanji": "肉",
+    "meaning": "meat",
+    "words": [
+     [
+      "肉",
+      "にく"
+     ],
+     [
+      "牛肉",
+      "ぎゅうにく"
+     ]
+    ]
+   },
+   {
+    "kanji": "魚",
+    "meaning": "fish",
+    "words": [
+     [
+      "魚",
+      "さかな"
+     ],
+     [
+      "金魚",
+      "きんぎょ"
+     ]
+    ]
+   },
+   {
+    "kanji": "飯",
+    "meaning": "meal; boiled rice",
+    "words": [
+     [
+      "御飯",
+      "ごはん"
+     ],
+     [
+      "夕飯",
+      "ゆうはん"
+     ]
+    ]
+   },
+   {
+    "kanji": "味",
+    "meaning": "flavor; taste",
+    "words": [
+     [
+      "意味",
+      "いみ"
+     ],
+     [
+      "味",
+      "あじ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "sou-da-looks"
+  ],
+  "sentences": [
+   {
+    "ja": "このケーキは / おいしそうです。",
+    "romaji": "kono keeki wa / oishisou desu",
+    "en": "This cake looks delicious."
+   },
+   {
+    "ja": "{牛肉|ぎゅうにく}のステーキが / よく{焼|や}けています。",
+    "romaji": "gyuuniku no suteeki ga / yoku yakete imasu",
+    "en": "The beef steak is nicely cooked."
+   },
+   {
+    "ja": "この{魚|さかな}は / {焼|や}くとおいしいです。",
+    "romaji": "kono sakana wa / yaku to oishii desu",
+    "en": "This fish is delicious grilled."
+   },
+   {
+    "ja": "このぶどうは / {高|たか}そうです。",
+    "romaji": "kono budou wa / takasou desu",
+    "en": "These grapes look expensive."
+   },
+   {
+    "ja": "サラダとサンドイッチを / {作|つく}りました。",
+    "romaji": "sarada to sandoitchi o / tsukurimashita",
+    "en": "I made a salad and sandwiches."
+   },
+   {
+    "ja": "このコーヒーは / {少|すこ}し{苦|にが}いです。",
+    "romaji": "kono koohii wa / sukoshi nigai desu",
+    "en": "This coffee is a bit bitter."
+   },
+   {
+    "ja": "そのパンは / {固|かた}そうですね。",
+    "romaji": "sono pan wa / katasou desu ne",
+    "en": "That bread looks hard."
+   },
+   {
+    "ja": "{日本|にほん}の{米|こめ}は / {味|あじ}がいいです。",
+    "romaji": "nihon no kome wa / aji ga ii desu",
+    "en": "Japanese rice tastes good."
+   },
+   {
+    "ja": "{朝|あさ}ご{飯|はん}に / パンとジャムを{食|た}べました。",
+    "romaji": "asagohan ni / pan to jamu o tabemashita",
+    "en": "I had bread and jam for breakfast."
+   },
+   {
+    "ja": "{味噌|みそ}を{使|つか}った{料理|りょうり}は / {体|からだ}によさそうです。",
+    "romaji": "miso o tsukatta ryouri wa / karada ni yosasou desu",
+    "en": "Dishes made with miso seem good for you."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-in-the-news",
+  "title": "In the news",
+  "canDo": "Pass on news you have heard.",
+  "words": [
+   "事故",
+   "火事",
+   "戦争",
+   "政治",
+   "経済",
+   "放送",
+   "アナウンサー",
+   "新聞社",
+   "人口",
+   "社会",
+   "国際",
+   "世界",
+   "亡くなる",
+   "法律"
+  ],
+  "kanji": [
+   {
+    "kanji": "社",
+    "meaning": "company; firm",
+    "words": [
+     [
+      "会社",
+      "かいしゃ"
+     ],
+     [
+      "社会",
+      "しゃかい"
+     ]
+    ]
+   },
+   {
+    "kanji": "新",
+    "meaning": "new",
+    "words": [
+     [
+      "新聞",
+      "しんぶん"
+     ],
+     [
+      "新しい",
+      "あたらしい"
+     ]
+    ]
+   },
+   {
+    "kanji": "界",
+    "meaning": "world; boundary",
+    "words": [
+     [
+      "世界",
+      "せかい"
+     ],
+     [
+      "限界",
+      "げんかい"
+     ]
+    ]
+   },
+   {
+    "kanji": "口",
+    "meaning": "mouth",
+    "words": [
+     [
+      "口",
+      "くち"
+     ],
+     [
+      "入口",
+      "いりぐち"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "sou-da-hearsay",
+   "rashii"
+  ],
+  "sentences": [
+   {
+    "ja": "{新聞|しんぶん}によると / {昨日|きのう} / {大|おお}きい{事故|じこ}があったそうです。",
+    "romaji": "shinbun ni yoru to / kinou / ookii jiko ga atta sou desu",
+    "en": "According to the newspaper, there was a big accident yesterday."
+   },
+   {
+    "ja": "{駅|えき}の{近|ちか}くで / {火事|かじ}があったそうです。",
+    "romaji": "eki no chikaku de / kaji ga atta sou desu",
+    "en": "I hear there was a fire near the station."
+   },
+   {
+    "ja": "あの{国|くに}は / {人口|じんこう}が{多|おお}いそうです。",
+    "romaji": "ano kuni wa / jinkou ga ooi sou desu",
+    "en": "I hear that country has a large population."
+   },
+   {
+    "ja": "{田中|たなか}さんのおじいさんが / {亡|な}くなったそうです。",
+    "romaji": "tanaka san no ojiisan ga / nakunatta sou desu",
+    "en": "I hear Mr. Tanaka's grandfather has passed away."
+   },
+   {
+    "ja": "{新|あたら}しい{法律|ほうりつ}が / {来年|らいねん}から{始|はじ}まるらしいです。",
+    "romaji": "atarashii houritsu ga / rainen kara hajimaru rashii desu",
+    "en": "It seems a new law starts next year."
+   },
+   {
+    "ja": "あのアナウンサーは / {新聞社|しんぶんしゃ}で{働|はたら}いていたらしいです。",
+    "romaji": "ano anaunsaa wa / shinbunsha de hataraite ita rashii desu",
+    "en": "That announcer apparently used to work at a newspaper company."
+   },
+   {
+    "ja": "{世界|せかい}の{経済|けいざい}は / {今|いま}{大変|たいへん}らしいです。",
+    "romaji": "sekai no keizai wa / ima taihen rashii desu",
+    "en": "Apparently the world economy is in a bad way now."
+   },
+   {
+    "ja": "この{番組|ばんぐみ}は / {世界|せかい}{中|じゅう}で{放送|ほうそう}されています。",
+    "romaji": "kono bangumi wa / sekaijuu de housou sarete imasu",
+    "en": "This programme is broadcast all over the world."
+   },
+   {
+    "ja": "{国際|こくさい}{社会|しゃかい}の{問題|もんだい}を / {勉強|べんきょう}しています。",
+    "romaji": "kokusai shakai no mondai o / benkyou shite imasu",
+    "en": "I'm studying the problems of international society."
+   },
+   {
+    "ja": "{戦争|せんそう}のない{世界|せかい}が / いいです。",
+    "romaji": "sensou no nai sekai ga / ii desu",
+    "en": "I want a world without war."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-in-the-kitchen",
+  "title": "In the kitchen",
+  "canDo": "Guess what is going on from what you see or smell.",
+  "words": [
+   "におい",
+   "ごちそう",
+   "沸かす",
+   "沸く",
+   "湯",
+   "漬ける",
+   "ガス",
+   "変",
+   "おかしい",
+   "凄い",
+   "珍しい",
+   "すばらしい",
+   "アルコール",
+   "火"
+  ],
+  "kanji": [
+   {
+    "kanji": "茶",
+    "meaning": "tea",
+    "words": [
+     [
+      "お茶",
+      "おちゃ"
+     ],
+     [
+      "紅茶",
+      "こうちゃ"
+     ]
+    ]
+   },
+   {
+    "kanji": "飲",
+    "meaning": "drink; smoke",
+    "words": [
+     [
+      "飲む",
+      "のむ"
+     ],
+     [
+      "飲み物",
+      "のみもの"
+     ]
+    ]
+   },
+   {
+    "kanji": "駅",
+    "meaning": "station",
+    "words": [
+     [
+      "駅",
+      "えき"
+     ],
+     [
+      "駅員",
+      "えきいん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "you-da",
+   "mitai"
+  ],
+  "sentences": [
+   {
+    "ja": "{台所|だいどころ}から / いいにおいがします。",
+    "romaji": "daidokoro kara / ii nioi ga shimasu",
+    "en": "There's a nice smell from the kitchen."
+   },
+   {
+    "ja": "いいにおいがするので / {今日|きょう}はごちそうのようです。",
+    "romaji": "ii nioi ga suru node / kyou wa gochisou no you desu",
+    "en": "It smells good, so it seems we're having a feast today."
+   },
+   {
+    "ja": "お{湯|ゆ}が / {沸|わ}いたようです。",
+    "romaji": "oyu ga / waita you desu",
+    "en": "It looks like the water has boiled."
+   },
+   {
+    "ja": "お{茶|ちゃ}を{飲|の}むので / お{湯|ゆ}を{沸|わ}かしてください。",
+    "romaji": "ocha o nomu node / oyu o wakashite kudasai",
+    "en": "We'll have tea, so please boil some water."
+   },
+   {
+    "ja": "ガスの{火|ひ}が / {消|き}えているみたいです。",
+    "romaji": "gasu no hi ga / kiete iru mitai desu",
+    "en": "The gas flame seems to have gone out."
+   },
+   {
+    "ja": "この{牛乳|ぎゅうにゅう}は / {変|へん}なにおいがします。",
+    "romaji": "kono gyuunyuu wa / hen na nioi ga shimasu",
+    "en": "This milk smells strange."
+   },
+   {
+    "ja": "このスープの{味|あじ}は / ちょっとおかしいみたいです。",
+    "romaji": "kono suupu no aji wa / chotto okashii mitai desu",
+    "en": "This soup seems to taste a bit off."
+   },
+   {
+    "ja": "{野菜|やさい}を / {塩|しお}で{漬|つ}けました。",
+    "romaji": "yasai o / shio de tsukemashita",
+    "en": "I pickled vegetables in salt."
+   },
+   {
+    "ja": "{駅|えき}の{前|まえ}の{店|みせ}で / {珍|めずら}しい{果物|くだもの}を{買|か}いました。",
+    "romaji": "eki no mae no mise de / mezurashii kudamono o kaimashita",
+    "en": "I bought an unusual fruit at the shop in front of the station."
+   },
+   {
+    "ja": "{彼|かれ}は / アルコールが{飲|の}めないみたいです。",
+    "romaji": "kare wa / arukooru ga nomenai mitai desu",
+    "en": "He doesn't seem to be able to drink alcohol."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-visiting",
+  "title": "Visiting",
+  "canDo": "Say what should be true when you visit someone.",
+  "words": [
+   "留守",
+   "お宅",
+   "住所",
+   "近所",
+   "訪ねる",
+   "尋ねる",
+   "確か",
+   "きっと",
+   "はず",
+   "連絡",
+   "返事",
+   "知らせる",
+   "伝える",
+   "電報"
+  ],
+  "kanji": [
+   {
+    "kanji": "元",
+    "meaning": "beginning; former time",
+    "words": [
+     [
+      "元気",
+      "げんき"
+     ],
+     [
+      "元",
+      "もと"
+     ]
+    ]
+   },
+   {
+    "kanji": "近",
+    "meaning": "near; early",
+    "words": [
+     [
+      "近い",
+      "ちかい"
+     ],
+     [
+      "近く",
+      "ちかく"
+     ]
+    ]
+   },
+   {
+    "kanji": "住",
+    "meaning": "dwell; reside",
+    "words": [
+     [
+      "住む",
+      "すむ"
+     ],
+     [
+      "住所",
+      "じゅうしょ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "hazu-da",
+   "hazu-ga-nai"
+  ],
+  "sentences": [
+   {
+    "ja": "{先生|せんせい}のお{宅|たく}を / {訪|たず}ねました。",
+    "romaji": "sensei no otaku o / tazunemashita",
+    "en": "I visited my teacher's home."
+   },
+   {
+    "ja": "{電気|でんき}が{消|き}えているので / {留守|るす}のはずです。",
+    "romaji": "denki ga kiete iru node / rusu no hazu desu",
+    "en": "The lights are off, so they should be out."
+   },
+   {
+    "ja": "{住所|じゅうしょ}を{書|か}いたので / {手紙|てがみ}は{届|とど}くはずです。",
+    "romaji": "juusho o kaita node / tegami wa todoku hazu desu",
+    "en": "I wrote the address, so the letter should arrive."
+   },
+   {
+    "ja": "{近所|きんじょ}の{人|ひと}に / {道|みち}を{尋|たず}ねました。",
+    "romaji": "kinjo no hito ni / michi o tazunemashita",
+    "en": "I asked a neighbour the way."
+   },
+   {
+    "ja": "{彼|かれ}は{元気|げんき}なので / {病気|びょうき}のはずがありません。",
+    "romaji": "kare wa genki na node / byouki no hazu ga arimasen",
+    "en": "He's so healthy, he can't be ill."
+   },
+   {
+    "ja": "{確|たし}か / {田中|たなか}さんは{近|ちか}くに{住|す}んでいます。",
+    "romaji": "tashika / tanaka san wa chikaku ni sunde imasu",
+    "en": "If I remember right, Mr. Tanaka lives nearby."
+   },
+   {
+    "ja": "{昨日|きのう}{連絡|れんらく}したので / {彼女|かのじょ}はきっと{来|く}るはずです。",
+    "romaji": "kinou renraku shita node / kanojo wa kitto kuru hazu desu",
+    "en": "I contacted her yesterday, so she should definitely come."
+   },
+   {
+    "ja": "メールを{送|おく}ったので / {彼|かれ}が{知|し}らないはずがありません。",
+    "romaji": "meeru o okutta node / kare ga shiranai hazu ga arimasen",
+    "en": "I sent an email, so there's no way he doesn't know."
+   },
+   {
+    "ja": "{着|つ}いたら / {家族|かぞく}に{知|し}らせてください。",
+    "romaji": "tsuitara / kazoku ni shirasete kudasai",
+    "en": "Please let your family know when you arrive."
+   },
+   {
+    "ja": "{田中|たなか}さんに / よろしく{伝|つた}えてください。",
+    "romaji": "tanaka san ni / yoroshiku tsutaete kudasai",
+    "en": "Please give my regards to Mr. Tanaka."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-decisions",
+  "title": "Decisions",
+  "canDo": "Say what you decided and what was decided for you.",
+  "words": [
+   "決める",
+   "決る",
+   "相談",
+   "意見",
+   "反対",
+   "理由",
+   "約束",
+   "別れる",
+   "無理",
+   "適当",
+   "両方",
+   "または",
+   "場合",
+   "原因",
+   "関係"
+  ],
+  "kanji": [
+   {
+    "kanji": "方",
+    "meaning": "direction; person",
+    "words": [
+     [
+      "方",
+      "かた"
+     ],
+     [
+      "夕方",
+      "ゆうがた"
+     ]
+    ]
+   },
+   {
+    "kanji": "理",
+    "meaning": "logic; arrangement",
+    "words": [
+     [
+      "料理",
+      "りょうり"
+     ],
+     [
+      "地理",
+      "ちり"
+     ]
+    ]
+   },
+   {
+    "kanji": "夕",
+    "meaning": "evening",
+    "words": [
+     [
+      "夕方",
+      "ゆうがた"
+     ],
+     [
+      "夕飯",
+      "ゆうはん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "koto-ni-suru",
+   "koto-ni-naru"
+  ],
+  "sentences": [
+   {
+    "ja": "{家族|かぞく}と{相談|そうだん}して / {日本|にほん}へ{行|い}くことに / しました。",
+    "romaji": "kazoku to soudan shite / nihon e iku koto ni / shimashita",
+    "en": "After talking it over with my family, I decided to go to Japan."
+   },
+   {
+    "ja": "{理由|りゆう}は{分|わ}かりませんが / {大阪|おおさか}で{働|はたら}くことになりました。",
+    "romaji": "riyuu wa wakarimasen ga / oosaka de hataraku koto ni narimashita",
+    "en": "I don't know why, but it's been decided that I'll work in Osaka."
+   },
+   {
+    "ja": "{両親|りょうしん}は / {私|わたし}の{意見|いけん}に{反対|はんたい}しました。",
+    "romaji": "ryoushin wa / watashi no iken ni hantai shimashita",
+    "en": "My parents opposed my opinion."
+   },
+   {
+    "ja": "{理由|りゆう}は / {言|い}えません。",
+    "romaji": "riyuu wa / iemasen",
+    "en": "I can't tell you the reason."
+   },
+   {
+    "ja": "{彼|かれ}と / {別|わか}れることにしました。",
+    "romaji": "kare to / wakareru koto ni shimashita",
+    "en": "I decided to break up with him."
+   },
+   {
+    "ja": "{両方|りょうほう}は{無理|むり}なので / {一|ひと}つに{決|き}めました。",
+    "romaji": "ryouhou wa muri na node / hitotsu ni kimemashita",
+    "en": "I can't have both, so I decided on one."
+   },
+   {
+    "ja": "{雨|あめ}の{場合|ばあい}は / {出|で}かけないことにします。",
+    "romaji": "ame no baai wa / dekakenai koto ni shimasu",
+    "en": "If it rains, I've decided not to go out."
+   },
+   {
+    "ja": "{適当|てきとう}な{時間|じかん}を / {決|き}めてください。",
+    "romaji": "tekitou na jikan o / kimete kudasai",
+    "en": "Please pick a suitable time."
+   },
+   {
+    "ja": "{会議|かいぎ}は / {夕方|ゆうがた}{五時|ごじ}に{決|き}まりました。",
+    "romaji": "kaigi wa / yuugata goji ni kimarimashita",
+    "en": "The meeting was set for five in the evening."
+   },
+   {
+    "ja": "{仕事|しごと}の{関係|かんけい}で / {東京|とうきょう}に{住|す}むことになりました。",
+    "romaji": "shigoto no kankei de / toukyou ni sumu koto ni narimashita",
+    "en": "Because of work, it's been decided I'll live in Tokyo."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-at-the-doctor",
+  "title": "At the doctor",
+  "canDo": "Talk about your health and take advice.",
+  "words": [
+   "けが",
+   "注射",
+   "入院",
+   "退院",
+   "歯医者",
+   "看護婦",
+   "治る",
+   "具合",
+   "気分",
+   "お見舞い",
+   "熱",
+   "のど",
+   "血"
+  ],
+  "kanji": [
+   {
+    "kanji": "者",
+    "meaning": "someone; person",
+    "words": [
+     [
+      "医者",
+      "いしゃ"
+     ],
+     [
+      "歯医者",
+      "はいしゃ"
+     ]
+    ]
+   },
+   {
+    "kanji": "院",
+    "meaning": "inst.; institution",
+    "words": [
+     [
+      "病院",
+      "びょういん"
+     ],
+     [
+      "退院",
+      "たいいん"
+     ]
+    ]
+   },
+   {
+    "kanji": "医",
+    "meaning": "doctor; medicine",
+    "words": [
+     [
+      "医者",
+      "いしゃ"
+     ],
+     [
+      "医学",
+      "いがく"
+     ]
+    ]
+   },
+   {
+    "kanji": "注",
+    "meaning": "pour; irrigate",
+    "words": [
+     [
+      "注意",
+      "ちゅうい"
+     ],
+     [
+      "注射",
+      "ちゅうしゃ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "nai-hou-ga-ii",
+   "sugiru"
+  ],
+  "sentences": [
+   {
+    "ja": "{熱|ねつ}があるときは / お{風呂|ふろ}に / {入|はい}らないほうがいいです。",
+    "romaji": "netsu ga aru toki wa / ofuro ni / hairanai hou ga ii desu",
+    "en": "When you have a fever, it's better not to take a bath."
+   },
+   {
+    "ja": "{昨日|きのう}{食|た}べすぎて / {気分|きぶん}が{悪|わる}いです。",
+    "romaji": "kinou tabesugite / kibun ga warui desu",
+    "en": "I ate too much yesterday and feel sick."
+   },
+   {
+    "ja": "のどが{痛|いた}いなら / お{酒|さけ}を{飲|の}みすぎないほうがいいです。",
+    "romaji": "nodo ga itai nara / osake o nomisuginai hou ga ii desu",
+    "en": "If your throat hurts, you'd better not drink too much."
+   },
+   {
+    "ja": "{病院|びょういん}で / {注射|ちゅうしゃ}をしてもらいました。",
+    "romaji": "byouin de / chuusha o shite moraimashita",
+    "en": "I got an injection at the hospital."
+   },
+   {
+    "ja": "{父|ちち}は / {先週|せんしゅう}{入院|にゅういん}しました。",
+    "romaji": "chichi wa / senshuu nyuuin shimashita",
+    "en": "My father went into hospital last week."
+   },
+   {
+    "ja": "{友達|ともだち}のお{見舞|みま}いに / {病院|びょういん}へ{行|い}きました。",
+    "romaji": "tomodachi no omimai ni / byouin e ikimashita",
+    "en": "I went to the hospital to visit my sick friend."
+   },
+   {
+    "ja": "{看護婦|かんごふ}さんは / とても{親切|しんせつ}でした。",
+    "romaji": "kangofu san wa / totemo shinsetsu deshita",
+    "en": "The nurse was very kind."
+   },
+   {
+    "ja": "{歯|は}が{痛|いた}くて / {歯医者|はいしゃ}に{行|い}きました。",
+    "romaji": "ha ga itakute / haisha ni ikimashita",
+    "en": "My tooth hurt, so I went to the dentist."
+   },
+   {
+    "ja": "けがが{治|なお}ったら / {来週|らいしゅう} / {退院|たいいん}できます。",
+    "romaji": "kega ga naottara / raishuu / taiin dekimasu",
+    "en": "When the injury heals, I can leave hospital next week."
+   },
+   {
+    "ja": "{具合|ぐあい}が{悪|わる}いなら / {無理|むり}しないほうがいいです。",
+    "romaji": "guai ga warui nara / muri shinai hou ga ii desu",
+    "en": "If you're not feeling well, you'd better not push yourself."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-clothes",
+  "title": "Clothes",
+  "canDo": "Say what is easy or hard to wear.",
+  "words": [
+   "スーツ",
+   "下着",
+   "手袋",
+   "サンダル",
+   "着物",
+   "絹",
+   "木綿",
+   "糸",
+   "かっこう",
+   "髪",
+   "ひげ",
+   "毛",
+   "柔らかい"
+  ],
+  "kanji": [
+   {
+    "kanji": "黒",
+    "meaning": "black",
+    "words": [
+     [
+      "黒",
+      "くろ"
+     ],
+     [
+      "黒い",
+      "くろい"
+     ]
+    ]
+   },
+   {
+    "kanji": "青",
+    "meaning": "blue; green",
+    "words": [
+     [
+      "青",
+      "あお"
+     ],
+     [
+      "青い",
+      "あおい"
+     ]
+    ]
+   },
+   {
+    "kanji": "赤",
+    "meaning": "red",
+    "words": [
+     [
+      "赤",
+      "あか"
+     ],
+     [
+      "赤い",
+      "あかい"
+     ]
+    ]
+   },
+   {
+    "kanji": "色",
+    "meaning": "color",
+    "words": [
+     [
+      "色",
+      "いろ"
+     ],
+     [
+      "黄色",
+      "きいろ"
+     ]
+    ]
+   },
+   {
+    "kanji": "着",
+    "meaning": "don; arrive",
+    "words": [
+     [
+      "上着",
+      "うわぎ"
+     ],
+     [
+      "着る",
+      "きる"
+     ]
+    ]
+   },
+   {
+    "kanji": "服",
+    "meaning": "clothing; admit",
+    "words": [
+     [
+      "服",
+      "ふく"
+     ],
+     [
+      "洋服",
+      "ようふく"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "yasui",
+   "nikui"
+  ],
+  "sentences": [
+   {
+    "ja": "このサンダルは / {軽|かる}くて{歩|ある}きやすいです。",
+    "romaji": "kono sandaru wa / karukute arukiyasui desu",
+    "en": "These sandals are light and easy to walk in."
+   },
+   {
+    "ja": "{着物|きもの}は / {一人|ひとり}で{着|き}にくいです。",
+    "romaji": "kimono wa / hitori de kinikui desu",
+    "en": "A kimono is hard to put on by yourself."
+   },
+   {
+    "ja": "{木綿|もめん}の{服|ふく}は / {柔|やわ}らかくて{着|き}やすいです。",
+    "romaji": "momen no fuku wa / yawarakakute kiyasui desu",
+    "en": "Cotton clothes are soft and easy to wear."
+   },
+   {
+    "ja": "{手袋|てぶくろ}をしていると / {字|じ}が{書|か}きにくいです。",
+    "romaji": "tebukuro o shite iru to / ji ga kakinikui desu",
+    "en": "It's hard to write when you're wearing gloves."
+   },
+   {
+    "ja": "{黒|くろ}いスーツと / {青|あお}い{色|いろ}のネクタイを{買|か}いました。",
+    "romaji": "kuroi suutsu to / aoi iro no nekutai o kaimashita",
+    "en": "I bought a black suit and a blue tie."
+   },
+   {
+    "ja": "{彼|かれ}は / いつもかっこうがいいです。",
+    "romaji": "kare wa / itsumo kakkou ga ii desu",
+    "en": "He always looks sharp."
+   },
+   {
+    "ja": "{赤|あか}い{糸|いと}で / ボタンを{付|つ}けました。",
+    "romaji": "akai ito de / botan o tsukemashita",
+    "en": "I sewed on the button with red thread."
+   },
+   {
+    "ja": "{父|ちち}は / ひげが{長|なが}いです。",
+    "romaji": "chichi wa / hige ga nagai desu",
+    "en": "My father has a long beard."
+   },
+   {
+    "ja": "{姉|あね}は / {髪|かみ}の{毛|け}が{長|なが}いです。",
+    "romaji": "ane wa / kami no ke ga nagai desu",
+    "en": "My older sister has long hair."
+   },
+   {
+    "ja": "{絹|きぬ}の{下着|したぎ}は / {洗|あら}いにくいです。",
+    "romaji": "kinu no shitagi wa / arainikui desu",
+    "en": "Silk underwear is hard to wash."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-start-to-finish",
+  "title": "Start to finish",
+  "canDo": "Talk about starting, finishing and keeping on.",
+  "words": [
+   "始める",
+   "続く",
+   "続ける",
+   "最初",
+   "最後",
+   "終わり",
+   "済む",
+   "出発",
+   "出席",
+   "試合",
+   "勝つ",
+   "負ける",
+   "競争",
+   "とうとう",
+   "やっと"
+  ],
+  "kanji": [
+   {
+    "kanji": "重",
+    "meaning": "heavy; important",
+    "words": [
+     [
+      "重い",
+      "おもい"
+     ],
+     [
+      "貴重",
+      "きちょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "始",
+    "meaning": "commence; begin",
+    "words": [
+     [
+      "始め",
+      "はじめ"
+     ],
+     [
+      "始まる",
+      "はじまる"
+     ]
+    ]
+   },
+   {
+    "kanji": "終",
+    "meaning": "end; finish",
+    "words": [
+     [
+      "終る",
+      "おわる"
+     ],
+     [
+      "終わり",
+      "おわり"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "hajimeru",
+   "owaru",
+   "tsuzukeru"
+  ],
+  "sentences": [
+   {
+    "ja": "{去年|きょねん}から / ピアノを{習|なら}い{始|はじ}めました。",
+    "romaji": "kyonen kara / piano o naraihajimemashita",
+    "en": "I started learning the piano last year."
+   },
+   {
+    "ja": "{先月|せんげつ}から / {日記|にっき}を{書|か}き{始|はじ}めました。",
+    "romaji": "sengetsu kara / nikki o kakihajimemashita",
+    "en": "I started keeping a diary last month."
+   },
+   {
+    "ja": "{子供|こども}たちは / {一日中|いちにちじゅう}{遊|あそ}び{続|つづ}けました。",
+    "romaji": "kodomo tachi wa / ichinichijuu asobitsuzukemashita",
+    "en": "The children kept playing all day."
+   },
+   {
+    "ja": "{重|おも}い{荷物|にもつ}を / {持|も}ち{続|つづ}けて / {手|て}が{痛|いた}いです。",
+    "romaji": "omoi nimotsu o / mochitsuzukete / te ga itai desu",
+    "en": "I kept carrying a heavy bag and my hands hurt."
+   },
+   {
+    "ja": "この{本|ほん}を / やっと{読|よ}み{終|お}わりました。",
+    "romaji": "kono hon o / yatto yomiowarimashita",
+    "en": "I finally finished reading this book."
+   },
+   {
+    "ja": "{最後|さいご}の{問題|もんだい}を / {書|か}き{終|お}わりました。",
+    "romaji": "saigo no mondai o / kakiowarimashita",
+    "en": "I finished writing the last question."
+   },
+   {
+    "ja": "{最初|さいしょ}は{負|ま}けていましたが / とうとう{勝|か}ちました。",
+    "romaji": "saisho wa makete imashita ga / toutou kachimashita",
+    "en": "We were losing at first, but we won in the end."
+   },
+   {
+    "ja": "{会議|かいぎ}に / {出席|しゅっせき}しました。",
+    "romaji": "kaigi ni / shusseki shimashita",
+    "en": "I attended the meeting."
+   },
+   {
+    "ja": "{朝|あさ}{七時|しちじ}に / {出発|しゅっぱつ}します。",
+    "romaji": "asa shichiji ni / shuppatsu shimasu",
+    "en": "We depart at seven in the morning."
+   },
+   {
+    "ja": "{用事|ようじ}が{済|す}んだら / すぐ{帰|かえ}ります。",
+    "romaji": "youji ga sundara / sugu kaerimasu",
+    "en": "I'll come straight home once my errand is done."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-sports-moves",
+  "title": "Sports moves",
+  "canDo": "Say how to do a move and what suddenly happened.",
+  "words": [
+   "仕方",
+   "急",
+   "急ぐ",
+   "倒れる",
+   "滑る",
+   "投げる",
+   "腕",
+   "指",
+   "首",
+   "背中",
+   "回る",
+   "進む",
+   "下げる",
+   "立てる",
+   "つき"
+  ],
+  "kanji": [
+   {
+    "kanji": "立",
+    "meaning": "stand up; rise",
+    "words": [
+     [
+      "立つ",
+      "たつ"
+     ],
+     [
+      "立てる",
+      "たてる"
+     ]
+    ]
+   },
+   {
+    "kanji": "急",
+    "meaning": "hurry; emergency",
+    "words": [
+     [
+      "急",
+      "きゅう"
+     ],
+     [
+      "急ぐ",
+      "いそぐ"
+     ]
+    ]
+   },
+   {
+    "kanji": "仕",
+    "meaning": "attend; doing",
+    "words": [
+     [
+      "仕事",
+      "しごと"
+     ],
+     [
+      "仕方",
+      "しかた"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "dasu",
+   "kata"
+  ],
+  "sentences": [
+   {
+    "ja": "ボールの{投|な}げ{方|かた}を / {教|おし}えてください。",
+    "romaji": "booru no nagekata o / oshiete kudasai",
+    "en": "Please teach me how to throw the ball."
+   },
+   {
+    "ja": "{腕|うで}の{回|まわ}し{方|かた}を / {見|み}せてください。",
+    "romaji": "ude no mawashikata o / misete kudasai",
+    "en": "Please show me how to swing your arms."
+   },
+   {
+    "ja": "{急|きゅう}に / {子供|こども}が{走|はし}り{出|だ}しました。",
+    "romaji": "kyuu ni / kodomo ga hashiridashimashita",
+    "en": "The child suddenly started running."
+   },
+   {
+    "ja": "{雨|あめ}が{急|きゅう}に{降|ふ}り{出|だ}して / {急|いそ}いで{帰|かえ}りました。",
+    "romaji": "ame ga kyuu ni furidashite / isoide kaerimashita",
+    "en": "It suddenly started raining, so I hurried home."
+   },
+   {
+    "ja": "{試合|しあい}の{途中|とちゅう}で / {兄|あに}が{倒|たお}れました。",
+    "romaji": "shiai no tochuu de / ani ga taoremashita",
+    "en": "My older brother collapsed in the middle of the match."
+   },
+   {
+    "ja": "{雪|ゆき}の{道|みち}は / {滑|すべ}りやすいです。",
+    "romaji": "yuki no michi wa / suberiyasui desu",
+    "en": "Snowy roads are slippery."
+   },
+   {
+    "ja": "{首|くび}と{背中|せなか}が / {痛|いた}いです。",
+    "romaji": "kubi to senaka ga / itai desu",
+    "en": "My neck and back hurt."
+   },
+   {
+    "ja": "{指|ゆび}を{一本|いっぽん} / {立|た}ててください。",
+    "romaji": "yubi o ippon / tatete kudasai",
+    "en": "Please hold up one finger."
+   },
+   {
+    "ja": "{頭|あたま}を{下|さ}げて / {前|まえ}に{進|すす}んでください。",
+    "romaji": "atama o sagete / mae ni susunde kudasai",
+    "en": "Lower your head and move forward."
+   },
+   {
+    "ja": "この{仕方|しかた}で / {練習|れんしゅう}すれば / {上手|じょうず}になります。",
+    "romaji": "kono shikata de / renshuu sureba / jouzu ni narimasu",
+    "en": "If you practise this way, you'll get good."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-town-or-country",
+  "title": "Town or country",
+  "canDo": "Give reasons for liking a place.",
+  "words": [
+   "田舎",
+   "郊外",
+   "市",
+   "市民",
+   "都",
+   "島",
+   "海岸",
+   "湖",
+   "港",
+   "森",
+   "林",
+   "坂",
+   "景色",
+   "盛ん"
+  ],
+  "kanji": [
+   {
+    "kanji": "田",
+    "meaning": "rice field; rice paddy",
+    "words": [
+     [
+      "田舎",
+      "いなか"
+     ],
+     [
+      "田",
+      "た"
+     ]
+    ]
+   },
+   {
+    "kanji": "海",
+    "meaning": "sea; ocean",
+    "words": [
+     [
+      "海",
+      "うみ"
+     ],
+     [
+      "海岸",
+      "かいがん"
+     ]
+    ]
+   },
+   {
+    "kanji": "借",
+    "meaning": "borrow; rent",
+    "words": [
+     [
+      "借りる",
+      "かりる"
+     ],
+     [
+      "借金",
+      "しゃっきん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "shi",
+   "toka"
+  ],
+  "sentences": [
+   {
+    "ja": "{田舎|いなか}は / {静|しず}かだし / {空気|くうき}もきれいです。",
+    "romaji": "inaka wa / shizuka da shi / kuuki mo kirei desu",
+    "en": "The countryside is quiet, and the air is clean too."
+   },
+   {
+    "ja": "{郊外|こうがい}は / {家|いえ}が{安|やす}いし / {公園|こうえん}も{多|おお}いです。",
+    "romaji": "kougai wa / ie ga yasui shi / kouen mo ooi desu",
+    "en": "In the suburbs houses are cheap, and there are lots of parks."
+   },
+   {
+    "ja": "この{島|しま}は / {海|うみ}もきれいだし / {魚|さかな}もおいしいです。",
+    "romaji": "kono shima wa / umi mo kirei da shi / sakana mo oishii desu",
+    "en": "This island has a beautiful sea, and the fish are tasty too."
+   },
+   {
+    "ja": "{夏|なつ}は / {海岸|かいがん}とか{湖|みずうみ}とかへ / {行|い}きます。",
+    "romaji": "natsu wa / kaigan toka mizuumi toka e / ikimasu",
+    "en": "In summer I go to places like the beach or a lake."
+   },
+   {
+    "ja": "{森|もり}とか{林|はやし}とかが / {近|ちか}くにあります。",
+    "romaji": "mori toka hayashi toka ga / chikaku ni arimasu",
+    "en": "There are woods and forests nearby."
+   },
+   {
+    "ja": "この{市|し}は / {港|みなと}が{有名|ゆうめい}です。",
+    "romaji": "kono shi wa / minato ga yuumei desu",
+    "en": "This city is famous for its port."
+   },
+   {
+    "ja": "{坂|さか}の{上|うえ}から / {景色|けしき}がよく{見|み}えます。",
+    "romaji": "saka no ue kara / keshiki ga yoku miemasu",
+    "en": "You get a good view from the top of the hill."
+   },
+   {
+    "ja": "この{町|まち}は / スポーツが{盛|さか}んです。",
+    "romaji": "kono machi wa / supootsu ga sakan desu",
+    "en": "Sports are popular in this town."
+   },
+   {
+    "ja": "{市民|しみん}のための / {図書館|としょかん}があります。",
+    "romaji": "shimin no tame no / toshokan ga arimasu",
+    "en": "There is a library for the citizens."
+   },
+   {
+    "ja": "{田舎|いなか}で / {家|いえ}を{借|か}りました。",
+    "romaji": "inaka de / ie o karimashita",
+    "en": "I rented a house in the countryside."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-right-now",
+  "title": "Right now",
+  "canDo": "Say what you are about to do, are doing or have just done.",
+  "words": [
+   "そろそろ",
+   "もうすぐ",
+   "さっき",
+   "しばらく",
+   "今夜",
+   "このあいだ",
+   "このごろ",
+   "最近",
+   "昼間",
+   "昼休み",
+   "日",
+   "明日"
+  ],
+  "kanji": [
+   {
+    "kanji": "曜",
+    "meaning": "weekday",
+    "words": [
+     [
+      "火曜日",
+      "かようび"
+     ],
+     [
+      "金曜日",
+      "きんようび"
+     ]
+    ]
+   },
+   {
+    "kanji": "週",
+    "meaning": "week",
+    "words": [
+     [
+      "今週",
+      "こんしゅう"
+     ],
+     [
+      "先週",
+      "せんしゅう"
+     ]
+    ]
+   },
+   {
+    "kanji": "夜",
+    "meaning": "night; evening",
+    "words": [
+     [
+      "夜",
+      "よる"
+     ],
+     [
+      "昨夜",
+      "ゆうべ"
+     ]
+    ]
+   },
+   {
+    "kanji": "昼",
+    "meaning": "daytime; noon",
+    "words": [
+     [
+      "昼",
+      "ひる"
+     ],
+     [
+      "昼御飯",
+      "ひるごはん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ru-tokoro",
+   "te-iru-tokoro",
+   "ta-tokoro"
+  ],
+  "sentences": [
+   {
+    "ja": "そろそろ / {出|で}かけるところです。",
+    "romaji": "sorosoro / dekakeru tokoro desu",
+    "en": "I'm just about to head out."
+   },
+   {
+    "ja": "もうすぐ / {会議|かいぎ}が{始|はじ}まるところです。",
+    "romaji": "mousugu / kaigi ga hajimaru tokoro desu",
+    "en": "The meeting is just about to start."
+   },
+   {
+    "ja": "{今夜|こんや}の{晩|ばん}ご{飯|はん}を / {作|つく}っているところです。",
+    "romaji": "konya no bangohan o / tsukutte iru tokoro desu",
+    "en": "I'm making tonight's dinner."
+   },
+   {
+    "ja": "{昼休|ひるやす}みで / {今|いま}{弁当|べんとう}を{食|た}べているところです。",
+    "romaji": "hiruyasumi de / ima bentou o tabete iru tokoro desu",
+    "en": "It's lunch break, so I'm eating my bento right now."
+   },
+   {
+    "ja": "さっき / {駅|えき}に{着|つ}いたところです。",
+    "romaji": "sakki / eki ni tsuita tokoro desu",
+    "en": "I've just arrived at the station."
+   },
+   {
+    "ja": "{昼間|ひるま}の{仕事|しごと}から / {帰|かえ}ったところです。",
+    "romaji": "hiruma no shigoto kara / kaetta tokoro desu",
+    "en": "I've just come home from my day job."
+   },
+   {
+    "ja": "しばらく / {日本|にほん}に{住|す}むつもりです。",
+    "romaji": "shibaraku / nihon ni sumu tsumori desu",
+    "en": "I plan to live in Japan for a while."
+   },
+   {
+    "ja": "{最近|さいきん} / {寒|さむ}くなりました。",
+    "romaji": "saikin / samuku narimashita",
+    "en": "It's got cold recently."
+   },
+   {
+    "ja": "このごろ / {毎週|まいしゅう}プールに{行|い}っています。",
+    "romaji": "konogoro / maishuu puuru ni itte imasu",
+    "en": "These days I go to the pool every week."
+   },
+   {
+    "ja": "{明日|あす}の{日曜日|にちようび}は / {家|いえ}で{休|やす}みます。",
+    "romaji": "asu no nichiyoubi wa / ie de yasumimasu",
+    "en": "Tomorrow, Sunday, I'll rest at home."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-a-new-place",
+  "title": "A new place",
+  "canDo": "Explain what just happened when you moved.",
+  "words": [
+   "下宿",
+   "二階建て",
+   "建てる",
+   "ビル",
+   "屋上",
+   "水道",
+   "久しぶり",
+   "あいさつ",
+   "うち",
+   "場所",
+   "不便",
+   "エスカレーター",
+   "とこや"
+  ],
+  "kanji": [
+   {
+    "kanji": "場",
+    "meaning": "location; place",
+    "words": [
+     [
+      "会場",
+      "かいじょう"
+     ],
+     [
+      "工場",
+      "こうじょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "不",
+    "meaning": "negative; non-",
+    "words": [
+     [
+      "不便",
+      "ふべん"
+     ],
+     [
+      "不",
+      "ふ"
+     ]
+    ]
+   },
+   {
+    "kanji": "道",
+    "meaning": "road-way; street",
+    "words": [
+     [
+      "道",
+      "みち"
+     ],
+     [
+      "柔道",
+      "じゅうどう"
+     ]
+    ]
+   },
+   {
+    "kanji": "建",
+    "meaning": "build",
+    "words": [
+     [
+      "建物",
+      "たてもの"
+     ],
+     [
+      "建てる",
+      "たてる"
+     ]
+    ]
+   },
+   {
+    "kanji": "屋",
+    "meaning": "roof; house",
+    "words": [
+     [
+      "部屋",
+      "へや"
+     ],
+     [
+      "八百屋",
+      "やおや"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ta-bakari",
+   "noda"
+  ],
+  "sentences": [
+   {
+    "ja": "{先週|せんしゅう} / この{下宿|げしゅく}に{来|き}たばかりです。",
+    "romaji": "senshuu / kono geshuku ni kita bakari desu",
+    "en": "I only came to this lodging house last week."
+   },
+   {
+    "ja": "この{家|いえ}は / {去年|きょねん}{建|た}てたばかりです。",
+    "romaji": "kono ie wa / kyonen tateta bakari desu",
+    "en": "We only built this house last year."
+   },
+   {
+    "ja": "{二階建|にかいだ}ての{家|いえ}を / {借|か}りました。",
+    "romaji": "nikaidate no ie o / karimashita",
+    "en": "I rented a two-storey house."
+   },
+   {
+    "ja": "ごみを{捨|す}てる{場所|ばしょ}は / どこですか。",
+    "romaji": "gomi o suteru basho wa / doko desu ka",
+    "en": "Where is the place to put out rubbish?"
+   },
+   {
+    "ja": "{駅|えき}から{遠|とお}くて / {不便|ふべん}なんです。",
+    "romaji": "eki kara tookute / fuben na n desu",
+    "en": "It's far from the station, so it's inconvenient."
+   },
+   {
+    "ja": "どうして / {新|あたら}しいうちに{引|ひ}っ{越|こ}したんですか。",
+    "romaji": "doushite / atarashii uchi ni hikkoshita n desu ka",
+    "en": "Why did you move to a new house?"
+   },
+   {
+    "ja": "{水道|すいどう}の{水|みず}が / {出|で}ないんです。",
+    "romaji": "suidou no mizu ga / denai n desu",
+    "en": "The tap water won't come out."
+   },
+   {
+    "ja": "ビルの{屋上|おくじょう}から / {町|まち}が{見|み}えます。",
+    "romaji": "biru no okujou kara / machi ga miemasu",
+    "en": "You can see the town from the roof of the building."
+   },
+   {
+    "ja": "{久|ひさ}しぶりに / {国|くに}の{友達|ともだち}に{会|あ}いました。",
+    "romaji": "hisashiburi ni / kuni no tomodachi ni aimashita",
+    "en": "I met a friend from home for the first time in ages."
+   },
+   {
+    "ja": "{近|ちか}くのとこやで / {髪|かみ}を{切|き}ったばかりです。",
+    "romaji": "chikaku no tokoya de / kami o kitta bakari desu",
+    "en": "I've just had my hair cut at the barber's nearby."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-no-matter-what",
+  "title": "No matter what",
+  "canDo": "Say you will do something even if.",
+  "words": [
+   "決して",
+   "ぜんぜん",
+   "ちっとも",
+   "それほど",
+   "ほとんど",
+   "大体",
+   "たいてい",
+   "たまに",
+   "ずいぶん",
+   "大分",
+   "非常に",
+   "中々",
+   "特に",
+   "特別"
+  ],
+  "kanji": [
+   {
+    "kanji": "体",
+    "meaning": "body; substance",
+    "words": [
+     [
+      "体",
+      "からだ"
+     ],
+     [
+      "大体",
+      "だいたい"
+     ]
+    ]
+   },
+   {
+    "kanji": "別",
+    "meaning": "separate; branch off",
+    "words": [
+     [
+      "別",
+      "べつ"
+     ],
+     [
+      "特別",
+      "とくべつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "特",
+    "meaning": "special",
+    "words": [
+     [
+      "特に",
+      "とくに"
+     ],
+     [
+      "特別",
+      "とくべつ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-mo"
+  ],
+  "sentences": [
+   {
+    "ja": "{雨|あめ}が{降|ふ}っても / {決|けっ}して{休|やす}みません。",
+    "romaji": "ame ga futte mo / kesshite yasumimasen",
+    "en": "Even if it rains, I never take a day off."
+   },
+   {
+    "ja": "いくら{練習|れんしゅう}しても / ちっとも{上手|じょうず}になりません。",
+    "romaji": "ikura renshuu shite mo / chittomo jouzu ni narimasen",
+    "en": "No matter how much I practise, I don't get any better at all."
+   },
+   {
+    "ja": "{高|たか}くても / {特別|とくべつ}な{日|ひ}には{買|か}います。",
+    "romaji": "takakute mo / tokubetsu na hi niwa kaimasu",
+    "en": "I buy it for special days, even if it's expensive."
+   },
+   {
+    "ja": "{冬|ふゆ}でも / ここはそれほど{寒|さむ}くありません。",
+    "romaji": "fuyu de mo / koko wa sorehodo samuku arimasen",
+    "en": "Even in winter, it's not that cold here."
+   },
+   {
+    "ja": "{日曜日|にちようび}は / たいてい{家|いえ}にいます。",
+    "romaji": "nichiyoubi wa / taitei ie ni imasu",
+    "en": "On Sundays I'm usually at home."
+   },
+   {
+    "ja": "{彼|かれ}は / たまに{遅|おく}れて{来|き}ます。",
+    "romaji": "kare wa / tamani okurete kimasu",
+    "en": "He sometimes comes late."
+   },
+   {
+    "ja": "{仕事|しごと}は / {大体|だいたい}{終|お}わりました。",
+    "romaji": "shigoto wa / daitai owarimashita",
+    "en": "I've mostly finished the work."
+   },
+   {
+    "ja": "{病気|びょうき}は / {大分|だいぶ}よくなりました。",
+    "romaji": "byouki wa / daibu yoku narimashita",
+    "en": "My illness has got a lot better."
+   },
+   {
+    "ja": "この{問題|もんだい}は / {中々|なかなか}{難|むずか}しいです。",
+    "romaji": "kono mondai wa / nakanaka muzukashii desu",
+    "en": "This problem is quite difficult."
+   },
+   {
+    "ja": "{今日|きょう}は / {非常|ひじょう}に{暑|あつ}いです。",
+    "romaji": "kyou wa / hijou ni atsui desu",
+    "en": "It's extremely hot today."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-on-the-road",
+  "title": "On the road",
+  "canDo": "Talk about traffic rules: what you must do and do without.",
+  "words": [
+   "規則",
+   "危険",
+   "安全",
+   "注意",
+   "交通",
+   "駐車場",
+   "ガソリン",
+   "ガソリンスタンド",
+   "通る",
+   "止める|とめる",
+   "止める|やめる",
+   "乗り物"
+  ],
+  "kanji": [
+   {
+    "kanji": "通",
+    "meaning": "traffic; pass through",
+    "words": [
+     [
+      "通う",
+      "かよう"
+     ],
+     [
+      "交通",
+      "こうつう"
+     ]
+    ]
+   },
+   {
+    "kanji": "安",
+    "meaning": "relax; cheap",
+    "words": [
+     [
+      "安い",
+      "やすい"
+     ],
+     [
+      "安心",
+      "あんしん"
+     ]
+    ]
+   },
+   {
+    "kanji": "止",
+    "meaning": "stop; halt",
+    "words": [
+     [
+      "止まる",
+      "とまる"
+     ],
+     [
+      "止む",
+      "やむ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "nakute-wa-ikenai",
+   "naide"
+  ],
+  "sentences": [
+   {
+    "ja": "{交通|こうつう}の{規則|きそく}を / {覚|おぼ}えなくてはいけません。",
+    "romaji": "koutsuu no kisoku o / oboenakute wa ikemasen",
+    "en": "You have to learn the traffic rules."
+   },
+   {
+    "ja": "{車|くるま}は / {駐車場|ちゅうしゃじょう}に{止|と}めなくてはいけません。",
+    "romaji": "kuruma wa / chuushajou ni tomenakute wa ikemasen",
+    "en": "You must park your car in the car park."
+   },
+   {
+    "ja": "ガソリンがないので / ガソリンスタンドに{寄|よ}らなくてはいけません。",
+    "romaji": "gasorin ga nai node / gasorinsutando ni yoranakute wa ikemasen",
+    "en": "I'm out of petrol, so I have to stop at a petrol station."
+   },
+   {
+    "ja": "よく{見|み}ないで / {道|みち}を{渡|わた}るのは / {危険|きけん}です。",
+    "romaji": "yoku minaide / michi o wataru no wa / kiken desu",
+    "en": "Crossing the road without looking carefully is dangerous."
+   },
+   {
+    "ja": "{車|くるま}に{注意|ちゅうい}して / {歩|ある}いてください。",
+    "romaji": "kuruma ni chuui shite / aruite kudasai",
+    "en": "Please watch out for cars as you walk."
+   },
+   {
+    "ja": "この{道|みち}は / {車|くるま}が{通|とお}れません。",
+    "romaji": "kono michi wa / kuruma ga tooremasen",
+    "en": "Cars can't go along this road."
+   },
+   {
+    "ja": "お{酒|さけ}を{飲|の}んだら / {運転|うんてん}を{止|や}めてください。",
+    "romaji": "osake o nondara / unten o yamete kudasai",
+    "en": "If you've been drinking, please don't drive."
+   },
+   {
+    "ja": "ここは / {子供|こども}にも{安全|あんぜん}な{町|まち}です。",
+    "romaji": "koko wa / kodomo ni mo anzen na machi desu",
+    "en": "This is a safe town for children too."
+   },
+   {
+    "ja": "{乗|の}り{物|もの}に{乗|の}らないで / {歩|ある}いて{来|き}ました。",
+    "romaji": "norimono ni noranaide / aruite kimashita",
+    "en": "I walked here without taking any transport."
+   },
+   {
+    "ja": "ここに / {車|くるま}を{止|と}めないでください。",
+    "romaji": "koko ni / kuruma o tomenaide kudasai",
+    "en": "Please don't park your car here."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-trade",
+  "title": "Trade",
+  "canDo": "Say what things are called and quote what people say.",
+  "words": [
+   "西洋",
+   "文化",
+   "アジア",
+   "アフリカ",
+   "アメリカ",
+   "輸出",
+   "輸入",
+   "貿易",
+   "産業",
+   "工業",
+   "生産",
+   "工場",
+   "翻訳"
+  ],
+  "kanji": [
+   {
+    "kanji": "業",
+    "meaning": "business; vocation",
+    "words": [
+     [
+      "授業",
+      "じゅぎょう"
+     ],
+     [
+      "工業",
+      "こうぎょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "工",
+    "meaning": "craft; construction",
+    "words": [
+     [
+      "工業",
+      "こうぎょう"
+     ],
+     [
+      "工場",
+      "こうじょう"
+     ]
+    ]
+   },
+   {
+    "kanji": "洋",
+    "meaning": "ocean; sea",
+    "words": [
+     [
+      "洋服",
+      "ようふく"
+     ],
+     [
+      "西洋",
+      "せいよう"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "to-iu-called",
+   "to-iu-quote"
+  ],
+  "sentences": [
+   {
+    "ja": "{父|ちち}は / {貿易|ぼうえき}の{会社|かいしゃ}で{働|はたら}いています。",
+    "romaji": "chichi wa / boueki no kaisha de hataraite imasu",
+    "en": "My father works at a trading company."
+   },
+   {
+    "ja": "{日本|にほん}は / アジアから{色々|いろいろ}な{物|もの}を{輸入|ゆにゅう}しています。",
+    "romaji": "nihon wa / ajia kara iroiro na mono o yunyuu shite imasu",
+    "en": "Japan imports all kinds of things from Asia."
+   },
+   {
+    "ja": "この{町|まち}には / {車|くるま}の{工場|こうじょう}があります。",
+    "romaji": "kono machi niwa / kuruma no koujou ga arimasu",
+    "en": "There's a car factory in this town."
+   },
+   {
+    "ja": "「{工業|こうぎょう}」という{言葉|ことば}を / {英語|えいご}に{翻訳|ほんやく}してください。",
+    "romaji": "kougyou to iu kotoba o / eigo ni honyaku shite kudasai",
+    "en": "Please translate the word \"kougyou\" into English."
+   },
+   {
+    "ja": "{山田|やまだ}という{人|ひと}が / アメリカへ{車|くるま}を{輸出|ゆしゅつ}しています。",
+    "romaji": "yamada to iu hito ga / amerika e kuruma o yushutsu shite imasu",
+    "en": "A man called Yamada exports cars to America."
+   },
+   {
+    "ja": "{先生|せんせい}は / 「{西洋|せいよう}の{文化|ぶんか}は{面白|おもしろ}い」と{言|い}いました。",
+    "romaji": "sensei wa / seiyou no bunka wa omoshiroi to iimashita",
+    "en": "The teacher said, \"Western culture is interesting.\""
+   },
+   {
+    "ja": "{彼|かれ}は / アフリカに{行|い}きたいと{言|い}っています。",
+    "romaji": "kare wa / afurika ni ikitai to itte imasu",
+    "en": "He says he wants to go to Africa."
+   },
+   {
+    "ja": "この{国|くに}は / {米|こめ}の{生産|せいさん}が{多|おお}いです。",
+    "romaji": "kono kuni wa / kome no seisan ga ooi desu",
+    "en": "This country produces a lot of rice."
+   },
+   {
+    "ja": "{車|くるま}は / この{国|くに}の{大切|たいせつ}な{産業|さんぎょう}です。",
+    "romaji": "kuruma wa / kono kuni no taisetsu na sangyou desu",
+    "en": "Cars are an important industry for this country."
+   },
+   {
+    "ja": "「おもてなし」という{日本|にほん}の{文化|ぶんか}を / {知|し}っていますか。",
+    "romaji": "omotenashi to iu nihon no bunka o / shitte imasu ka",
+    "en": "Do you know the Japanese custom called omotenashi?"
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-i-think",
+  "title": "I think",
+  "canDo": "Give your opinion.",
+  "words": [
+   "思う",
+   "考える",
+   "思い出す",
+   "正しい",
+   "うそ",
+   "心",
+   "気",
+   "昔",
+   "時代",
+   "歴史",
+   "文学",
+   "小説"
+  ],
+  "kanji": [
+   {
+    "kanji": "代",
+    "meaning": "substitute; change",
+    "words": [
+     [
+      "時代",
+      "じだい"
+     ],
+     [
+      "代わり",
+      "かわり"
+     ]
+    ]
+   },
+   {
+    "kanji": "思",
+    "meaning": "think",
+    "words": [
+     [
+      "思う",
+      "おもう"
+     ],
+     [
+      "思い出す",
+      "おもいだす"
+     ]
+    ]
+   },
+   {
+    "kanji": "正",
+    "meaning": "correct; justice",
+    "words": [
+     [
+      "正しい",
+      "ただしい"
+     ],
+     [
+      "正",
+      "せい"
+     ]
+    ]
+   },
+   {
+    "kanji": "考",
+    "meaning": "consider; think over",
+    "words": [
+     [
+      "考える",
+      "かんがえる"
+     ],
+     [
+      "考え",
+      "かんがえ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "to-omou"
+  ],
+  "sentences": [
+   {
+    "ja": "{彼|かれ}の{意見|いけん}は / {正|ただ}しいと{思|おも}います。",
+    "romaji": "kare no iken wa / tadashii to omoimasu",
+    "en": "I think his opinion is right."
+   },
+   {
+    "ja": "{彼女|かのじょ}は / うそをついていないと{思|おも}います。",
+    "romaji": "kanojo wa / uso o tsuite inai to omoimasu",
+    "en": "I don't think she's lying."
+   },
+   {
+    "ja": "{日本|にほん}の{歴史|れきし}は / {面白|おもしろ}いと{思|おも}います。",
+    "romaji": "nihon no rekishi wa / omoshiroi to omoimasu",
+    "en": "I think Japanese history is interesting."
+   },
+   {
+    "ja": "{昔|むかし}の{写真|しゃしん}を{見|み}て / {子供|こども}のときを / {思|おも}い{出|だ}しました。",
+    "romaji": "mukashi no shashin o mite / kodomo no toki o / omoidashimashita",
+    "en": "Looking at old photos, I remembered my childhood."
+   },
+   {
+    "ja": "{将来|しょうらい}のことを / よく{考|かんが}えてください。",
+    "romaji": "shourai no koto o / yoku kangaete kudasai",
+    "en": "Please think carefully about your future."
+   },
+   {
+    "ja": "この{小説|しょうせつ}は / {江戸|えど}{時代|じだい}の{話|はなし}です。",
+    "romaji": "kono shousetsu wa / edo jidai no hanashi desu",
+    "en": "This novel is a story from the Edo period."
+   },
+   {
+    "ja": "{大学|だいがく}で / {日本|にほん}の{文学|ぶんがく}を{勉強|べんきょう}したいと{思|おも}います。",
+    "romaji": "daigaku de / nihon no bungaku o benkyou shitai to omoimasu",
+    "en": "I'd like to study Japanese literature at university."
+   },
+   {
+    "ja": "{彼|かれ}は / {心|こころ}のやさしい{人|ひと}です。",
+    "romaji": "kare wa / kokoro no yasashii hito desu",
+    "en": "He's a kind-hearted person."
+   },
+   {
+    "ja": "{気|き}をつけて / {帰|かえ}ってください。",
+    "romaji": "ki o tsukete / kaette kudasai",
+    "en": "Take care going home."
+   },
+   {
+    "ja": "あの{人|ひと}は / {先生|せんせい}だと{思|おも}います。",
+    "romaji": "ano hito wa / sensei da to omoimasu",
+    "en": "I think that person is a teacher."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-classes",
+  "title": "Classes",
+  "canDo": "Ask whether something is so, and ask questions inside a sentence.",
+  "words": [
+   "医学",
+   "科学",
+   "数学",
+   "地理",
+   "講義",
+   "講堂",
+   "教育",
+   "受ける",
+   "興味",
+   "機会",
+   "経験",
+   "会話",
+   "厳しい",
+   "まじめ",
+   "ねっしん",
+   "丁寧"
+  ],
+  "kanji": [
+   {
+    "kanji": "地",
+    "meaning": "ground; earth",
+    "words": [
+     [
+      "地図",
+      "ちず"
+     ],
+     [
+      "地下鉄",
+      "ちかてつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "教",
+    "meaning": "teach; faith",
+    "words": [
+     [
+      "教室",
+      "きょうしつ"
+     ],
+     [
+      "教える",
+      "おしえる"
+     ]
+    ]
+   },
+   {
+    "kanji": "験",
+    "meaning": "verification; effect",
+    "words": [
+     [
+      "経験",
+      "けいけん"
+     ],
+     [
+      "試験",
+      "しけん"
+     ]
+    ]
+   },
+   {
+    "kanji": "堂",
+    "meaning": "public chamber; hall",
+    "words": [
+     [
+      "食堂",
+      "しょくどう"
+     ],
+     [
+      "講堂",
+      "こうどう"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ka-dou-ka",
+   "question-ka"
+  ],
+  "sentences": [
+   {
+    "ja": "{明日|あした}の{講義|こうぎ}があるかどうか / {分|わ}かりません。",
+    "romaji": "ashita no kougi ga aru ka dou ka / wakarimasen",
+    "en": "I don't know whether there's a lecture tomorrow."
+   },
+   {
+    "ja": "{数学|すうがく}の{試験|しけん}を / {受|う}けるかどうか / {決|き}めてください。",
+    "romaji": "suugaku no shiken o / ukeru ka dou ka / kimete kudasai",
+    "en": "Please decide whether you'll take the maths exam."
+   },
+   {
+    "ja": "{講堂|こうどう}がどこにあるか / {教|おし}えてください。",
+    "romaji": "koudou ga doko ni aru ka / oshiete kudasai",
+    "en": "Please tell me where the auditorium is."
+   },
+   {
+    "ja": "{医学|いがく}に / {興味|きょうみ}があります。",
+    "romaji": "igaku ni / kyoumi ga arimasu",
+    "en": "I'm interested in medicine."
+   },
+   {
+    "ja": "{先生|せんせい}は / {厳|きび}しいですが / {丁寧|ていねい}に{教|おし}えてくれます。",
+    "romaji": "sensei wa / kibishii desu ga / teinei ni oshiete kuremasu",
+    "en": "The teacher is strict but teaches us carefully."
+   },
+   {
+    "ja": "{彼|かれ}は / まじめで / ねっしんな{学生|がくせい}です。",
+    "romaji": "kare wa / majime de / nesshin na gakusei desu",
+    "en": "He's a serious and keen student."
+   },
+   {
+    "ja": "{日本人|にほんじん}と{会話|かいわ}をする{機会|きかい}が / あまりありません。",
+    "romaji": "nihonjin to kaiwa o suru kikai ga / amari arimasen",
+    "en": "I don't get many chances to talk with Japanese people."
+   },
+   {
+    "ja": "{科学|かがく}の{講義|こうぎ}で / {何|なに}を{習|なら}ったか / {話|はな}してください。",
+    "romaji": "kagaku no kougi de / nani o naratta ka / hanashite kudasai",
+    "en": "Please tell me what you learned in the science lecture."
+   },
+   {
+    "ja": "{兄|あに}は / {地理|ちり}の{先生|せんせい}です。",
+    "romaji": "ani wa / chiri no sensei desu",
+    "en": "My older brother is a geography teacher."
+   },
+   {
+    "ja": "{外国|がいこく}で{働|はたら}いた{経験|けいけん}が / ありますか。",
+    "romaji": "gaikoku de hataraita keiken ga / arimasu ka",
+    "en": "Do you have experience working abroad?"
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-senses",
+  "title": "Senses",
+  "canDo": "Say what you hear, smell and feel.",
+  "words": [
+   "触る",
+   "空く",
+   "合う",
+   "上る",
+   "下りる",
+   "下る",
+   "込む",
+   "すく",
+   "どんどん",
+   "すっと",
+   "はっきり",
+   "開く",
+   "引き出す",
+   "集める",
+   "集る"
+  ],
+  "kanji": [
+   {
+    "kanji": "開",
+    "meaning": "open; unfold",
+    "words": [
+     [
+      "開ける",
+      "あける"
+     ],
+     [
+      "開始",
+      "かいし"
+     ]
+    ]
+   },
+   {
+    "kanji": "集",
+    "meaning": "gather; meet",
+    "words": [
+     [
+      "集る",
+      "あつまる"
+     ],
+     [
+      "集める",
+      "あつめる"
+     ]
+    ]
+   },
+   {
+    "kanji": "貸",
+    "meaning": "lend",
+    "words": [
+     [
+      "貸す",
+      "かす"
+     ],
+     [
+      "貸し",
+      "かし"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "ga-suru"
+  ],
+  "sentences": [
+   {
+    "ja": "ドアが{開|あ}く{音|おと}が / しました。",
+    "romaji": "doa ga aku oto ga / shimashita",
+    "en": "I heard the sound of the door opening."
+   },
+   {
+    "ja": "{猫|ねこ}を{触|さわ}ると / いい{気持|きも}ちがします。",
+    "romaji": "neko o sawaru to / ii kimochi ga shimasu",
+    "en": "Stroking the cat feels nice."
+   },
+   {
+    "ja": "{電車|でんしゃ}が{込|こ}んでいて / {変|へん}なにおいがしました。",
+    "romaji": "densha ga konde ite / hen na nioi ga shimashita",
+    "en": "The train was crowded, and there was a strange smell."
+   },
+   {
+    "ja": "{十二時|じゅうにじ}になって / お{腹|なか}が{空|す}きました。",
+    "romaji": "juuniji ni natte / onaka ga sukimashita",
+    "en": "It got to twelve and I got hungry."
+   },
+   {
+    "ja": "この{靴|くつ}は / {私|わたし}の{足|あし}に{合|あ}います。",
+    "romaji": "kono kutsu wa / watashi no ashi ni aimasu",
+    "en": "These shoes fit my feet."
+   },
+   {
+    "ja": "{階段|かいだん}を / {上|のぼ}ったり{下|お}りたりしました。",
+    "romaji": "kaidan o / nobottari oritari shimashita",
+    "en": "I went up and down the stairs."
+   },
+   {
+    "ja": "{銀行|ぎんこう}で / お{金|かね}を{引|ひ}き{出|だ}しました。",
+    "romaji": "ginkou de / okane o hikidashimashita",
+    "en": "I withdrew money at the bank."
+   },
+   {
+    "ja": "{切手|きって}を / {集|あつ}めています。",
+    "romaji": "kitte o / atsumete imasu",
+    "en": "I collect stamps."
+   },
+   {
+    "ja": "{駅|えき}の{前|まえ}に / {人|ひと}がどんどん{集|あつ}まりました。",
+    "romaji": "eki no mae ni / hito ga dondon atsumarimashita",
+    "en": "People gathered in front of the station one after another."
+   },
+   {
+    "ja": "{貸|か}したお{金|かね}のことは / はっきり{覚|おぼ}えています。",
+    "romaji": "kashita okane no koto wa / hakkiri oboete imasu",
+    "en": "I clearly remember the money I lent."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-a-trip",
+  "title": "A trip",
+  "canDo": "Say what happened during your trip.",
+  "words": [
+   "旅館",
+   "泊まる",
+   "空港",
+   "飛行場",
+   "特急",
+   "急行",
+   "乗り換える",
+   "汽車",
+   "舟",
+   "席",
+   "間"
+  ],
+  "kanji": [
+   {
+    "kanji": "使",
+    "meaning": "use; send on a mission",
+    "words": [
+     [
+      "使う",
+      "つかう"
+     ],
+     [
+      "大使館",
+      "たいしかん"
+     ]
+    ]
+   },
+   {
+    "kanji": "空",
+    "meaning": "empty; sky",
+    "words": [
+     [
+      "空",
+      "そら"
+     ],
+     [
+      "空く",
+      "あく"
+     ]
+    ]
+   },
+   {
+    "kanji": "館",
+    "meaning": "building; mansion",
+    "words": [
+     [
+      "映画館",
+      "えいがかん"
+     ],
+     [
+      "大使館",
+      "たいしかん"
+     ]
+    ]
+   },
+   {
+    "kanji": "旅",
+    "meaning": "trip; travel",
+    "words": [
+     [
+      "旅行",
+      "りょこう"
+     ],
+     [
+      "旅館",
+      "りょかん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "aida",
+   "chuu"
+  ],
+  "sentences": [
+   {
+    "ja": "{京都|きょうと}で / {旅館|りょかん}に{泊|と}まりました。",
+    "romaji": "kyouto de / ryokan ni tomarimashita",
+    "en": "I stayed at a ryokan in Kyoto."
+   },
+   {
+    "ja": "{旅行中|りょこうちゅう} / {古|ふる}い{汽車|きしゃ}に{乗|の}りました。",
+    "romaji": "ryokouchuu / furui kisha ni norimashita",
+    "en": "During the trip I rode an old steam train."
+   },
+   {
+    "ja": "{空港|くうこう}まで / {特急|とっきゅう}で{行|い}きました。",
+    "romaji": "kuukou made / tokkyuu de ikimashita",
+    "en": "I went to the airport by limited express."
+   },
+   {
+    "ja": "{次|つぎ}の{駅|えき}で / {急行|きゅうこう}に{乗|の}り{換|か}えます。",
+    "romaji": "tsugi no eki de / kyuukou ni norikaemasu",
+    "en": "I'll change to the express at the next station."
+   },
+   {
+    "ja": "{電車|でんしゃ}に{乗|の}っている{間|あいだ} / ずっと{寝|ね}ていました。",
+    "romaji": "densha ni notte iru aida / zutto nete imashita",
+    "en": "I slept the whole time I was on the train."
+   },
+   {
+    "ja": "{彼|かれ}が{買|か}い{物|もの}をしている{間|あいだ}に / {私|わたし}は{席|せき}を{取|と}りました。",
+    "romaji": "kare ga kaimono o shite iru aida ni / watashi wa seki o torimashita",
+    "en": "While he was shopping, I got us seats."
+   },
+   {
+    "ja": "{夏休|なつやす}み{中|ちゅう} / {舟|ふね}で{島|しま}へ{行|い}きました。",
+    "romaji": "natsuyasumichuu / fune de shima e ikimashita",
+    "en": "During the summer holidays I went to the island by boat."
+   },
+   {
+    "ja": "{飛行場|ひこうじょう}で / {二時間|にじかん}{待|ま}ちました。",
+    "romaji": "hikoujou de / nijikan machimashita",
+    "en": "I waited two hours at the airfield."
+   },
+   {
+    "ja": "{旅館|りょかん}で{使|つか}うタオルを / {持|も}って{行|い}きます。",
+    "romaji": "ryokan de tsukau taoru o / motte ikimasu",
+    "en": "I'll bring a towel to use at the ryokan."
+   },
+   {
+    "ja": "{特急|とっきゅう}の{席|せき}は / {全部|ぜんぶ}{予約|よやく}してあります。",
+    "romaji": "tokkyuu no seki wa / zenbu yoyaku shite arimasu",
+    "en": "The limited express seats are all booked."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-family",
+  "title": "Family",
+  "canDo": "Say what you and your family want.",
+  "words": [
+   "夫",
+   "妻",
+   "家内",
+   "御主人",
+   "息子",
+   "娘",
+   "お嬢さん",
+   "親",
+   "祖父",
+   "祖母",
+   "赤ん坊",
+   "あかちゃん",
+   "子",
+   "育てる",
+   "お・金持ち"
+  ],
+  "kanji": [
+   {
+    "kanji": "兄",
+    "meaning": "elder brother; big brother",
+    "words": [
+     [
+      "兄",
+      "あに"
+     ],
+     [
+      "兄弟",
+      "きょうだい"
+     ]
+    ]
+   },
+   {
+    "kanji": "弟",
+    "meaning": "younger brother; faithful service to elders",
+    "words": [
+     [
+      "弟",
+      "おとうと"
+     ],
+     [
+      "兄弟",
+      "きょうだい"
+     ]
+    ]
+   },
+   {
+    "kanji": "姉",
+    "meaning": "elder sister",
+    "words": [
+     [
+      "姉",
+      "あね"
+     ],
+     [
+      "お姉さん",
+      "おねえさん"
+     ]
+    ]
+   },
+   {
+    "kanji": "妹",
+    "meaning": "younger sister",
+    "words": [
+     [
+      "妹",
+      "いもうと"
+     ],
+     [
+      "姉妹",
+      "しまい"
+     ]
+    ]
+   },
+   {
+    "kanji": "親",
+    "meaning": "parent; intimacy",
+    "words": [
+     [
+      "両親",
+      "りょうしん"
+     ],
+     [
+      "親",
+      "おや"
+     ]
+    ]
+   },
+   {
+    "kanji": "家",
+    "meaning": "house; home",
+    "words": [
+     [
+      "家",
+      "いえ"
+     ],
+     [
+      "家族",
+      "かぞく"
+     ]
+    ]
+   },
+   {
+    "kanji": "主",
+    "meaning": "lord; chief",
+    "words": [
+     [
+      "御主人",
+      "ごしゅじん"
+     ],
+     [
+      "主に",
+      "おもに"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "te-hoshii",
+   "tagaru",
+   "garu"
+  ],
+  "sentences": [
+   {
+    "ja": "{夫|おっと}に / もっと{家|いえ}のことを / してほしいです。",
+    "romaji": "otto ni / motto ie no koto o / shite hoshii desu",
+    "en": "I want my husband to do more around the house."
+   },
+   {
+    "ja": "{息子|むすこ}には / {医者|いしゃ}になってほしいです。",
+    "romaji": "musuko niwa / isha ni natte hoshii desu",
+    "en": "I want my son to become a doctor."
+   },
+   {
+    "ja": "{娘|むすめ}は / {犬|いぬ}を{飼|か}いたがっています。",
+    "romaji": "musume wa / inu o kaitagatte imasu",
+    "en": "My daughter wants to keep a dog."
+   },
+   {
+    "ja": "{弟|おとうと}は / お{金持|かねも}ちになりたがっています。",
+    "romaji": "otouto wa / okanemochi ni naritagatte imasu",
+    "en": "My little brother wants to become rich."
+   },
+   {
+    "ja": "{赤|あか}ん{坊|ぼう}が / {寒|さむ}がっています。",
+    "romaji": "akanbou ga / samugatte imasu",
+    "en": "The baby feels cold."
+   },
+   {
+    "ja": "あかちゃんが / {大|おお}きい{音|おと}を{怖|こわ}がります。",
+    "romaji": "akachan ga / ookii oto o kowagarimasu",
+    "en": "The baby is scared of loud noises."
+   },
+   {
+    "ja": "{祖父|そふ}と{祖母|そぼ}は / {田舎|いなか}に{住|す}んでいます。",
+    "romaji": "sofu to sobo wa / inaka ni sunde imasu",
+    "en": "My grandfather and grandmother live in the countryside."
+   },
+   {
+    "ja": "{妻|つま}には / {姉|あね}と{妹|いもうと}がいます。",
+    "romaji": "tsuma niwa / ane to imouto ga imasu",
+    "en": "My wife has an older and a younger sister."
+   },
+   {
+    "ja": "{御主人|ごしゅじん}は / お{元気|げんき}ですか。",
+    "romaji": "goshujin wa / ogenki desu ka",
+    "en": "How is your husband?"
+   },
+   {
+    "ja": "{親|おや}は / {子|こ}を{大切|たいせつ}に{育|そだ}てます。",
+    "romaji": "oya wa / ko o taisetsu ni sodatemasu",
+    "en": "Parents raise their children with care."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-size-and-shape",
+  "title": "Size and shape",
+  "canDo": "Talk about size, depth and shape.",
+  "words": [
+   "深い",
+   "浅い",
+   "細かい",
+   "美しい",
+   "線",
+   "点",
+   "形",
+   "表",
+   "裏",
+   "周り",
+   "真ん中",
+   "以上",
+   "以下",
+   "以内",
+   "以外"
+  ],
+  "kanji": [
+   {
+    "kanji": "以",
+    "meaning": "by means of; because",
+    "words": [
+     [
+      "以下",
+      "いか"
+     ],
+     [
+      "以外",
+      "いがい"
+     ]
+    ]
+   },
+   {
+    "kanji": "真",
+    "meaning": "true; reality",
+    "words": [
+     [
+      "写真",
+      "しゃしん"
+     ],
+     [
+      "真ん中",
+      "まんなか"
+     ]
+    ]
+   },
+   {
+    "kanji": "勉",
+    "meaning": "exertion; endeavour",
+    "words": [
+     [
+      "勉強",
+      "べんきょうする"
+     ],
+     [
+      "勤勉",
+      "きんべん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "sa-noun",
+   "no-nominalizer"
+  ],
+  "sentences": [
+   {
+    "ja": "この{湖|みずうみ}の{深|ふか}さは / {百|ひゃく}メートル{以上|いじょう}です。",
+    "romaji": "kono mizuumi no fukasa wa / hyaku meetoru ijou desu",
+    "en": "This lake is over a hundred metres deep."
+   },
+   {
+    "ja": "この{川|かわ}は{浅|あさ}いので / {子供|こども}でも{遊|あそ}べます。",
+    "romaji": "kono kawa wa asai node / kodomo demo asobemasu",
+    "en": "This river is shallow, so even children can play in it."
+   },
+   {
+    "ja": "{細|こま}かい{字|じ}を{読|よ}むのは / {大変|たいへん}です。",
+    "romaji": "komakai ji o yomu no wa / taihen desu",
+    "en": "Reading small print is hard."
+   },
+   {
+    "ja": "この{山|やま}の{美|うつく}しさに / {驚|おどろ}きました。",
+    "romaji": "kono yama no utsukushisa ni / odorokimashita",
+    "en": "I was amazed by the beauty of this mountain."
+   },
+   {
+    "ja": "{紙|かみ}の{真中|まんなか}に / {線|せん}を{引|ひ}いてください。",
+    "romaji": "kami no mannaka ni / sen o hiite kudasai",
+    "en": "Please draw a line through the middle of the paper."
+   },
+   {
+    "ja": "{紙|かみ}の{表|おもて}と{裏|うら}に / {名前|なまえ}を{書|か}きます。",
+    "romaji": "kami no omote to ura ni / namae o kakimasu",
+    "en": "I write my name on the front and back of the sheet."
+   },
+   {
+    "ja": "{公園|こうえん}の{周|まわ}りを / {走|はし}るのが{好|す}きです。",
+    "romaji": "kouen no mawari o / hashiru no ga suki desu",
+    "en": "I like running around the park."
+   },
+   {
+    "ja": "{試験|しけん}の{点|てん}は / {八十点|はちじゅってん}{以下|いか}でした。",
+    "romaji": "shiken no ten wa / hachijutten ika deshita",
+    "en": "My test score was eighty or below."
+   },
+   {
+    "ja": "{三十分|さんじゅっぷん}{以内|いない}に / {答|こた}えを{書|か}いてください。",
+    "romaji": "sanjuppun inai ni / kotae o kaite kudasai",
+    "en": "Please write your answers within thirty minutes."
+   },
+   {
+    "ja": "{勉強|べんきょう}{以外|いがい}のことをするのも / {大切|たいせつ}です。",
+    "romaji": "benkyou igai no koto o suru no mo / taisetsu desu",
+    "en": "It's also important to do things other than study."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-polite-words",
+  "title": "Polite words",
+  "canDo": "Speak politely about what others do.",
+  "words": [
+   "いらっしゃる",
+   "おいでになる",
+   "おっしゃる",
+   "なさる",
+   "くださる",
+   "召し上がる",
+   "ごらんになる",
+   "ご存じ",
+   "よろしい",
+   "客",
+   "遠慮",
+   "男性",
+   "女性"
+  ],
+  "kanji": [
+   {
+    "kanji": "死",
+    "meaning": "death; die",
+    "words": [
+     [
+      "死ぬ",
+      "しぬ"
+     ],
+     [
+      "死亡",
+      "しぼう"
+     ]
+    ]
+   },
+   {
+    "kanji": "早",
+    "meaning": "early; fast",
+    "words": [
+     [
+      "早い",
+      "はやい"
+     ],
+     [
+      "早速",
+      "さっそく"
+     ]
+    ]
+   },
+   {
+    "kanji": "漢",
+    "meaning": "sino-; china",
+    "words": [
+     [
+      "漢字",
+      "かんじ"
+     ],
+     [
+      "漢和",
+      "かんわ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "o-ni-naru",
+   "keigo-verbs"
+  ],
+  "sentences": [
+   {
+    "ja": "{先生|せんせい}は / {研究室|けんきゅうしつ}にいらっしゃいます。",
+    "romaji": "sensei wa / kenkyuushitsu ni irasshaimasu",
+    "en": "The professor is in the lab."
+   },
+   {
+    "ja": "お{客|きゃく}さまは / {早|はや}くお{帰|かえ}りになりました。",
+    "romaji": "okyakusama wa / hayaku okaeri ni narimashita",
+    "en": "The guest went home early."
+   },
+   {
+    "ja": "{女性|じょせい}のお{客|きゃく}さまが / お{待|ま}ちになっています。",
+    "romaji": "josei no okyakusama ga / omachi ni natte imasu",
+    "en": "A lady guest is waiting."
+   },
+   {
+    "ja": "{部長|ぶちょう}は / {何|なん}とおっしゃいましたか。",
+    "romaji": "buchou wa / nan to osshaimashita ka",
+    "en": "What did the department head say?"
+   },
+   {
+    "ja": "{先生|せんせい}は / {毎朝|まいあさ}{何|なに}を{召|め}し{上|あ}がりますか。",
+    "romaji": "sensei wa / maiasa nani o meshiagarimasu ka",
+    "en": "What does the teacher eat every morning?"
+   },
+   {
+    "ja": "この{写真|しゃしん}を / ごらんになりましたか。",
+    "romaji": "kono shashin o / goran ni narimashita ka",
+    "en": "Have you seen this photo?"
+   },
+   {
+    "ja": "{田中|たなか}さんを / ご{存|ぞん}じですか。",
+    "romaji": "tanaka san o / gozonji desu ka",
+    "en": "Do you know Mr. Tanaka?"
+   },
+   {
+    "ja": "{先生|せんせい}は / {明日|あした}{大阪|おおさか}からおいでになります。",
+    "romaji": "sensei wa / ashita oosaka kara oide ni narimasu",
+    "en": "The teacher is coming from Osaka tomorrow."
+   },
+   {
+    "ja": "ご{遠慮|えんりょ}なく / {召|め}し{上|あ}がってください。",
+    "romaji": "goenryo naku / meshiagatte kudasai",
+    "en": "Please help yourself."
+   },
+   {
+    "ja": "お{飲|の}み{物|もの}は / お{茶|ちゃ}でよろしいですか。",
+    "romaji": "onomimono wa / ocha de yoroshii desu ka",
+    "en": "Would tea be all right for your drink?"
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-humble-words",
+  "title": "Humble words",
+  "canDo": "Speak humbly about what you do and ask favours.",
+  "words": [
+   "致す",
+   "参る",
+   "申す",
+   "申し上げる",
+   "拝見",
+   "うかがう",
+   "いただく",
+   "差し上げる",
+   "承知",
+   "かまう",
+   "おかげ"
+  ],
+  "kanji": [
+   {
+    "kanji": "知",
+    "meaning": "know; wisdom",
+    "words": [
+     [
+      "知る",
+      "しる"
+     ],
+     [
+      "承知",
+      "しょうち"
+     ]
+    ]
+   },
+   {
+    "kanji": "映",
+    "meaning": "reflect; reflection",
+    "words": [
+     [
+      "映画",
+      "えいが"
+     ],
+     [
+      "映画館",
+      "えいがかん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "o-suru",
+   "te-itadakemasen-ka"
+  ],
+  "sentences": [
+   {
+    "ja": "{明日|あした} / {三時|さんじ}に{参|まい}ります。",
+    "romaji": "ashita / sanji ni mairimasu",
+    "en": "I'll come at three tomorrow."
+   },
+   {
+    "ja": "{私|わたし}は / {山田|やまだ}と{申|もう}します。",
+    "romaji": "watashi wa / yamada to moushimasu",
+    "en": "My name is Yamada."
+   },
+   {
+    "ja": "{荷物|にもつ}を / お{持|も}ち{致|いた}します。",
+    "romaji": "nimotsu o / omochi itashimasu",
+    "en": "Let me carry your bag."
+   },
+   {
+    "ja": "{映画|えいが}の{切符|きっぷ}を / お{送|おく}り{致|いた}します。",
+    "romaji": "eiga no kippu o / ookuri itashimasu",
+    "en": "I'll send you the film tickets."
+   },
+   {
+    "ja": "お{手紙|てがみ}を / {拝見|はいけん}しました。",
+    "romaji": "otegami o / haiken shimashita",
+    "en": "I read your letter."
+   },
+   {
+    "ja": "{明日|あした} / お{宅|たく}にうかがっても / よろしいですか。",
+    "romaji": "ashita / otaku ni ukagatte mo / yoroshii desu ka",
+    "en": "May I visit your home tomorrow?"
+   },
+   {
+    "ja": "{先生|せんせい}に / お{土産|みやげ}を{差|さ}し{上|あ}げました。",
+    "romaji": "sensei ni / omiyage o sashiagemashita",
+    "en": "I gave the teacher a souvenir."
+   },
+   {
+    "ja": "{駅|えき}まで / {送|おく}っていただけませんか。",
+    "romaji": "eki made / okutte itadakemasen ka",
+    "en": "Could you take me to the station?"
+   },
+   {
+    "ja": "この{字|じ}を / {読|よ}んでいただけませんか。",
+    "romaji": "kono ji o / yonde itadakemasen ka",
+    "en": "Could you read this character for me?"
+   },
+   {
+    "ja": "はい、 / {承知|しょうち}しました。",
+    "romaji": "hai / shouchi shimashita",
+    "en": "Yes, certainly."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-in-the-garden",
+  "title": "In the garden",
+  "canDo": "Tell someone what to do and what not to do.",
+  "words": [
+   "植える",
+   "草",
+   "葉",
+   "枝",
+   "小鳥",
+   "釣る",
+   "石",
+   "砂",
+   "虫",
+   "遊び",
+   "道具"
+  ],
+  "kanji": [
+   {
+    "kanji": "犬",
+    "meaning": "dog",
+    "words": [
+     [
+      "犬",
+      "いぬ"
+     ],
+     [
+      "愛犬",
+      "あいけん"
+     ]
+    ]
+   },
+   {
+    "kanji": "鳥",
+    "meaning": "bird; chicken",
+    "words": [
+     [
+      "鳥",
+      "とり"
+     ],
+     [
+      "小鳥",
+      "ことり"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "nasai",
+   "na-prohibitive"
+  ],
+  "sentences": [
+   {
+    "ja": "{庭|にわ}に / {花|はな}を{植|う}えなさい。",
+    "romaji": "niwa ni / hana o uenasai",
+    "en": "Plant flowers in the garden."
+   },
+   {
+    "ja": "{草|くさ}を / {取|と}りなさい。",
+    "romaji": "kusa o / torinasai",
+    "en": "Pull up the weeds."
+   },
+   {
+    "ja": "{木|き}の{枝|えだ}を / {折|お}るな。",
+    "romaji": "ki no eda o / oru na",
+    "en": "Don't break the branches."
+   },
+   {
+    "ja": "{小鳥|ことり}に / {石|いし}を{投|な}げるな。",
+    "romaji": "kotori ni / ishi o nageru na",
+    "en": "Don't throw stones at the little birds."
+   },
+   {
+    "ja": "{落|お}ちた{葉|は}を / {集|あつ}めなさい。",
+    "romaji": "ochita ha o / atsumenasai",
+    "en": "Gather the fallen leaves."
+   },
+   {
+    "ja": "{子供|こども}たちは / {砂|すな}で{遊|あそ}んでいます。",
+    "romaji": "kodomo tachi wa / suna de asonde imasu",
+    "en": "The children are playing in the sand."
+   },
+   {
+    "ja": "{庭|にわ}に / {虫|むし}がたくさんいます。",
+    "romaji": "niwa ni / mushi ga takusan imasu",
+    "en": "There are lots of insects in the garden."
+   },
+   {
+    "ja": "{川|かわ}で / {魚|さかな}を{釣|つ}りました。",
+    "romaji": "kawa de / sakana o tsurimashita",
+    "en": "I caught fish in the river."
+   },
+   {
+    "ja": "{庭|にわ}の{道具|どうぐ}を / {片付|かたづ}けなさい。",
+    "romaji": "niwa no dougu o / katazukenasai",
+    "en": "Put away the garden tools."
+   },
+   {
+    "ja": "{犬|いぬ}を{連|つ}れて / {公園|こうえん}へ{遊|あそ}びに{行|い}きました。",
+    "romaji": "inu o tsurete / kouen e asobi ni ikimashita",
+    "en": "I took the dog to the park to play."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-only-one",
+  "title": "Only one",
+  "canDo": "Say there is only one, or more than you expected.",
+  "words": [
+   "こと",
+   "ほど",
+   "別",
+   "皆",
+   "いっぱい",
+   "一度",
+   "力",
+   "だめ",
+   "すっかり",
+   "大事",
+   "チェック",
+   "訳",
+   "為"
+  ],
+  "kanji": [
+   {
+    "kanji": "力",
+    "meaning": "power; strength",
+    "words": [
+     [
+      "力",
+      "ちから"
+     ],
+     [
+      "協力",
+      "きょうりょく"
+     ]
+    ]
+   },
+   {
+    "kanji": "英",
+    "meaning": "england; english",
+    "words": [
+     [
+      "英語",
+      "えいご"
+     ],
+     [
+      "英文",
+      "えいぶん"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "shika-nai",
+   "mo-emphasis"
+  ],
+  "sentences": [
+   {
+    "ja": "{皆|みな}の{中|なか}で / {英語|えいご}が{話|はな}せるのは / {一人|ひとり}しかいません。",
+    "romaji": "mina no naka de / eigo ga hanaseru no wa / hitori shika imasen",
+    "en": "Only one of us can speak English."
+   },
+   {
+    "ja": "{日本|にほん}へは / {一度|いちど}しか{行|い}ったことがありません。",
+    "romaji": "nihon ewa / ichido shika itta koto ga arimasen",
+    "en": "I've only been to Japan once."
+   },
+   {
+    "ja": "{彼|かれ}はケーキを{五|いつ}つも{食|た}べて / お{腹|なか}がいっぱいです。",
+    "romaji": "kare wa keeki o itsutsu mo tabete / onaka ga ippai desu",
+    "en": "He ate five pieces of cake and he's full."
+   },
+   {
+    "ja": "{昨日|きのう}は{十時間|じゅうじかん}も{寝|ね}て / {疲|つか}れがすっかり{取|と}れました。",
+    "romaji": "kinou wa juujikan mo nete / tsukare ga sukkari toremashita",
+    "en": "I slept for ten hours yesterday and feel completely rested."
+   },
+   {
+    "ja": "{力|ちから}が{強|つよ}いので / {重|おも}い{物|もの}も{持|も}てます。",
+    "romaji": "chikara ga tsuyoi node / omoi mono mo motemasu",
+    "en": "He's strong, so he can carry heavy things."
+   },
+   {
+    "ja": "{毎日|まいにち}{運動|うんどう}することは / {大事|だいじ}です。",
+    "romaji": "mainichi undou suru koto wa / daiji desu",
+    "en": "Exercising every day is important."
+   },
+   {
+    "ja": "ここで / タバコを{吸|す}ってはだめです。",
+    "romaji": "koko de / tabako o sutte wa dame desu",
+    "en": "You mustn't smoke here."
+   },
+   {
+    "ja": "{出|で}かける{前|まえ}に / {窓|まど}をチェックしました。",
+    "romaji": "dekakeru mae ni / mado o chekku shimashita",
+    "en": "I checked the windows before going out."
+   },
+   {
+    "ja": "{遅|おく}れた{訳|わけ}を / {話|はな}してください。",
+    "romaji": "okureta wake o / hanashite kudasai",
+    "en": "Please tell me why you were late."
+   },
+   {
+    "ja": "この{箱|はこ}は / {別|べつ}の{部屋|へや}に{置|お}いてください。",
+    "romaji": "kono hako wa / betsu no heya ni oite kudasai",
+    "en": "Please put this box in another room."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-not-as-much",
+  "title": "Not as much",
+  "canDo": "Compare things and say someone does nothing but.",
+  "words": [
+   "すると",
+   "それで",
+   "それに",
+   "だから",
+   "けれど",
+   "けれども",
+   "もっとも",
+   "例えば",
+   "もし",
+   "なるほど",
+   "もちろん",
+   "やはり",
+   "やっぱり",
+   "ぜひ"
+  ],
+  "kanji": [
+   {
+    "kanji": "私",
+    "meaning": "private; i",
+    "words": [
+     [
+      "私",
+      "わたくし"
+     ],
+     [
+      "私鉄",
+      "してつ"
+     ]
+    ]
+   },
+   {
+    "kanji": "去",
+    "meaning": "gone; past",
+    "words": [
+     [
+      "去年",
+      "きょねん"
+     ],
+     [
+      "過去",
+      "かこ"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "hodo-nai",
+   "bakari"
+  ],
+  "sentences": [
+   {
+    "ja": "{今年|ことし}は{暑|あつ}いですが / やはり{去年|きょねん}ほどではありません。",
+    "romaji": "kotoshi wa atsui desu ga / yahari kyonen hodo dewa arimasen",
+    "en": "It's hot this year, but still not as hot as last year."
+   },
+   {
+    "ja": "この{店|みせ}は{安|やす}いですけれど / あの{店|みせ}ほどおいしくありません。",
+    "romaji": "kono mise wa yasui desu keredo / ano mise hodo oishiku arimasen",
+    "en": "This shop is cheap, but its food isn't as good as that one's."
+   },
+   {
+    "ja": "もし{時間|じかん}があったら / テレビばかり{見|み}ないで / {本|ほん}を{読|よ}んでください。",
+    "romaji": "moshi jikan ga attara / terebi bakari minaide / hon o yonde kudasai",
+    "en": "If you have time, don't just watch TV; read a book."
+   },
+   {
+    "ja": "{彼|かれ}は{遊|あそ}んでばかりいるけれども / {試験|しけん}はいつもいいです。",
+    "romaji": "kare wa asonde bakari iru keredomo / shiken wa itsumo ii desu",
+    "en": "He does nothing but play, yet he always does well in tests."
+   },
+   {
+    "ja": "やっぱり{私|わたし}も / ぜひ{行|い}きたいです。",
+    "romaji": "yappari watashi mo / zehi ikitai desu",
+    "en": "After all, I'd really like to go too."
+   },
+   {
+    "ja": "もちろん / {手伝|てつだ}いますよ。",
+    "romaji": "mochiron / tetsudaimasu yo",
+    "en": "Of course I'll help."
+   },
+   {
+    "ja": "{電車|でんしゃ}が{遅|おく}れました。 / それで{会議|かいぎ}に{間に合|まにあ}いませんでした。",
+    "romaji": "densha ga okuremashita / sorede kaigi ni maniaimasen deshita",
+    "en": "The train was late, so I didn't make the meeting."
+   },
+   {
+    "ja": "なるほど、 / よく{分|わ}かりました。",
+    "romaji": "naruhodo / yoku wakarimashita",
+    "en": "I see, now I understand."
+   },
+   {
+    "ja": "ボタンを{押|お}しました。 / するとドアが{開|あ}きました。",
+    "romaji": "botan o oshimashita / suruto doa ga akimashita",
+    "en": "I pressed the button, and the door opened."
+   },
+   {
+    "ja": "この{部屋|へや}は{広|ひろ}いです。 / それに{駅|えき}からも{近|ちか}いです。",
+    "romaji": "kono heya wa hiroi desu / soreni eki kara mo chikai desu",
+    "en": "This room is spacious, and it's close to the station too."
+   }
+  ]
+ },
+ {
+  "id": "goal-n4-advice",
+  "title": "Advice",
+  "canDo": "Give advice and say what you should have done.",
+  "words": [
+   "失敗",
+   "残る",
+   "祈る",
+   "行う",
+   "起す",
+   "変える",
+   "変わる",
+   "探す",
+   "見つかる",
+   "見つける",
+   "過ぎる",
+   "ほめる",
+   "まず"
+  ],
+  "kanji": [
+   {
+    "kanji": "朝",
+    "meaning": "morning; dynasty",
+    "words": [
+     [
+      "朝",
+      "あさ"
+     ],
+     [
+      "今朝",
+      "けさ"
+     ]
+    ]
+   },
+   {
+    "kanji": "起",
+    "meaning": "rouse; wake up",
+    "words": [
+     [
+      "起きる",
+      "おきる"
+     ],
+     [
+      "起す",
+      "おこす"
+     ]
+    ]
+   }
+  ],
+  "grammar": [
+   "tara-dou",
+   "ba-yokatta"
+  ],
+  "sentences": [
+   {
+    "ja": "{失敗|しっぱい}しても / またやってみたらどうですか。",
+    "romaji": "shippai shite mo / mata yatte mitara dou desu ka",
+    "en": "Even if you fail, why not try again?"
+   },
+   {
+    "ja": "{鍵|かぎ}が{見|み}つからないなら / もう{一度|いちど}{探|さが}したらどうですか。",
+    "romaji": "kagi ga mitsukaranai nara / mou ichido sagashitara dou desu ka",
+    "en": "If you can't find your key, why not look again?"
+   },
+   {
+    "ja": "{髪|かみ}の{形|かたち}を / {変|か}えたらどうですか。",
+    "romaji": "kami no katachi o / kaetara dou desu ka",
+    "en": "Why don't you change your hairstyle?"
+   },
+   {
+    "ja": "{朝|あさ} / {弟|おとうと}を{起|お}こせばよかった。",
+    "romaji": "asa / otouto o okoseba yokatta",
+    "en": "I should have woken my brother up this morning."
+   },
+   {
+    "ja": "まず / {先生|せんせい}に{相談|そうだん}すればよかったです。",
+    "romaji": "mazu / sensei ni soudan sureba yokatta desu",
+    "en": "I should have talked to the teacher first."
+   },
+   {
+    "ja": "{仕事|しごと}が{残|のこ}っているので / {帰|かえ}れません。",
+    "romaji": "shigoto ga nokotte iru node / kaeremasen",
+    "en": "I still have work left, so I can't go home."
+   },
+   {
+    "ja": "{神社|じんじゃ}で / {試験|しけん}がうまくいくように / {祈|いの}りました。",
+    "romaji": "jinja de / shiken ga umaku iku you ni / inorimashita",
+    "en": "I prayed at the shrine that my exam would go well."
+   },
+   {
+    "ja": "{会議|かいぎ}は / {毎週|まいしゅう}{月曜日|げつようび}に{行|おこな}います。",
+    "romaji": "kaigi wa / maishuu getsuyoubi ni okonaimasu",
+    "en": "The meeting is held every Monday."
+   },
+   {
+    "ja": "{十年|じゅうねん}で / この{町|まち}はずいぶん{変|か}わりました。",
+    "romaji": "juunen de / kono machi wa zuibun kawarimashita",
+    "en": "This town has changed a lot in ten years."
+   },
+   {
+    "ja": "{約束|やくそく}の{時間|じかん}が / もう{過|す}ぎました。",
+    "romaji": "yakusoku no jikan ga / mou sugimashita",
+    "en": "The appointed time has already passed."
+   }
+  ]
+ }
+]

@@ -1,0 +1,4730 @@
+[
+ {
+  "id": "desu",
+  "pattern": "AはBです",
+  "romaji": "A wa B desu",
+  "meaning": "A is B",
+  "form": "A + wa (は) + B + desu (です)",
+  "note": "Says what something is. wa (は) marks the topic, the thing you are talking about: \"As for A, it is B.\" desu (です) at the end means \"is\" and keeps it polite. The particle wa is written with the kana for ha.",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {学生|がくせい}です。",
+    "romaji": "watashi wa / gakusei desu",
+    "en": "I am a student.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{学生|がくせい}", "gakusei", "student"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "これは / {本|ほん}です。",
+    "romaji": "kore wa / hon desu",
+    "en": "This is a book.",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["{本|ほん}", "hon", "book"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんは / {先生|せんせい}です。",
+    "romaji": "tanaka san wa / sensei desu",
+    "en": "Mr. Tanaka is a teacher.",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{私|わたし} ___ {学生|がくせい}です。",
+   "options": [
+    "は",
+    "を",
+    "に",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "dewa-arimasen",
+  "pattern": "AはBではありません",
+  "romaji": "A wa B dewa arimasen",
+  "meaning": "A is not B",
+  "form": "A + wa (は) + B + dewa arimasen (ではありません)",
+  "note": "The polite \"is not\": the negative of desu. In speech people often say ja arimasen (じゃありません), which means the same.",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {先生|せんせい}では / ありません。",
+    "romaji": "watashi wa / sensei dewa / arimasen",
+    "en": "I am not a teacher.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["では", "dewa", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   },
+   {
+    "ja": "これは / {私|わたし}の{傘|かさ}では / ありません。",
+    "romaji": "kore wa / watashi no kasa dewa / arimasen",
+    "en": "This is not my umbrella.",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["{私|わたし}", "watashi", "I"],
+     ["の", "no", "'s / of"],
+     ["{傘|かさ}", "kasa", "umbrella"],
+     ["では", "dewa", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   },
+   {
+    "ja": "{今日|きょう}は / {休|やす}みでは / ありません。",
+    "romaji": "kyou wa / yasumi dewa / arimasen",
+    "en": "Today is not a day off.",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["{休|やす}み", "yasumi", "day off"],
+     ["では", "dewa", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "あの{人|ひと}は {学生|がくせい} ___ 。",
+   "options": [
+    "ではありません",
+    "がありません",
+    "をありません",
+    "にありません"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ka",
+  "pattern": "〜か",
+  "romaji": "~ ka",
+  "meaning": "question marker",
+  "form": "Sentence + ka (か)",
+  "note": "Put ka (か) at the end of a sentence to make it a question. Japanese needs no question mark: ka does that job.",
+  "examples": [
+   {
+    "ja": "あなたは / {学生|がくせい}ですか。",
+    "romaji": "anata wa / gakusei desu ka",
+    "en": "Are you a student?",
+    "words": [
+     ["あなた", "anata", "you"],
+     ["は", "wa", "(topic)"],
+     ["{学生|がくせい}", "gakusei", "student"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "これは / {何|なん}ですか。",
+    "romaji": "kore wa / nan desu ka",
+    "en": "What is this?",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["{何|なん}", "nan", "what"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{山田|やまだ}さんは / {日本人|にほんじん}ですか。",
+    "romaji": "yamada san wa / nihonjin desu ka",
+    "en": "Is Ms. Yamada Japanese?",
+    "words": [
+     ["{山田|やまだ}", "yamada", "Yamada"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["{日本人|にほんじん}", "nihonjin", "Japanese person"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "それは {水|みず}です ___ 。",
+   "options": [
+    "か",
+    "は",
+    "を",
+    "の"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mo",
+  "pattern": "Aも",
+  "romaji": "A mo",
+  "meaning": "also, too",
+  "form": "Noun + mo (も), in place of wa, ga or o",
+  "note": "mo (も) means \"also\" or \"too\". Put it right after the word that is \"also\": watashi mo gakusei desu = \"I am a student too.\" It replaces wa, ga or o, so you never say wa mo.",
+  "examples": [
+   {
+    "ja": "{私|わたし}も / {学生|がくせい}です。",
+    "romaji": "watashi mo / gakusei desu",
+    "en": "I am a student too.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["も", "mo", "too / also"],
+     ["{学生|がくせい}", "gakusei", "student"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんも / {来|き}ます。",
+    "romaji": "tanaka san mo / kimasu",
+    "en": "Mr. Tanaka is coming too.",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["も", "mo", "too / also"],
+     ["{来|き}ます", "kimasu", "come"]
+    ]
+   },
+   {
+    "ja": "これも / {私|わたし}の{本|ほん}です。",
+    "romaji": "kore mo / watashi no hon desu",
+    "en": "This is my book too.",
+    "words": [
+     ["これ", "kore", "this"],
+     ["も", "mo", "too / also"],
+     ["{私|わたし}", "watashi", "I"],
+     ["の", "no", "'s / of"],
+     ["{本|ほん}", "hon", "book"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "リンさんは {学生|がくせい}です。{私|わたし} ___ {学生|がくせい}です。",
+   "options": [
+    "も",
+    "を",
+    "に",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "no",
+  "pattern": "AのB",
+  "romaji": "A no B",
+  "meaning": "A's B, B of A",
+  "form": "Noun + no (の) + Noun",
+  "note": "no (の) joins two nouns, like \"'s\" or \"of\" in English. The first noun says whose or what kind: watashi no hon = \"my book\", nihongo no sensei = \"a Japanese teacher\".",
+  "examples": [
+   {
+    "ja": "これは / {私|わたし}の / {友達|ともだち}です。",
+    "romaji": "kore wa / watashi no / tomodachi desu",
+    "en": "This is my friend.",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["{私|わたし}", "watashi", "I"],
+     ["の", "no", "'s / of"],
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{日本語|にほんご}の / {先生|せんせい}は / やさしいです。",
+    "romaji": "nihongo no / sensei wa / yasashii desu",
+    "en": "The Japanese teacher is kind.",
+    "words": [
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["の", "no", "'s / of"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["は", "wa", "(topic)"],
+     ["やさしい", "yasashii", "kind"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "それは / だれの / {傘|かさ}ですか。",
+    "romaji": "sore wa / dare no / kasa desu ka",
+    "en": "Whose umbrella is that?",
+    "words": [
+     ["それ", "sore", "that"],
+     ["は", "wa", "(topic)"],
+     ["だれ", "dare", "who"],
+     ["の", "no", "'s / of"],
+     ["{傘|かさ}", "kasa", "umbrella"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "これは {先生|せんせい} ___ {車|くるま}です。",
+   "options": [
+    "の",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kore-sore-are",
+  "pattern": "これ・それ・あれ",
+  "romaji": "kore / sore / are",
+  "meaning": "this / that / that over there",
+  "form": "kore / sore / are (これ・それ・あれ) + wa",
+  "note": "kore = this thing near me, sore = that thing near you, are = that thing far from both of us. They stand alone, with no noun after them.",
+  "examples": [
+   {
+    "ja": "これは / {辞書|じしょ}です。",
+    "romaji": "kore wa / jisho desu",
+    "en": "This is a dictionary.",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["{辞書|じしょ}", "jisho", "dictionary"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "それは / {何|なん}ですか。",
+    "romaji": "sore wa / nan desu ka",
+    "en": "What is that?",
+    "words": [
+     ["それ", "sore", "that"],
+     ["は", "wa", "(topic)"],
+     ["{何|なん}", "nan", "what"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "あれは / {私|わたし}の{家|いえ}です。",
+    "romaji": "are wa / watashi no ie desu",
+    "en": "That over there is my house.",
+    "words": [
+     ["あれ", "are", "that (over there)"],
+     ["は", "wa", "(topic)"],
+     ["{私|わたし}", "watashi", "I"],
+     ["の", "no", "'s / of"],
+     ["{家|いえ}", "ie", "house / home"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: ___ は {何|なん}ですか。 B: それは ペンです。",
+   "options": [
+    "これ",
+    "この",
+    "ここ",
+    "どの"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kono-sono-ano",
+  "pattern": "この・その・あの + Noun",
+  "romaji": "kono / sono / ano + Noun",
+  "meaning": "this … / that … / that … over there",
+  "form": "kono / sono / ano (この・その・あの) + Noun",
+  "note": "The same idea as kore, sore and are, but always followed by a noun: kono hon = \"this book\". kore alone means \"this one\".",
+  "examples": [
+   {
+    "ja": "この{本|ほん}は / {高|たか}いです。",
+    "romaji": "kono hon wa / takai desu",
+    "en": "This book is expensive.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{本|ほん}", "hon", "book"],
+     ["は", "wa", "(topic)"],
+     ["{高|たか}い", "takai", "expensive"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "その{傘|かさ}は / だれのですか。",
+    "romaji": "sono kasa wa / dare no desu ka",
+    "en": "Whose is that umbrella?",
+    "words": [
+     ["その", "sono", "that"],
+     ["{傘|かさ}", "kasa", "umbrella"],
+     ["は", "wa", "(topic)"],
+     ["だれ", "dare", "who"],
+     ["の", "no", "'s / of"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "あの{人|ひと}は / {先生|せんせい}です。",
+    "romaji": "ano hito wa / sensei desu",
+    "en": "That person over there is a teacher.",
+    "words": [
+     ["あの", "ano", "that (over there)"],
+     ["{人|ひと}", "hito", "person"],
+     ["は", "wa", "(topic)"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "___ {時計|とけい}は いくらですか。",
+   "options": [
+    "この",
+    "これ",
+    "ここ",
+    "こう"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "koko-soko-asoko",
+  "pattern": "ここ・そこ・あそこ",
+  "romaji": "koko / soko / asoko",
+  "meaning": "here / there / over there",
+  "form": "koko / soko / asoko (ここ・そこ・あそこ) + wa / ni / de",
+  "note": "Words for places: koko = here (near me), soko = there (near you), asoko = over there (far from both of us). doko (どこ) asks \"where?\".",
+  "examples": [
+   {
+    "ja": "ここは / {教室|きょうしつ}です。",
+    "romaji": "koko wa / kyoushitsu desu",
+    "en": "This is the classroom.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["は", "wa", "(topic)"],
+     ["{教室|きょうしつ}", "kyoushitsu", "classroom"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "トイレは / あそこです。",
+    "romaji": "toire wa / asoko desu",
+    "en": "The toilet is over there.",
+    "words": [
+     ["トイレ", "toire", "toilet"],
+     ["は", "wa", "(topic)"],
+     ["あそこ", "asoko", "over there"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "そこに / {座|すわ}って / ください。",
+    "romaji": "soko ni / suwatte / kudasai",
+    "en": "Please sit there.",
+    "words": [
+     ["そこ", "soko", "there"],
+     ["に", "ni", "at / to / in"],
+     ["{座|すわ}って", "suwatte", "sit"],
+     ["ください", "kudasai", "please"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: トイレは どこですか。 B: ___ です。あの ドアです。",
+   "options": [
+    "あそこ",
+    "あの",
+    "どこ",
+    "だれ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "doko",
+  "pattern": "〜はどこですか",
+  "romaji": "~ wa doko desu ka",
+  "meaning": "Where is …?",
+  "form": "Noun + wa doko desu ka (はどこですか)",
+  "note": "doko (どこ) means \"where\". Put the thing you are looking for first: eki wa doko desu ka = \"Where is the station?\"",
+  "examples": [
+   {
+    "ja": "{駅|えき}は / どこですか。",
+    "romaji": "eki wa / doko desu ka",
+    "en": "Where is the station?",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["は", "wa", "(topic)"],
+     ["どこ", "doko", "where"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "トイレは / どこですか。",
+    "romaji": "toire wa / doko desu ka",
+    "en": "Where is the toilet?",
+    "words": [
+     ["トイレ", "toire", "toilet"],
+     ["は", "wa", "(topic)"],
+     ["どこ", "doko", "where"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんの{家|いえ}は / どこですか。",
+    "romaji": "tanaka san no ie wa / doko desu ka",
+    "en": "Where is Mr. Tanaka's house?",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["の", "no", "'s / of"],
+     ["{家|いえ}", "ie", "house / home"],
+     ["は", "wa", "(topic)"],
+     ["どこ", "doko", "where"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "すみません、{銀行|ぎんこう}は ___ ですか。",
+   "options": [
+    "どこ",
+    "どれ",
+    "だれ",
+    "いつ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "dare",
+  "pattern": "だれ",
+  "romaji": "dare",
+  "meaning": "who",
+  "form": "dare (だれ), or donata (どなた) to be more polite",
+  "note": "dare asks about a person: \"who?\". Add no for \"whose\": dare no kasa = \"whose umbrella\".",
+  "examples": [
+   {
+    "ja": "あの{人|ひと}は / だれですか。",
+    "romaji": "ano hito wa / dare desu ka",
+    "en": "Who is that person?",
+    "words": [
+     ["あの", "ano", "that (over there)"],
+     ["{人|ひと}", "hito", "person"],
+     ["は", "wa", "(topic)"],
+     ["だれ", "dare", "who"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "これは / だれの / かばんですか。",
+    "romaji": "kore wa / dare no / kaban desu ka",
+    "en": "Whose bag is this?",
+    "words": [
+     ["これ", "kore", "this"],
+     ["は", "wa", "(topic)"],
+     ["だれ", "dare", "who"],
+     ["の", "no", "'s / of"],
+     ["かばん", "kaban", "bag"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "だれが / {来|き}ましたか。",
+    "romaji": "dare ga / kimashita ka",
+    "en": "Who came?",
+    "words": [
+     ["だれ", "dare", "who"],
+     ["が", "ga", "(subject)"],
+     ["{来|き}ました", "kimashita", "came"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "あの{女|おんな}の{人|ひと}は ___ ですか。",
+   "options": [
+    "だれ",
+    "どこ",
+    "いつ",
+    "いくら"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nan-nani",
+  "pattern": "なん・なに",
+  "romaji": "nan / nani",
+  "meaning": "what",
+  "form": "nani (なに) + o / ga; nan (なん) + desu / no / counters",
+  "note": "Both mean \"what\". Say nan before desu, no and counters (nan desu ka, nanji = \"what time\"); say nani elsewhere (nani o tabemasu ka = \"what will you eat?\").",
+  "examples": [
+   {
+    "ja": "{朝|あさ}ご{飯|はん}に / {何|なに}を / {食|た}べましたか。",
+    "romaji": "asagohan ni / nani o / tabemashita ka",
+    "en": "What did you eat for breakfast?",
+    "words": [
+     ["{朝|あさ}ご{飯|はん}", "asagohan", "breakfast"],
+     ["に", "ni", "for"],
+     ["{何|なに}", "nani", "what"],
+     ["を", "o", "(object)"],
+     ["{食|た}べました", "tabemashita", "ate"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{今|いま} / {何時|なんじ}ですか。",
+    "romaji": "ima / nanji desu ka",
+    "en": "What time is it now?",
+    "words": [
+     ["{今|いま}", "ima", "now"],
+     ["{何時|なんじ}", "nanji", "what time"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "それは / {何|なん}の{本|ほん}ですか。",
+    "romaji": "sore wa / nan no hon desu ka",
+    "en": "What kind of book is that?",
+    "words": [
+     ["それ", "sore", "that"],
+     ["は", "wa", "(topic)"],
+     ["{何|なん}", "nan", "what"],
+     ["の", "no", "'s / of"],
+     ["{本|ほん}", "hon", "book"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{週末|しゅうまつ}は ___ を しますか。",
+   "options": [
+    "{何|なに}",
+    "だれ",
+    "どこ",
+    "いつ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ikura",
+  "pattern": "〜はいくらですか",
+  "romaji": "~ wa ikura desu ka",
+  "meaning": "How much is …?",
+  "form": "Noun + wa ikura desu ka (はいくらですか)",
+  "note": "ikura (いくら) means \"how much\" and asks a price. Answer with a number + en (えん), Japanese yen: sanbyaku en = \"300 yen\".",
+  "examples": [
+   {
+    "ja": "このりんごは / いくらですか。",
+    "romaji": "kono ringo wa / ikura desu ka",
+    "en": "How much is this apple?",
+    "words": [
+     ["この", "kono", "this"],
+     ["りんご", "ringo", "apple"],
+     ["は", "wa", "(topic)"],
+     ["いくら", "ikura", "how much"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "コーヒーは / {三百円|さんびゃくえん}です。",
+    "romaji": "koohii wa / sanbyaku en desu",
+    "en": "Coffee is 300 yen.",
+    "words": [
+     ["コーヒー", "koohii", "coffee"],
+     ["は", "wa", "(topic)"],
+     ["{三百円|さんびゃくえん}", "sanbyaku en", "300 yen"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "ぜんぶで / いくらですか。",
+    "romaji": "zenbu de / ikura desu ka",
+    "en": "How much is it altogether?",
+    "words": [
+     ["ぜんぶ", "zenbu", "all"],
+     ["で", "de", "(in total)"],
+     ["いくら", "ikura", "how much"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "すみません、この{傘|かさ}は ___ ですか。",
+   "options": [
+    "いくら",
+    "いくつ",
+    "どこ",
+    "だれ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "masu",
+  "pattern": "〜ます",
+  "romaji": "~ masu",
+  "meaning": "polite verb: do, will do",
+  "form": "Verb masu-stem + masu (ます)",
+  "note": "The polite form of a verb. It covers what you do regularly and what you will do: nomimasu = \"I drink\" or \"I will drink\". The masu-stem is the verb without masu: nomi-, tabe-, iki-.",
+  "examples": [
+   {
+    "ja": "{毎朝|まいあさ} / コーヒーを / {飲|の}みます。",
+    "romaji": "maiasa / koohii o / nomimasu",
+    "en": "I drink coffee every morning.",
+    "words": [
+     ["{毎朝|まいあさ}", "maiasa", "every morning"],
+     ["コーヒー", "koohii", "coffee"],
+     ["を", "o", "(object)"],
+     ["{飲|の}みます", "nomimasu", "drink"]
+    ]
+   },
+   {
+    "ja": "{明日|あした} / {東京|とうきょう}へ / {行|い}きます。",
+    "romaji": "ashita / toukyou e / ikimasu",
+    "en": "I will go to Tokyo tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["{東京|とうきょう}", "toukyou", "Tokyo"],
+     ["へ", "e", "to"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "{私|わたし}は / {七時|しちじ}に / {起|お}きます。",
+    "romaji": "watashi wa / shichiji ni / okimasu",
+    "en": "I get up at seven.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{七時|しちじ}", "shichiji", "seven o'clock"],
+     ["に", "ni", "at / to / in"],
+     ["{起|お}きます", "okimasu", "get up"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{明日|あした} {図書館|としょかん}で ___ 。",
+   "options": [
+    "{勉強|べんきょう}します",
+    "{勉強|べんきょう}しました",
+    "{勉強|べんきょう}しませんでした",
+    "{勉強|べんきょう}でした"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "masen",
+  "pattern": "〜ません",
+  "romaji": "~ masen",
+  "meaning": "polite negative: don't, won't",
+  "form": "Verb masu-stem + masen (ません)",
+  "note": "The polite negative, \"don't\" or \"won't\". Change masu to masen: nomimasu → nomimasen = \"I don't drink\".",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / お{酒|さけ}を / {飲|の}みません。",
+    "romaji": "watashi wa / osake o / nomimasen",
+    "en": "I don't drink alcohol.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["お{酒|さけ}", "osake", "alcohol"],
+     ["を", "o", "(object)"],
+     ["{飲|の}みません", "nomimasen", "don't drink"]
+    ]
+   },
+   {
+    "ja": "{日曜日|にちようび}は / {学校|がっこう}へ / {行|い}きません。",
+    "romaji": "nichiyoubi wa / gakkou e / ikimasen",
+    "en": "I don't go to school on Sundays.",
+    "words": [
+     ["{日曜日|にちようび}", "nichiyoubi", "Sunday"],
+     ["は", "wa", "(topic)"],
+     ["{学校|がっこう}", "gakkou", "school"],
+     ["へ", "e", "to"],
+     ["{行|い}きません", "ikimasen", "don't go"]
+    ]
+   },
+   {
+    "ja": "{肉|にく}は / あまり / {食|た}べません。",
+    "romaji": "niku wa / amari / tabemasen",
+    "en": "I don't eat much meat.",
+    "words": [
+     ["{肉|にく}", "niku", "meat"],
+     ["は", "wa", "(topic)"],
+     ["あまり", "amari", "(not) much"],
+     ["{食|た}べません", "tabemasen", "don't eat"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{私|わたし}は テレビを あまり ___ 。",
+   "options": [
+    "{見|み}ません",
+    "{見|み}ます",
+    "{見|み}ましょう",
+    "{見|み}てください"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mashita",
+  "pattern": "〜ました",
+  "romaji": "~ mashita",
+  "meaning": "polite past: did",
+  "form": "Verb masu-stem + mashita (ました)",
+  "note": "The polite past, \"did\". Change masu to mashita: tabemasu → tabemashita = \"I ate\".",
+  "examples": [
+   {
+    "ja": "{昨日|きのう} / {映画|えいが}を / {見|み}ました。",
+    "romaji": "kinou / eiga o / mimashita",
+    "en": "I watched a movie yesterday.",
+    "words": [
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["を", "o", "(object)"],
+     ["{見|み}ました", "mimashita", "watched"]
+    ]
+   },
+   {
+    "ja": "{先週|せんしゅう} / {京都|きょうと}へ / {行|い}きました。",
+    "romaji": "senshuu / kyouto e / ikimashita",
+    "en": "I went to Kyoto last week.",
+    "words": [
+     ["{先週|せんしゅう}", "senshuu", "last week"],
+     ["{京都|きょうと}", "kyouto", "Kyoto"],
+     ["へ", "e", "to"],
+     ["{行|い}きました", "ikimashita", "went"]
+    ]
+   },
+   {
+    "ja": "{朝|あさ} / パンを / {食|た}べました。",
+    "romaji": "asa / pan o / tabemashita",
+    "en": "I ate bread in the morning.",
+    "words": [
+     ["{朝|あさ}", "asa", "morning"],
+     ["パン", "pan", "bread"],
+     ["を", "o", "(object)"],
+     ["{食|た}べました", "tabemashita", "ate"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{昨日|きのう} {友達|ともだち}に ___ 。",
+   "options": [
+    "{会|あ}いました",
+    "{会|あ}います",
+    "{会|あ}いましょう",
+    "{会|あ}いたいです"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "masen-deshita",
+  "pattern": "〜ませんでした",
+  "romaji": "~ masen deshita",
+  "meaning": "polite past negative: didn't",
+  "form": "Verb masu-stem + masen deshita (ませんでした)",
+  "note": "The polite past negative, \"didn't\". Take masen and add deshita, the past of desu: ikimasen deshita = \"I didn't go\".",
+  "examples": [
+   {
+    "ja": "{昨日|きのう}は / {勉強|べんきょう}しませんでした。",
+    "romaji": "kinou wa / benkyou shimasen deshita",
+    "en": "I didn't study yesterday.",
+    "words": [
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["は", "wa", "(topic)"],
+     ["{勉強|べんきょう}", "benkyou", "study"],
+     ["しません", "shimasen", "don't do"],
+     ["でした", "deshita", "(past)"]
+    ]
+   },
+   {
+    "ja": "{先週|せんしゅう}は / {学校|がっこう}へ / {行|い}きませんでした。",
+    "romaji": "senshuu wa / gakkou e / ikimasen deshita",
+    "en": "I didn't go to school last week.",
+    "words": [
+     ["{先週|せんしゅう}", "senshuu", "last week"],
+     ["は", "wa", "(topic)"],
+     ["{学校|がっこう}", "gakkou", "school"],
+     ["へ", "e", "to"],
+     ["{行|い}きません", "ikimasen", "don't go"],
+     ["でした", "deshita", "(past)"]
+    ]
+   },
+   {
+    "ja": "{今朝|けさ} / シャワーを / {浴|あ}びませんでした。",
+    "romaji": "kesa / shawaa o / abimasen deshita",
+    "en": "I didn't take a shower this morning.",
+    "words": [
+     ["{今朝|けさ}", "kesa", "this morning"],
+     ["シャワー", "shawaa", "shower"],
+     ["を", "o", "(object)"],
+     ["{浴|あ}びません", "abimasen", "don't take"],
+     ["でした", "deshita", "(past)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{昨日|きのう}は {雨|あめ}でしたから、どこへも ___ 。",
+   "options": [
+    "{行|い}きませんでした",
+    "{行|い}きませんです",
+    "{行|い}きないでした",
+    "{行|い}きます"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mashou",
+  "pattern": "〜ましょう",
+  "romaji": "~ mashou",
+  "meaning": "let's …",
+  "form": "Verb masu-stem + mashou (ましょう)",
+  "note": "\"Let's ...\": suggests doing something together. ikimashou = \"Let's go\".",
+  "examples": [
+   {
+    "ja": "いっしょに / {帰|かえ}りましょう。",
+    "romaji": "issho ni / kaerimashou",
+    "en": "Let's go home together.",
+    "words": [
+     ["いっしょ", "issho", "together"],
+     ["に", "ni", "(adverb)"],
+     ["{帰|かえ}りましょう", "kaerimashou", "let's go home"]
+    ]
+   },
+   {
+    "ja": "ちょっと / {休|やす}みましょう。",
+    "romaji": "chotto / yasumimashou",
+    "en": "Let's take a short rest.",
+    "words": [
+     ["ちょっと", "chotto", "a little"],
+     ["{休|やす}みましょう", "yasumimashou", "let's rest"]
+    ]
+   },
+   {
+    "ja": "{駅|えき}で / {会|あ}いましょう。",
+    "romaji": "eki de / aimashou",
+    "en": "Let's meet at the station.",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["で", "de", "at / by / with"],
+     ["{会|あ}いましょう", "aimashou", "let's meet"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "もう {十二時|じゅうにじ}です。{昼|ひる}ご{飯|はん}を ___ 。",
+   "options": [
+    "{食|た}べましょう",
+    "{食|た}べるましょう",
+    "{食|た}べましたう",
+    "{食|た}べてましょう"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "masen-ka",
+  "pattern": "〜ませんか",
+  "romaji": "~ masen ka",
+  "meaning": "won't you …? (an invitation)",
+  "form": "Verb masu-stem + masen ka (ませんか)",
+  "note": "A polite invitation. Word for word \"won't you ...?\", it means \"would you like to ...?\": ocha o nomimasen ka = \"Would you like some tea?\"",
+  "examples": [
+   {
+    "ja": "いっしょに / {映画|えいが}を / {見|み}ませんか。",
+    "romaji": "issho ni / eiga o / mimasen ka",
+    "en": "Won't you watch a movie with me?",
+    "words": [
+     ["いっしょ", "issho", "together"],
+     ["に", "ni", "(adverb)"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["を", "o", "(object)"],
+     ["{見|み}ません", "mimasen", "won't watch"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{日曜日|にちようび}に / テニスを / しませんか。",
+    "romaji": "nichiyoubi ni / tenisu o / shimasen ka",
+    "en": "How about playing tennis on Sunday?",
+    "words": [
+     ["{日曜日|にちようび}", "nichiyoubi", "Sunday"],
+     ["に", "ni", "at / to / in"],
+     ["テニス", "tenisu", "tennis"],
+     ["を", "o", "(object)"],
+     ["しません", "shimasen", "don't do"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "お{茶|ちゃ}を / {飲|の}みませんか。",
+    "romaji": "ocha o / nomimasen ka",
+    "en": "Would you like some tea?",
+    "words": [
+     ["お{茶|ちゃ}", "ocha", "tea"],
+     ["を", "o", "(object)"],
+     ["{飲|の}みません", "nomimasen", "don't drink"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: {今晩|こんばん} いっしょに {食事|しょくじ}を ___ 。 B: いいですね。",
+   "options": [
+    "しませんか",
+    "しましたか",
+    "しませんでした",
+    "しましたね"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ni-time",
+  "pattern": "〜に (time)",
+  "romaji": "~ ni (time)",
+  "meaning": "at, on (a point in time)",
+  "form": "Time + ni (に) + Verb",
+  "note": "ni (に) marks a point in time, like \"at\", \"on\" or \"in\": shichiji ni = \"at seven\". Words counted from today, such as kyou (today), ashita (tomorrow) and mainichi (every day), take no ni.",
+  "examples": [
+   {
+    "ja": "{六時|ろくじ}に / {起|お}きます。",
+    "romaji": "rokuji ni / okimasu",
+    "en": "I get up at six.",
+    "words": [
+     ["{六時|ろくじ}", "rokuji", "six o'clock"],
+     ["に", "ni", "at / on / in (time)"],
+     ["{起|お}きます", "okimasu", "get up"]
+    ]
+   },
+   {
+    "ja": "{日曜日|にちようび}に / {友達|ともだち}と / {会|あ}います。",
+    "romaji": "nichiyoubi ni / tomodachi to / aimasu",
+    "en": "I meet a friend on Sunday.",
+    "words": [
+     ["{日曜日|にちようび}", "nichiyoubi", "Sunday"],
+     ["に", "ni", "at / on / in (time)"],
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["と", "to", "with"],
+     ["{会|あ}います", "aimasu", "meet"]
+    ]
+   },
+   {
+    "ja": "{八月|はちがつ}に / {日本|にほん}へ / {行|い}きます。",
+    "romaji": "hachigatsu ni / nihon e / ikimasu",
+    "en": "I will go to Japan in August.",
+    "words": [
+     ["{八月|はちがつ}", "hachigatsu", "August"],
+     ["に", "ni", "at / on / in (time)"],
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{毎晩|まいばん} {十一時|じゅういちじ} ___ {寝|ね}ます。",
+   "options": [
+    "に",
+    "で",
+    "を",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "e-direction",
+  "pattern": "〜へ{行|い}きます",
+  "romaji": "~ e ikimasu",
+  "meaning": "go to (a place)",
+  "form": "Place + e (へ) + ikimasu / kimasu / kaerimasu",
+  "note": "e (へ) points the way you move: \"to\". It is written with the kana for he but read e. ni can be used the same way.",
+  "examples": [
+   {
+    "ja": "{明日|あした} / {銀行|ぎんこう}へ / {行|い}きます。",
+    "romaji": "ashita / ginkou e / ikimasu",
+    "en": "I will go to the bank tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["{銀行|ぎんこう}", "ginkou", "bank"],
+     ["へ", "e", "to"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "{何時|なんじ}に / {家|うち}へ / {帰|かえ}りますか。",
+    "romaji": "nanji ni / uchi e / kaerimasu ka",
+    "en": "What time do you go home?",
+    "words": [
+     ["{何時|なんじ}", "nanji", "what time"],
+     ["に", "ni", "at / to / in"],
+     ["{家|うち}", "uchi", "house / home"],
+     ["へ", "e", "to"],
+     ["{帰|かえ}ります", "kaerimasu", "go home"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{去年|きょねん} / {日本|にほん}へ / {来|き}ました。",
+    "romaji": "kyonen / nihon e / kimashita",
+    "en": "I came to Japan last year.",
+    "words": [
+     ["{去年|きょねん}", "kyonen", "last year"],
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{来|き}ました", "kimashita", "came"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{来週|らいしゅう} {大阪|おおさか} ___ {行|い}きます。",
+   "options": [
+    "へ",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-place",
+  "pattern": "〜で (place)",
+  "romaji": "~ de (place)",
+  "meaning": "at, in (where something happens)",
+  "form": "Place + de (で) + Verb",
+  "note": "de (で) marks where an action happens, \"at\" or \"in\": toshokan de yomimasu = \"I read at the library\".",
+  "examples": [
+   {
+    "ja": "{図書館|としょかん}で / {本|ほん}を / {読|よ}みます。",
+    "romaji": "toshokan de / hon o / yomimasu",
+    "en": "I read books at the library.",
+    "words": [
+     ["{図書館|としょかん}", "toshokan", "library"],
+     ["で", "de", "at / in (place)"],
+     ["{本|ほん}", "hon", "book"],
+     ["を", "o", "(object)"],
+     ["{読|よ}みます", "yomimasu", "read"]
+    ]
+   },
+   {
+    "ja": "デパートで / {靴|くつ}を / {買|か}いました。",
+    "romaji": "depaato de / kutsu o / kaimashita",
+    "en": "I bought shoes at the department store.",
+    "words": [
+     ["デパート", "depaato", "department store"],
+     ["で", "de", "at / in (place)"],
+     ["{靴|くつ}", "kutsu", "shoes"],
+     ["を", "o", "(object)"],
+     ["{買|か}いました", "kaimashita", "bought"]
+    ]
+   },
+   {
+    "ja": "{公園|こうえん}で / {散歩|さんぽ}します。",
+    "romaji": "kouen de / sanpo shimasu",
+    "en": "I take a walk in the park.",
+    "words": [
+     ["{公園|こうえん}", "kouen", "park"],
+     ["で", "de", "at / in (place)"],
+     ["{散歩|さんぽ}", "sanpo", "walk"],
+     ["します", "shimasu", "do"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{駅|えき}の {前|まえ} ___ {友達|ともだち}を {待|ま}ちます。",
+   "options": [
+    "で",
+    "を",
+    "へ",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "de-means",
+  "pattern": "〜で (means)",
+  "romaji": "~ de (means)",
+  "meaning": "by, with (a tool or a way)",
+  "form": "Tool or way + de (で) + Verb",
+  "note": "de (で) also marks how you do something, \"by\", \"with\" or \"in\": basu de = \"by bus\", hashi de = \"with chopsticks\", nihongo de = \"in Japanese\".",
+  "examples": [
+   {
+    "ja": "バスで / {会社|かいしゃ}へ / {行|い}きます。",
+    "romaji": "basu de / kaisha e / ikimasu",
+    "en": "I go to work by bus.",
+    "words": [
+     ["バス", "basu", "bus"],
+     ["で", "de", "by / with / in"],
+     ["{会社|かいしゃ}", "kaisha", "office / work"],
+     ["へ", "e", "to"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "はしで / ご{飯|はん}を / {食|た}べます。",
+    "romaji": "hashi de / gohan o / tabemasu",
+    "en": "I eat rice with chopsticks.",
+    "words": [
+     ["はし", "hashi", "chopsticks"],
+     ["で", "de", "by / with / in"],
+     ["ご{飯|はん}", "gohan", "rice / meal"],
+     ["を", "o", "(object)"],
+     ["{食|た}べます", "tabemasu", "eat"]
+    ]
+   },
+   {
+    "ja": "{日本語|にほんご}で / {手紙|てがみ}を / {書|か}きました。",
+    "romaji": "nihongo de / tegami o / kakimashita",
+    "en": "I wrote a letter in Japanese.",
+    "words": [
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["で", "de", "by / with / in"],
+     ["{手紙|てがみ}", "tegami", "letter"],
+     ["を", "o", "(object)"],
+     ["{書|か}きました", "kakimashita", "wrote"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "ペン ___ {名前|なまえ}を {書|か}いて ください。",
+   "options": [
+    "で",
+    "を",
+    "に",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "wo",
+  "pattern": "〜を",
+  "romaji": "~ o",
+  "meaning": "object marker",
+  "form": "Noun + o (を) + Verb",
+  "note": "o (を) marks the object, the thing the action is done to: mizu o nomimasu = \"I drink water\". It has its own kana but is read o.",
+  "examples": [
+   {
+    "ja": "{水|みず}を / {飲|の}みます。",
+    "romaji": "mizu o / nomimasu",
+    "en": "I drink water.",
+    "words": [
+     ["{水|みず}", "mizu", "water"],
+     ["を", "o", "(object)"],
+     ["{飲|の}みます", "nomimasu", "drink"]
+    ]
+   },
+   {
+    "ja": "{新聞|しんぶん}を / {読|よ}みます。",
+    "romaji": "shinbun o / yomimasu",
+    "en": "I read the newspaper.",
+    "words": [
+     ["{新聞|しんぶん}", "shinbun", "newspaper"],
+     ["を", "o", "(object)"],
+     ["{読|よ}みます", "yomimasu", "read"]
+    ]
+   },
+   {
+    "ja": "{兄|あに}は / {車|くるま}を / {洗|あら}いました。",
+    "romaji": "ani wa / kuruma o / araimashita",
+    "en": "My older brother washed the car.",
+    "words": [
+     ["{兄|あに}", "ani", "(my) older brother"],
+     ["は", "wa", "(topic)"],
+     ["{車|くるま}", "kuruma", "car"],
+     ["を", "o", "(object)"],
+     ["{洗|あら}いました", "araimashita", "washed"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{毎晩|まいばん} {音楽|おんがく} ___ {聞|き}きます。",
+   "options": [
+    "を",
+    "に",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "to-with",
+  "pattern": "〜と (with)",
+  "romaji": "~ to (with)",
+  "meaning": "with (a person)",
+  "form": "Person + to (と) + Verb",
+  "note": "to (と) after a person means \"with\": tomodachi to = \"with a friend\". For \"alone\", say hitori de.",
+  "examples": [
+   {
+    "ja": "{友達|ともだち}と / {映画|えいが}を / {見|み}ました。",
+    "romaji": "tomodachi to / eiga o / mimashita",
+    "en": "I watched a movie with a friend.",
+    "words": [
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["と", "to", "with"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["を", "o", "(object)"],
+     ["{見|み}ました", "mimashita", "watched"]
+    ]
+   },
+   {
+    "ja": "{家族|かぞく}と / {日本|にほん}へ / {来|き}ました。",
+    "romaji": "kazoku to / nihon e / kimashita",
+    "en": "I came to Japan with my family.",
+    "words": [
+     ["{家族|かぞく}", "kazoku", "family"],
+     ["と", "to", "with"],
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{来|き}ました", "kimashita", "came"]
+    ]
+   },
+   {
+    "ja": "だれと / {行|い}きますか。",
+    "romaji": "dare to / ikimasu ka",
+    "en": "Who are you going with?",
+    "words": [
+     ["だれ", "dare", "who"],
+     ["と", "to", "with"],
+     ["{行|い}きます", "ikimasu", "go"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{日曜日|にちようび}に {母|はは} ___ {買|か}い{物|もの}に {行|い}きました。",
+   "options": [
+    "と",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "to-and",
+  "pattern": "AとB",
+  "romaji": "A to B",
+  "meaning": "A and B (the whole list)",
+  "form": "Noun + to (と) + Noun",
+  "note": "to (と) between nouns means \"and\" and names every item in the list. It joins nouns only, never verbs or sentences.",
+  "examples": [
+   {
+    "ja": "パンと / {卵|たまご}を / {食|た}べました。",
+    "romaji": "pan to / tamago o / tabemashita",
+    "en": "I ate bread and eggs.",
+    "words": [
+     ["パン", "pan", "bread"],
+     ["と", "to", "and"],
+     ["{卵|たまご}", "tamago", "egg"],
+     ["を", "o", "(object)"],
+     ["{食|た}べました", "tabemashita", "ate"]
+    ]
+   },
+   {
+    "ja": "かばんの{中|なか}に / {本|ほん}と / ノートが / あります。",
+    "romaji": "kaban no naka ni / hon to / nooto ga / arimasu",
+    "en": "There are a book and a notebook in the bag.",
+    "words": [
+     ["かばん", "kaban", "bag"],
+     ["の", "no", "'s / of"],
+     ["{中|なか}", "naka", "inside"],
+     ["に", "ni", "at / to / in"],
+     ["{本|ほん}", "hon", "book"],
+     ["と", "to", "and"],
+     ["ノート", "nooto", "notebook"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"]
+    ]
+   },
+   {
+    "ja": "{父|ちち}と{母|はは}は / {大阪|おおさか}に / {住|す}んでいます。",
+    "romaji": "chichi to haha wa / oosaka ni / sunde imasu",
+    "en": "My father and mother live in Osaka.",
+    "words": [
+     ["{父|ちち}", "chichi", "(my) father"],
+     ["と", "to", "and"],
+     ["{母|はは}", "haha", "(my) mother"],
+     ["は", "wa", "(topic)"],
+     ["{大阪|おおさか}", "oosaka", "Osaka"],
+     ["に", "ni", "at / to / in"],
+     ["{住|す}んで", "sunde", "live"],
+     ["います", "imasu", "(-ing / state)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "コーヒー ___ ケーキを ください。",
+   "options": [
+    "と",
+    "を",
+    "が",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ya",
+  "pattern": "AやB",
+  "romaji": "A ya B",
+  "meaning": "A, B and so on",
+  "form": "Noun + ya (や) + Noun, optionally + nado",
+  "note": "ya (や) also means \"and\", but only gives a few examples from a longer list: \"A, B and so on\". nado (など) at the end adds \"etc.\".",
+  "examples": [
+   {
+    "ja": "つくえの{上|うえ}に / {本|ほん}や / ペンが / あります。",
+    "romaji": "tsukue no ue ni / hon ya / pen ga / arimasu",
+    "en": "There are books, pens and so on on the desk.",
+    "words": [
+     ["つくえ", "tsukue", "desk"],
+     ["の", "no", "'s / of"],
+     ["{上|うえ}", "ue", "top / on"],
+     ["に", "ni", "at / to / in"],
+     ["{本|ほん}", "hon", "book"],
+     ["や", "ya", "and (others)"],
+     ["ペン", "pen", "pen"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"]
+    ]
+   },
+   {
+    "ja": "りんごや / みかんを / {買|か}いました。",
+    "romaji": "ringo ya / mikan o / kaimashita",
+    "en": "I bought apples, oranges and such.",
+    "words": [
+     ["りんご", "ringo", "apple"],
+     ["や", "ya", "and (others)"],
+     ["みかん", "mikan", "mandarin orange"],
+     ["を", "o", "(object)"],
+     ["{買|か}いました", "kaimashita", "bought"]
+    ]
+   },
+   {
+    "ja": "{京都|きょうと}や / {奈良|なら}へ / {行|い}きたいです。",
+    "romaji": "kyouto ya / nara e / ikitai desu",
+    "en": "I want to go to places like Kyoto and Nara.",
+    "words": [
+     ["{京都|きょうと}", "kyouto", "Kyoto"],
+     ["や", "ya", "and (others)"],
+     ["{奈良|なら}", "nara", "Nara"],
+     ["へ", "e", "to"],
+     ["{行|い}きたい", "ikitai", "want to go"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{冷蔵庫|れいぞうこ}に {肉|にく} ___ {野菜|やさい}などが あります。",
+   "options": [
+    "や",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kara-made",
+  "pattern": "〜から〜まで",
+  "romaji": "~ kara ~ made",
+  "meaning": "from … to / until …",
+  "form": "Start + kara (から) + End + made (まで)",
+  "note": "kara means \"from\" and made means \"to\" or \"until\". It works for times (kuji kara sanji made = \"from 9 to 3\") and for places.",
+  "examples": [
+   {
+    "ja": "{銀行|ぎんこう}は / {九時|くじ}から / {三時|さんじ}までです。",
+    "romaji": "ginkou wa / kuji kara / sanji made desu",
+    "en": "The bank is open from nine to three.",
+    "words": [
+     ["{銀行|ぎんこう}", "ginkou", "bank"],
+     ["は", "wa", "(topic)"],
+     ["{九時|くじ}", "kuji", "nine o'clock"],
+     ["から", "kara", "from"],
+     ["{三時|さんじ}", "sanji", "three o'clock"],
+     ["まで", "made", "until / to"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{家|うち}から / {駅|えき}まで / {歩|ある}きます。",
+    "romaji": "uchi kara / eki made / arukimasu",
+    "en": "I walk from home to the station.",
+    "words": [
+     ["{家|うち}", "uchi", "house / home"],
+     ["から", "kara", "from"],
+     ["{駅|えき}", "eki", "station"],
+     ["まで", "made", "until / to"],
+     ["{歩|ある}きます", "arukimasu", "walk"]
+    ]
+   },
+   {
+    "ja": "{月曜日|げつようび}から / {金曜日|きんようび}まで / {働|はたら}きます。",
+    "romaji": "getsuyoubi kara / kinyoubi made / hatarakimasu",
+    "en": "I work from Monday to Friday.",
+    "words": [
+     ["{月曜日|げつようび}", "getsuyoubi", "Monday"],
+     ["から", "kara", "from"],
+     ["{金曜日|きんようび}", "kinyoubi", "Friday"],
+     ["まで", "made", "until / to"],
+     ["{働|はたら}きます", "hatarakimasu", "work"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{授業|じゅぎょう}は {九時|くじ}から {十二時|じゅうにじ} ___ です。",
+   "options": [
+    "まで",
+    "から",
+    "に",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ni-arimasu",
+  "pattern": "〜に〜があります",
+  "romaji": "~ ni ~ ga arimasu",
+  "meaning": "there is (a thing) in / at …",
+  "form": "Place + ni (に) + Thing + ga (が) + arimasu (あります)",
+  "note": "\"There is ... in / at ...\". ni marks where it is, ga marks what is there. arimasu is for things and plants, which cannot move by themselves.",
+  "examples": [
+   {
+    "ja": "つくえの{上|うえ}に / {本|ほん}が / あります。",
+    "romaji": "tsukue no ue ni / hon ga / arimasu",
+    "en": "There is a book on the desk.",
+    "words": [
+     ["つくえ", "tsukue", "desk"],
+     ["の", "no", "'s / of"],
+     ["{上|うえ}", "ue", "top / on"],
+     ["に", "ni", "in / at"],
+     ["{本|ほん}", "hon", "book"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"]
+    ]
+   },
+   {
+    "ja": "{駅|えき}の{前|まえ}に / {銀行|ぎんこう}が / あります。",
+    "romaji": "eki no mae ni / ginkou ga / arimasu",
+    "en": "There is a bank in front of the station.",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["の", "no", "'s / of"],
+     ["{前|まえ}", "mae", "front / before"],
+     ["に", "ni", "in / at"],
+     ["{銀行|ぎんこう}", "ginkou", "bank"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"]
+    ]
+   },
+   {
+    "ja": "{冷蔵庫|れいぞうこ}に / {何|なに}が / ありますか。",
+    "romaji": "reizouko ni / nani ga / arimasu ka",
+    "en": "What's in the fridge?",
+    "words": [
+     ["{冷蔵庫|れいぞうこ}", "reizouko", "fridge"],
+     ["に", "ni", "in / at"],
+     ["{何|なに}", "nani", "what"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{部屋|へや}に テレビが ___ 。",
+   "options": [
+    "あります",
+    "います",
+    "です",
+    "します"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ni-imasu",
+  "pattern": "〜に〜がいます",
+  "romaji": "~ ni ~ ga imasu",
+  "meaning": "there is (a person or an animal) …",
+  "form": "Place + ni (に) + Person or animal + ga (が) + imasu (います)",
+  "note": "The same as arimasu, but for people and animals, which move by themselves: kouen ni kodomo ga imasu = \"There are children in the park\".",
+  "examples": [
+   {
+    "ja": "{公園|こうえん}に / {子|こ}どもが / います。",
+    "romaji": "kouen ni / kodomo ga / imasu",
+    "en": "There are children in the park.",
+    "words": [
+     ["{公園|こうえん}", "kouen", "park"],
+     ["に", "ni", "in / at"],
+     ["{子|こ}ども", "kodomo", "child"],
+     ["が", "ga", "(subject)"],
+     ["います", "imasu", "there is (someone)"]
+    ]
+   },
+   {
+    "ja": "あそこに / {犬|いぬ}が / います。",
+    "romaji": "asoko ni / inu ga / imasu",
+    "en": "There is a dog over there.",
+    "words": [
+     ["あそこ", "asoko", "over there"],
+     ["に", "ni", "in / at"],
+     ["{犬|いぬ}", "inu", "dog"],
+     ["が", "ga", "(subject)"],
+     ["います", "imasu", "there is (someone)"]
+    ]
+   },
+   {
+    "ja": "{教室|きょうしつ}に / だれが / いますか。",
+    "romaji": "kyoushitsu ni / dare ga / imasu ka",
+    "en": "Who is in the classroom?",
+    "words": [
+     ["{教室|きょうしつ}", "kyoushitsu", "classroom"],
+     ["に", "ni", "in / at"],
+     ["だれ", "dare", "who"],
+     ["が", "ga", "(subject)"],
+     ["います", "imasu", "there is (someone)"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{木|き}の{下|した}に {猫|ねこ}が ___ 。",
+   "options": [
+    "います",
+    "あります",
+    "です",
+    "いきます"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-suki",
+  "pattern": "〜が{好|す}きです",
+  "romaji": "~ ga suki desu",
+  "meaning": "like …",
+  "form": "Noun + ga (が) + suki desu (すきです)",
+  "note": "\"I like ...\". The thing you like takes ga, not o: ongaku ga suki desu = \"I like music\". For \"dislike\", say kirai desu.",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {音楽|おんがく}が / {好|す}きです。",
+    "romaji": "watashi wa / ongaku ga / suki desu",
+    "en": "I like music.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{音楽|おんがく}", "ongaku", "music"],
+     ["が", "ga", "(what you like)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{妹|いもうと}は / {猫|ねこ}が / {大好|だいす}きです。",
+    "romaji": "imouto wa / neko ga / daisuki desu",
+    "en": "My younger sister loves cats.",
+    "words": [
+     ["{妹|いもうと}", "imouto", "(my) younger sister"],
+     ["は", "wa", "(topic)"],
+     ["{猫|ねこ}", "neko", "cat"],
+     ["が", "ga", "(what you like)"],
+     ["{大好|だいす}き", "daisuki", "love"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "どんな{食|た}べ{物|もの}が / {好|す}きですか。",
+    "romaji": "donna tabemono ga / suki desu ka",
+    "en": "What kind of food do you like?",
+    "words": [
+     ["どんな", "donna", "what kind of"],
+     ["{食|た}べ{物|もの}", "tabemono", "food"],
+     ["が", "ga", "(what you like)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{私|わたし}は {魚|さかな} ___ {好|す}きです。",
+   "options": [
+    "が",
+    "を",
+    "に",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-jouzu",
+  "pattern": "〜が{上手|じょうず}です",
+  "romaji": "~ ga jouzu desu",
+  "meaning": "be good at …",
+  "form": "Noun + ga (が) + jouzu desu (じょうずです) or heta desu (へたです)",
+  "note": "jouzu = \"good at\", heta = \"bad at\", and the skill takes ga. Use jouzu to praise others; about yourself, tokui desu sounds more modest.",
+  "examples": [
+   {
+    "ja": "マリアさんは / {料理|りょうり}が / {上手|じょうず}です。",
+    "romaji": "maria san wa / ryouri ga / jouzu desu",
+    "en": "Maria is good at cooking.",
+    "words": [
+     ["マリア", "maria", "Maria"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["{料理|りょうり}", "ryouri", "cooking"],
+     ["が", "ga", "(the skill)"],
+     ["{上手|じょうず}", "jouzu", "good at"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{兄|あに}は / {歌|うた}が / {下手|へた}です。",
+    "romaji": "ani wa / uta ga / heta desu",
+    "en": "My older brother is bad at singing.",
+    "words": [
+     ["{兄|あに}", "ani", "(my) older brother"],
+     ["は", "wa", "(topic)"],
+     ["{歌|うた}", "uta", "singing"],
+     ["が", "ga", "(the skill)"],
+     ["{下手|へた}", "heta", "bad at"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんは / {英語|えいご}が / {上手|じょうず}ですね。",
+    "romaji": "tanaka san wa / eigo ga / jouzu desu ne",
+    "en": "Mr. Tanaka is good at English, isn't he?",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["{英語|えいご}", "eigo", "English"],
+     ["が", "ga", "(the skill)"],
+     ["{上手|じょうず}", "jouzu", "good at"],
+     ["です", "desu", "is"],
+     ["ね", "ne", "(right?)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{山田|やまだ}さんは テニス ___ {上手|じょうず}です。",
+   "options": [
+    "が",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-wakarimasu",
+  "pattern": "〜がわかります",
+  "romaji": "~ ga wakarimasu",
+  "meaning": "understand …",
+  "form": "Noun + ga (が) + wakarimasu (わかります)",
+  "note": "\"I understand ...\". Like suki, wakarimasu takes ga, not o: nihongo ga wakarimasu = \"I understand Japanese\".",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {日本語|にほんご}が / {少|すこ}し / わかります。",
+    "romaji": "watashi wa / nihongo ga / sukoshi / wakarimasu",
+    "en": "I understand a little Japanese.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["が", "ga", "(what you understand)"],
+     ["{少|すこ}し", "sukoshi", "a little"],
+     ["わかります", "wakarimasu", "understand"]
+    ]
+   },
+   {
+    "ja": "この{漢字|かんじ}が / わかりません。",
+    "romaji": "kono kanji ga / wakarimasen",
+    "en": "I don't understand this kanji.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{漢字|かんじ}", "kanji", "kanji"],
+     ["が", "ga", "(what you understand)"],
+     ["わかりません", "wakarimasen", "don't understand"]
+    ]
+   },
+   {
+    "ja": "{答|こた}えが / わかりましたか。",
+    "romaji": "kotae ga / wakarimashita ka",
+    "en": "Did you get the answer?",
+    "words": [
+     ["{答|こた}え", "kotae", "answer"],
+     ["が", "ga", "(what you understand)"],
+     ["わかりました", "wakarimashita", "understood"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "すみません、この ことば ___ わかりません。",
+   "options": [
+    "が",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "i-adjective",
+  "pattern": "i-adjective + です",
+  "romaji": "i-adjective + desu",
+  "meaning": "is (adjective), politely",
+  "form": "i-adjective + desu (です)",
+  "note": "i-adjectives end in i: takai (expensive), yasui (cheap), oishii (tasty). Keep the i and add desu to sound polite: takai desu = \"It is expensive\".",
+  "examples": [
+   {
+    "ja": "この{店|みせ}は / {安|やす}いです。",
+    "romaji": "kono mise wa / yasui desu",
+    "en": "This shop is cheap.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{店|みせ}", "mise", "shop"],
+     ["は", "wa", "(topic)"],
+     ["{安|やす}い", "yasui", "cheap"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{今日|きょう}は / {暑|あつ}いです。",
+    "romaji": "kyou wa / atsui desu",
+    "en": "It is hot today.",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["{暑|あつ}い", "atsui", "hot"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "このケーキは / とても / おいしいです。",
+    "romaji": "kono keeki wa / totemo / oishii desu",
+    "en": "This cake is very tasty.",
+    "words": [
+     ["この", "kono", "this"],
+     ["ケーキ", "keeki", "cake"],
+     ["は", "wa", "(topic)"],
+     ["とても", "totemo", "very"],
+     ["おいしい", "oishii", "tasty"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この{本|ほん}は とても ___ です。",
+   "options": [
+    "おもしろい",
+    "おもしろ",
+    "おもしろく",
+    "おもしろな"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "i-adjective-negative",
+  "pattern": "〜くないです",
+  "romaji": "~ kunai desu",
+  "meaning": "is not (i-adjective)",
+  "form": "i-adjective without the last i + kunai desu (くないです); ii becomes yokunai desu",
+  "note": "For \"is not\", drop the last i and add kunai: takai → takakunai desu = \"It is not expensive\". You can also say ~ku arimasen.",
+  "examples": [
+   {
+    "ja": "この{部屋|へや}は / {広|ひろ}くないです。",
+    "romaji": "kono heya wa / hirokunai desu",
+    "en": "This room is not big.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{部屋|へや}", "heya", "room"],
+     ["は", "wa", "(topic)"],
+     ["{広|ひろ}くない", "hirokunai", "not big"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{今日|きょう}は / {寒|さむ}くないです。",
+    "romaji": "kyou wa / samukunai desu",
+    "en": "It is not cold today.",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["{寒|さむ}くない", "samukunai", "not cold"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "このカメラは / あまり / よくないです。",
+    "romaji": "kono kamera wa / amari / yokunai desu",
+    "en": "This camera is not very good.",
+    "words": [
+     ["この", "kono", "this"],
+     ["カメラ", "kamera", "camera"],
+     ["は", "wa", "(topic)"],
+     ["あまり", "amari", "(not) much"],
+     ["よくない", "yokunai", "not good"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この{料理|りょうり}は あまり ___ です。",
+   "options": [
+    "{辛|から}くない",
+    "{辛|から}いない",
+    "{辛|から}くなく",
+    "{辛|から}いじゃない"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "na-adjective",
+  "pattern": "na-adjective + です",
+  "romaji": "na-adjective + desu",
+  "meaning": "is (adjective), politely",
+  "form": "na-adjective + desu (です)",
+  "note": "na-adjectives work like nouns: shizuka (quiet), kirei (beautiful), yuumei (famous). Add desu directly, with no na: shizuka desu = \"It is quiet\". kirei ends in i but is a na-adjective.",
+  "examples": [
+   {
+    "ja": "この{町|まち}は / しずかです。",
+    "romaji": "kono machi wa / shizuka desu",
+    "en": "This town is quiet.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{町|まち}", "machi", "town"],
+     ["は", "wa", "(topic)"],
+     ["しずか", "shizuka", "quiet"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{富士山|ふじさん}は / きれいです。",
+    "romaji": "fujisan wa / kirei desu",
+    "en": "Mt. Fuji is beautiful.",
+    "words": [
+     ["{富士山|ふじさん}", "fujisan", "Mt. Fuji"],
+     ["は", "wa", "(topic)"],
+     ["きれい", "kirei", "beautiful"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "この{店|みせ}は / {有名|ゆうめい}です。",
+    "romaji": "kono mise wa / yuumei desu",
+    "en": "This shop is famous.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{店|みせ}", "mise", "shop"],
+     ["は", "wa", "(topic)"],
+     ["{有名|ゆうめい}", "yuumei", "famous"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{図書館|としょかん}は とても ___ です。",
+   "options": [
+    "しずか",
+    "しずかな",
+    "しずかい",
+    "しずかく"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "na-adjective-negative",
+  "pattern": "〜じゃありません",
+  "romaji": "~ ja arimasen",
+  "meaning": "is not (na-adjective)",
+  "form": "na-adjective + ja arimasen (じゃありません) or dewa arimasen",
+  "note": "na-adjectives say \"is not\" the same way nouns do: shizuka ja arimasen = \"It is not quiet\".",
+  "examples": [
+   {
+    "ja": "この{仕事|しごと}は / {簡単|かんたん}じゃ / ありません。",
+    "romaji": "kono shigoto wa / kantan ja / arimasen",
+    "en": "This job is not easy.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{仕事|しごと}", "shigoto", "job / work"],
+     ["は", "wa", "(topic)"],
+     ["{簡単|かんたん}", "kantan", "easy"],
+     ["じゃ", "ja", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   },
+   {
+    "ja": "{私|わたし}の{町|まち}は / にぎやかじゃ / ありません。",
+    "romaji": "watashi no machi wa / nigiyaka ja / arimasen",
+    "en": "My town is not lively.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["の", "no", "'s / of"],
+     ["{町|まち}", "machi", "town"],
+     ["は", "wa", "(topic)"],
+     ["にぎやか", "nigiyaka", "lively"],
+     ["じゃ", "ja", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   },
+   {
+    "ja": "{今|いま}は / ひまじゃ / ありません。",
+    "romaji": "ima wa / hima ja / arimasen",
+    "en": "I am not free now.",
+    "words": [
+     ["{今|いま}", "ima", "now"],
+     ["は", "wa", "(topic)"],
+     ["ひま", "hima", "free (not busy)"],
+     ["じゃ", "ja", "is"],
+     ["ありません", "arimasen", "not"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この{公園|こうえん}は あまり ___ ありません。",
+   "options": [
+    "きれいじゃ",
+    "きれくじゃ",
+    "きれいく",
+    "きれいな"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "adjective-noun",
+  "pattern": "Adjective + Noun",
+  "romaji": "Adjective + Noun",
+  "meaning": "a (adjective) noun",
+  "form": "i-adjective + Noun; na-adjective + na (な) + Noun",
+  "note": "The adjective comes before the noun, as in English. An i-adjective goes straight on: takai hon = \"an expensive book\". A na-adjective adds na: kirei na machi = \"a beautiful town\"; that is where its name comes from.",
+  "examples": [
+   {
+    "ja": "{大|おお}きい{家|いえ}に / {住|す}みたいです。",
+    "romaji": "ookii ie ni / sumitai desu",
+    "en": "I want to live in a big house.",
+    "words": [
+     ["{大|おお}きい", "ookii", "big"],
+     ["{家|いえ}", "ie", "house / home"],
+     ["に", "ni", "at / to / in"],
+     ["{住|す}みたい", "sumitai", "want to live"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{京都|きょうと}は / きれいな{町|まち}です。",
+    "romaji": "kyouto wa / kirei na machi desu",
+    "en": "Kyoto is a beautiful city.",
+    "words": [
+     ["{京都|きょうと}", "kyouto", "Kyoto"],
+     ["は", "wa", "(topic)"],
+     ["きれい", "kirei", "beautiful"],
+     ["な", "na", "(links adjective)"],
+     ["{町|まち}", "machi", "town"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{新|あたら}しい{靴|くつ}を / {買|か}いました。",
+    "romaji": "atarashii kutsu o / kaimashita",
+    "en": "I bought new shoes.",
+    "words": [
+     ["{新|あたら}しい", "atarashii", "new"],
+     ["{靴|くつ}", "kutsu", "shoes"],
+     ["を", "o", "(object)"],
+     ["{買|か}いました", "kaimashita", "bought"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{田中|たなか}さんは ___ {人|ひと}です。",
+   "options": [
+    "{親切|しんせつ}な",
+    "{親切|しんせつ}",
+    "{親切|しんせつ}い",
+    "{親切|しんせつ}の"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "katta",
+  "pattern": "〜かったです",
+  "romaji": "~ katta desu",
+  "meaning": "was (i-adjective)",
+  "form": "i-adjective without the last i + katta desu (かったです); ii becomes yokatta desu",
+  "note": "The past of an i-adjective: drop the last i and add katta. samui → samukatta desu = \"It was cold\". The negative past is ~kunakatta desu.",
+  "examples": [
+   {
+    "ja": "{昨日|きのう}は / とても / {寒|さむ}かったです。",
+    "romaji": "kinou wa / totemo / samukatta desu",
+    "en": "It was very cold yesterday.",
+    "words": [
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["は", "wa", "(topic)"],
+     ["とても", "totemo", "very"],
+     ["{寒|さむ}かった", "samukatta", "was cold"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{旅行|りょこう}は / {楽|たの}しかったです。",
+    "romaji": "ryokou wa / tanoshikatta desu",
+    "en": "The trip was fun.",
+    "words": [
+     ["{旅行|りょこう}", "ryokou", "trip"],
+     ["は", "wa", "(topic)"],
+     ["{楽|たの}しかった", "tanoshikatta", "was fun"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "テストは / {難|むずか}しくなかったです。",
+    "romaji": "tesuto wa / muzukashikunakatta desu",
+    "en": "The test wasn't difficult.",
+    "words": [
+     ["テスト", "tesuto", "test"],
+     ["は", "wa", "(topic)"],
+     ["{難|むずか}しくなかった", "muzukashikunakatta", "wasn't difficult"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{昨日|きのう}の パーティーは ___ です。",
+   "options": [
+    "{楽|たの}しかった",
+    "{楽|たの}しいでした",
+    "{楽|たの}しくた",
+    "{楽|たの}しだった"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "deshita",
+  "pattern": "〜でした",
+  "romaji": "~ deshita",
+  "meaning": "was (noun or na-adjective)",
+  "form": "Noun or na-adjective + deshita (でした)",
+  "note": "deshita is the past of desu, \"was\": ame deshita = \"It was rainy\". The negative past is ~ ja arimasen deshita.",
+  "examples": [
+   {
+    "ja": "{昨日|きのう}は / {雨|あめ}でした。",
+    "romaji": "kinou wa / ame deshita",
+    "en": "It was rainy yesterday.",
+    "words": [
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["は", "wa", "(topic)"],
+     ["{雨|あめ}", "ame", "rain"],
+     ["でした", "deshita", "was"]
+    ]
+   },
+   {
+    "ja": "{子|こ}どものとき、 / {町|まち}は / しずかでした。",
+    "romaji": "kodomo no toki / machi wa / shizuka deshita",
+    "en": "When I was a child, the town was quiet.",
+    "words": [
+     ["{子|こ}ども", "kodomo", "child"],
+     ["の", "no", "'s / of"],
+     ["とき", "toki", "when / time"],
+     ["{町|まち}", "machi", "town"],
+     ["は", "wa", "(topic)"],
+     ["しずか", "shizuka", "quiet"],
+     ["でした", "deshita", "was"]
+    ]
+   },
+   {
+    "ja": "{先週|せんしゅう}は / ひまじゃ / ありませんでした。",
+    "romaji": "senshuu wa / hima ja / arimasen deshita",
+    "en": "I wasn't free last week.",
+    "words": [
+     ["{先週|せんしゅう}", "senshuu", "last week"],
+     ["は", "wa", "(topic)"],
+     ["ひま", "hima", "free (not busy)"],
+     ["じゃ", "ja", "is"],
+     ["ありません", "arimasen", "not"],
+     ["でした", "deshita", "(past)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{昨日|きのう}は {日曜日|にちようび} ___ 。",
+   "options": [
+    "でした",
+    "です",
+    "かったです",
+    "じゃない"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tai",
+  "pattern": "〜たいです",
+  "romaji": "~ tai desu",
+  "meaning": "want to …",
+  "form": "Verb masu-stem + tai desu (たいです)",
+  "note": "\"I want to ...\": nomimasu → nomitai desu = \"I want to drink\". Use it about yourself, not about other people.",
+  "examples": [
+   {
+    "ja": "{日本|にほん}へ / {行|い}きたいです。",
+    "romaji": "nihon e / ikitai desu",
+    "en": "I want to go to Japan.",
+    "words": [
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{行|い}きたい", "ikitai", "want to go"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{冷|つめ}たい{水|みず}が / {飲|の}みたいです。",
+    "romaji": "tsumetai mizu ga / nomitai desu",
+    "en": "I want to drink cold water.",
+    "words": [
+     ["{冷|つめ}たい", "tsumetai", "cold (to touch)"],
+     ["{水|みず}", "mizu", "water"],
+     ["が", "ga", "(what you want)"],
+     ["{飲|の}みたい", "nomitai", "want to drink"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{今日|きょう}は / {何|なに}も / したくないです。",
+    "romaji": "kyou wa / nani mo / shitakunai desu",
+    "en": "I don't want to do anything today.",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["{何|なに}", "nani", "what (+ も = nothing)"],
+     ["も", "mo", "(not) any-"],
+     ["したくない", "shitakunai", "don't want to do"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{新|あたら}しい パソコンを ___ です。",
+   "options": [
+    "{買|か}いたい",
+    "{買|か}うたい",
+    "{買|か}ったい",
+    "{買|か}いだい"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "hoshii",
+  "pattern": "〜がほしいです",
+  "romaji": "~ ga hoshii desu",
+  "meaning": "want (a thing)",
+  "form": "Noun + ga (が) + hoshii desu (ほしいです)",
+  "note": "\"I want (a thing)\": kuruma ga hoshii desu = \"I want a car\". To want to do something, use ~tai desu.",
+  "examples": [
+   {
+    "ja": "{新|あたら}しい{車|くるま}が / ほしいです。",
+    "romaji": "atarashii kuruma ga / hoshii desu",
+    "en": "I want a new car.",
+    "words": [
+     ["{新|あたら}しい", "atarashii", "new"],
+     ["{車|くるま}", "kuruma", "car"],
+     ["が", "ga", "(what you want)"],
+     ["ほしい", "hoshii", "want"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{今|いま} / {何|なに}が / ほしいですか。",
+    "romaji": "ima / nani ga / hoshii desu ka",
+    "en": "What do you want now?",
+    "words": [
+     ["{今|いま}", "ima", "now"],
+     ["{何|なに}", "nani", "what"],
+     ["が", "ga", "(what you want)"],
+     ["ほしい", "hoshii", "want"],
+     ["です", "desu", "(polite)"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "お{金|かね}は / あまり / ほしくないです。",
+    "romaji": "okane wa / amari / hoshikunai desu",
+    "en": "I don't really want money.",
+    "words": [
+     ["お{金|かね}", "okane", "money"],
+     ["は", "wa", "(topic)"],
+     ["あまり", "amari", "(not) much"],
+     ["ほしくない", "hoshikunai", "don't want"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{誕生日|たんじょうび}に {時計|とけい} ___ ほしいです。",
+   "options": [
+    "が",
+    "を",
+    "で",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ni-iku",
+  "pattern": "〜に{行|い}きます",
+  "romaji": "~ ni ikimasu",
+  "meaning": "go to do …",
+  "form": "Verb masu-stem or Noun + ni (に) + ikimasu / kimasu",
+  "note": "\"Go to do ...\". ni gives the reason for going: kaimono ni ikimasu = \"I go shopping\" (I go for shopping).",
+  "examples": [
+   {
+    "ja": "デパートへ / {買|か}い{物|もの}に / {行|い}きます。",
+    "romaji": "depaato e / kaimono ni / ikimasu",
+    "en": "I go shopping at the department store.",
+    "words": [
+     ["デパート", "depaato", "department store"],
+     ["へ", "e", "to"],
+     ["{買|か}い{物|もの}", "kaimono", "shopping"],
+     ["に", "ni", "to (do)"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "{友達|ともだち}が / {遊|あそ}びに / {来|き}ました。",
+    "romaji": "tomodachi ga / asobi ni / kimashita",
+    "en": "A friend came over to hang out.",
+    "words": [
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["が", "ga", "(subject)"],
+     ["{遊|あそ}び", "asobi", "play / hang out"],
+     ["に", "ni", "to (do)"],
+     ["{来|き}ました", "kimashita", "came"]
+    ]
+   },
+   {
+    "ja": "{駅|えき}へ / {友達|ともだち}を / {迎|むか}えに / {行|い}きます。",
+    "romaji": "eki e / tomodachi o / mukae ni / ikimasu",
+    "en": "I go to the station to pick up a friend.",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["へ", "e", "to"],
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["を", "o", "(object)"],
+     ["{迎|むか}え", "mukae", "pick up"],
+     ["に", "ni", "to (do)"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{図書館|としょかん}へ {本|ほん}を ___ に {行|い}きます。",
+   "options": [
+    "{借|か}り",
+    "{借|か}りる",
+    "{借|か}りて",
+    "{借|か}りた"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-kudasai",
+  "pattern": "〜てください",
+  "romaji": "~ te kudasai",
+  "meaning": "please do …",
+  "form": "Verb te-form + kudasai (ください)",
+  "note": "\"Please do ...\": a polite request. matte kudasai = \"Please wait\". The te-form is the verb form ending in te or de: kaite, matte, yonde.",
+  "examples": [
+   {
+    "ja": "ここに / {名前|なまえ}を / {書|か}いて / ください。",
+    "romaji": "koko ni / namae o / kaite / kudasai",
+    "en": "Please write your name here.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["に", "ni", "at / to / in"],
+     ["{名前|なまえ}", "namae", "name"],
+     ["を", "o", "(object)"],
+     ["{書|か}いて", "kaite", "write"],
+     ["ください", "kudasai", "please"]
+    ]
+   },
+   {
+    "ja": "もう{一度|いちど} / {言|い}って / ください。",
+    "romaji": "mou ichido / itte / kudasai",
+    "en": "Please say it once more.",
+    "words": [
+     ["もう", "mou", "(once) more"],
+     ["{一度|いちど}", "ichido", "once"],
+     ["{言|い}って", "itte", "say"],
+     ["ください", "kudasai", "please"]
+    ]
+   },
+   {
+    "ja": "ちょっと / {待|ま}って / ください。",
+    "romaji": "chotto / matte / kudasai",
+    "en": "Please wait a moment.",
+    "words": [
+     ["ちょっと", "chotto", "a little"],
+     ["{待|ま}って", "matte", "wait"],
+     ["ください", "kudasai", "please"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "すみません、{窓|まど}を ___ ください。",
+   "options": [
+    "{開|あ}けて",
+    "{開|あ}け",
+    "{開|あ}ける",
+    "{開|あ}けた"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-imasu-now",
+  "pattern": "〜ています (now)",
+  "romaji": "~ te imasu (now)",
+  "meaning": "is …ing",
+  "form": "Verb te-form + imasu (います)",
+  "note": "An action going on right now, \"is ...ing\": yonde imasu = \"is reading\".",
+  "examples": [
+   {
+    "ja": "{今|いま} / {雨|あめ}が / {降|ふ}っています。",
+    "romaji": "ima / ame ga / futte imasu",
+    "en": "It is raining now.",
+    "words": [
+     ["{今|いま}", "ima", "now"],
+     ["{雨|あめ}", "ame", "rain"],
+     ["が", "ga", "(subject)"],
+     ["{降|ふ}って", "futte", "falling"],
+     ["います", "imasu", "(-ing / state)"]
+    ]
+   },
+   {
+    "ja": "{母|はは}は / {台所|だいどころ}で / {料理|りょうり}を / しています。",
+    "romaji": "haha wa / daidokoro de / ryouri o / shite imasu",
+    "en": "My mother is cooking in the kitchen.",
+    "words": [
+     ["{母|はは}", "haha", "(my) mother"],
+     ["は", "wa", "(topic)"],
+     ["{台所|だいどころ}", "daidokoro", "kitchen"],
+     ["で", "de", "at / by / with"],
+     ["{料理|りょうり}", "ryouri", "cooking"],
+     ["を", "o", "(object)"],
+     ["して", "shite", "doing"],
+     ["います", "imasu", "(-ing / state)"]
+    ]
+   },
+   {
+    "ja": "{何|なに}を / {読|よ}んでいますか。",
+    "romaji": "nani o / yonde imasu ka",
+    "en": "What are you reading?",
+    "words": [
+     ["{何|なに}", "nani", "what"],
+     ["を", "o", "(object)"],
+     ["{読|よ}んで", "yonde", "reading"],
+     ["います", "imasu", "(-ing / state)"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{弟|おとうと}は {今|いま} {部屋|へや}で ___ います。",
+   "options": [
+    "{寝|ね}て",
+    "{寝|ね}る",
+    "{寝|ね}た",
+    "{寝|ね}ます"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-imasu-state",
+  "pattern": "〜ています (state)",
+  "romaji": "~ te imasu (state)",
+  "meaning": "lives, works, is married, knows",
+  "form": "Verb te-form + imasu (います)",
+  "note": "Also a lasting state: sunde imasu = \"lives\", kekkon shite imasu = \"is married\", shitte imasu = \"knows\".",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {東京|とうきょう}に / {住|す}んでいます。",
+    "romaji": "watashi wa / toukyou ni / sunde imasu",
+    "en": "I live in Tokyo.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{東京|とうきょう}", "toukyou", "Tokyo"],
+     ["に", "ni", "at / to / in"],
+     ["{住|す}んで", "sunde", "live"],
+     ["います", "imasu", "(-ing / state)"]
+    ]
+   },
+   {
+    "ja": "{姉|あね}は / {結婚|けっこん}しています。",
+    "romaji": "ane wa / kekkon shite imasu",
+    "en": "My older sister is married.",
+    "words": [
+     ["{姉|あね}", "ane", "(my) older sister"],
+     ["は", "wa", "(topic)"],
+     ["{結婚|けっこん}", "kekkon", "marriage"],
+     ["して", "shite", "doing"],
+     ["います", "imasu", "(-ing / state)"]
+    ]
+   },
+   {
+    "ja": "{山田|やまだ}さんの / {電話番号|でんわばんごう}を / {知|し}っていますか。",
+    "romaji": "yamada san no / denwa bangou o / shitte imasu ka",
+    "en": "Do you know Mr. Yamada's phone number?",
+    "words": [
+     ["{山田|やまだ}", "yamada", "Yamada"],
+     ["さん", "san", "Mr. / Ms."],
+     ["の", "no", "'s / of"],
+     ["{電話番号|でんわばんごう}", "denwa bangou", "phone number"],
+     ["を", "o", "(object)"],
+     ["{知|し}って", "shitte", "know"],
+     ["います", "imasu", "(-ing / state)"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{兄|あに}は {銀行|ぎんこう}で ___ います。",
+   "options": [
+    "{働|はたら}いて",
+    "{働|はたら}く",
+    "{働|はたら}きて",
+    "{働|はたら}いた"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-mo-ii",
+  "pattern": "〜てもいいです",
+  "romaji": "~ te mo ii desu",
+  "meaning": "may …, it's okay to …",
+  "form": "Verb te-form + mo ii desu (もいいです)",
+  "note": "\"It's okay to ...\", \"you may ...\": gives permission. Add ka to ask for it: shashin o tottemo ii desu ka = \"May I take a photo?\"",
+  "examples": [
+   {
+    "ja": "{写真|しゃしん}を / {撮|と}っても / いいですか。",
+    "romaji": "shashin o / tottemo / ii desu ka",
+    "en": "May I take a photo?",
+    "words": [
+     ["{写真|しゃしん}", "shashin", "photo"],
+     ["を", "o", "(object)"],
+     ["{撮|と}っても", "tottemo", "take (even if)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "ここに / {座|すわ}っても / いいですよ。",
+    "romaji": "koko ni / suwattemo / ii desu yo",
+    "en": "You may sit here.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["に", "ni", "at / to / in"],
+     ["{座|すわ}っても", "suwattemo", "sit (even if)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"],
+     ["よ", "yo", "(you know)"]
+    ]
+   },
+   {
+    "ja": "えんぴつで / {書|か}いても / いいです。",
+    "romaji": "enpitsu de / kaitemo / ii desu",
+    "en": "It's okay to write in pencil.",
+    "words": [
+     ["えんぴつ", "enpitsu", "pencil"],
+     ["で", "de", "at / by / with"],
+     ["{書|か}いても", "kaitemo", "write (even if)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この ペンを ___ もいいですか。",
+   "options": [
+    "{使|つか}って",
+    "{使|つか}う",
+    "{使|つか}った",
+    "{使|つか}い"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-wa-ikemasen",
+  "pattern": "〜てはいけません",
+  "romaji": "~ te wa ikemasen",
+  "meaning": "must not …",
+  "form": "Verb te-form + wa ikemasen (はいけません)",
+  "note": "\"You must not ...\": a strong no. Word for word, \"doing it is not allowed\". The wa is the topic particle wa.",
+  "examples": [
+   {
+    "ja": "ここで / たばこを / {吸|す}っては / いけません。",
+    "romaji": "koko de / tabako o / sutte wa / ikemasen",
+    "en": "You must not smoke here.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["で", "de", "at / by / with"],
+     ["たばこ", "tabako", "cigarette"],
+     ["を", "o", "(object)"],
+     ["{吸|す}って", "sutte", "smoke"],
+     ["は", "wa", "(as for)"],
+     ["いけません", "ikemasen", "not allowed"]
+    ]
+   },
+   {
+    "ja": "{教室|きょうしつ}で / {食|た}べては / いけません。",
+    "romaji": "kyoushitsu de / tabete wa / ikemasen",
+    "en": "You must not eat in the classroom.",
+    "words": [
+     ["{教室|きょうしつ}", "kyoushitsu", "classroom"],
+     ["で", "de", "at / by / with"],
+     ["{食|た}べて", "tabete", "eat"],
+     ["は", "wa", "(as for)"],
+     ["いけません", "ikemasen", "not allowed"]
+    ]
+   },
+   {
+    "ja": "{美術館|びじゅつかん}で / {写真|しゃしん}を / {撮|と}っては / いけません。",
+    "romaji": "bijutsukan de / shashin o / totte wa / ikemasen",
+    "en": "You must not take photos in the museum.",
+    "words": [
+     ["{美術館|びじゅつかん}", "bijutsukan", "art museum"],
+     ["で", "de", "at / by / with"],
+     ["{写真|しゃしん}", "shashin", "photo"],
+     ["を", "o", "(object)"],
+     ["{撮|と}って", "totte", "take"],
+     ["は", "wa", "(as for)"],
+     ["いけません", "ikemasen", "not allowed"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "テストの とき、{辞書|じしょ}を {見|み}て ___ いけません。",
+   "options": [
+    "は",
+    "も",
+    "を",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-kara",
+  "pattern": "〜てから",
+  "romaji": "~ te kara",
+  "meaning": "after doing …",
+  "form": "Verb te-form + kara (から)",
+  "note": "\"After doing ...\": the first action finishes, then the second starts. te o aratte kara tabemasu = \"I wash my hands, then eat\".",
+  "examples": [
+   {
+    "ja": "{手|て}を / {洗|あら}ってから / {食|た}べます。",
+    "romaji": "te o / aratte kara / tabemasu",
+    "en": "I eat after washing my hands.",
+    "words": [
+     ["{手|て}", "te", "hand"],
+     ["を", "o", "(object)"],
+     ["{洗|あら}って", "aratte", "wash"],
+     ["から", "kara", "after"],
+     ["{食|た}べます", "tabemasu", "eat"]
+    ]
+   },
+   {
+    "ja": "{宿題|しゅくだい}を / してから / {寝|ね}ました。",
+    "romaji": "shukudai o / shite kara / nemashita",
+    "en": "I went to bed after doing my homework.",
+    "words": [
+     ["{宿題|しゅくだい}", "shukudai", "homework"],
+     ["を", "o", "(object)"],
+     ["して", "shite", "doing"],
+     ["から", "kara", "after"],
+     ["{寝|ね}ました", "nemashita", "went to bed"]
+    ]
+   },
+   {
+    "ja": "{仕事|しごと}が / {終|お}わってから / {飲|の}みに / {行|い}きましょう。",
+    "romaji": "shigoto ga / owatte kara / nomi ni / ikimashou",
+    "en": "Let's go for a drink after work.",
+    "words": [
+     ["{仕事|しごと}", "shigoto", "job / work"],
+     ["が", "ga", "(subject)"],
+     ["{終|お}わって", "owatte", "finish"],
+     ["から", "kara", "after"],
+     ["{飲|の}み", "nomi", "drink"],
+     ["に", "ni", "to (do)"],
+     ["{行|い}きましょう", "ikimashou", "let's go"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "シャワーを {浴|あ}びて ___ {朝|あさ}ご{飯|はん}を {食|た}べます。",
+   "options": [
+    "から",
+    "まで",
+    "より",
+    "しか"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "te-sequence",
+  "pattern": "〜て、〜",
+  "romaji": "~ te, ~",
+  "meaning": "do … and (then) …",
+  "form": "Verb te-form, then Verb",
+  "note": "Links actions in the order they happen: \"do A and then B\". Only the last verb shows the tense, so a last verb in mashita makes all of it past.",
+  "examples": [
+   {
+    "ja": "{朝|あさ} / {起|お}きて、 / {顔|かお}を / {洗|あら}います。",
+    "romaji": "asa / okite / kao o / araimasu",
+    "en": "In the morning I get up and wash my face.",
+    "words": [
+     ["{朝|あさ}", "asa", "morning"],
+     ["{起|お}きて", "okite", "get up (and)"],
+     ["{顔|かお}", "kao", "face"],
+     ["を", "o", "(object)"],
+     ["{洗|あら}います", "araimasu", "wash"]
+    ]
+   },
+   {
+    "ja": "{駅|えき}まで / {歩|ある}いて、 / {電車|でんしゃ}に / {乗|の}りました。",
+    "romaji": "eki made / aruite / densha ni / norimashita",
+    "en": "I walked to the station and got on a train.",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["まで", "made", "until / to"],
+     ["{歩|ある}いて", "aruite", "walk (and)"],
+     ["{電車|でんしゃ}", "densha", "train"],
+     ["に", "ni", "at / to / in"],
+     ["{乗|の}りました", "norimashita", "got on"]
+    ]
+   },
+   {
+    "ja": "デパートへ / {行|い}って、 / かばんを / {買|か}いました。",
+    "romaji": "depaato e / itte / kaban o / kaimashita",
+    "en": "I went to the department store and bought a bag.",
+    "words": [
+     ["デパート", "depaato", "department store"],
+     ["へ", "e", "to"],
+     ["{行|い}って", "itte", "go (and)"],
+     ["かばん", "kaban", "bag"],
+     ["を", "o", "(object)"],
+     ["{買|か}いました", "kaimashita", "bought"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{昨日|きのう}は {映画|えいが}を ___ 、{家|うち}へ {帰|かえ}りました。",
+   "options": [
+    "{見|み}て",
+    "{見|み}た",
+    "{見|み}る",
+    "{見|み}ます"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nai-de-kudasai",
+  "pattern": "〜ないでください",
+  "romaji": "~ nai de kudasai",
+  "meaning": "please don't …",
+  "form": "Verb nai-form + de kudasai (でください)",
+  "note": "\"Please don't ...\": a polite way to ask someone not to do something. suwanai de kudasai = \"Please don't smoke\". The nai-form is the plain negative: suwanai, akenai, shinai.",
+  "examples": [
+   {
+    "ja": "ここで / たばこを / {吸|す}わないで / ください。",
+    "romaji": "koko de / tabako o / suwanaide / kudasai",
+    "en": "Please do not smoke here.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["で", "de", "at / by / with"],
+     ["たばこ", "tabako", "cigarette"],
+     ["を", "o", "(object)"],
+     ["{吸|す}わないで", "suwanaide", "don't smoke"],
+     ["ください", "kudasai", "please"]
+    ]
+   },
+   {
+    "ja": "{心配|しんぱい}しないで / ください。",
+    "romaji": "shinpai shinaide / kudasai",
+    "en": "Please don't worry.",
+    "words": [
+     ["{心配|しんぱい}", "shinpai", "worry"],
+     ["しないで", "shinaide", "don't do"],
+     ["ください", "kudasai", "please"]
+    ]
+   },
+   {
+    "ja": "{窓|まど}を / {開|あ}けないで / ください。",
+    "romaji": "mado o / akenaide / kudasai",
+    "en": "Please don't open the window.",
+    "words": [
+     ["{窓|まど}", "mado", "window"],
+     ["を", "o", "(object)"],
+     ["{開|あ}けないで", "akenaide", "don't open"],
+     ["ください", "kudasai", "please"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{図書館|としょかん}で {大|おお}きい {声|こえ}で ___ でください。",
+   "options": [
+    "{話|はな}さない",
+    "{話|はな}して",
+    "{話|はな}さなく",
+    "{話|はな}す"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nakereba-narimasen",
+  "pattern": "〜なければなりません",
+  "romaji": "~ nakereba narimasen",
+  "meaning": "must …, have to …",
+  "form": "Verb nai-form without the last i + kereba narimasen (ければなりません)",
+  "note": "\"Must\", \"have to\". Word for word, \"if you don't, it won't do\": okinakereba narimasen = \"I have to get up\".",
+  "examples": [
+   {
+    "ja": "{明日|あした}は / {早|はや}く / {起|お}きなければ / なりません。",
+    "romaji": "ashita wa / hayaku / okinakereba / narimasen",
+    "en": "I have to get up early tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["{早|はや}く", "hayaku", "early"],
+     ["{起|お}きなければ", "okinakereba", "not getting up"],
+     ["なりません", "narimasen", "won't do (= must)"]
+    ]
+   },
+   {
+    "ja": "{薬|くすり}を / {飲|の}まなければ / なりません。",
+    "romaji": "kusuri o / nomanakereba / narimasen",
+    "en": "I must take medicine.",
+    "words": [
+     ["{薬|くすり}", "kusuri", "medicine"],
+     ["を", "o", "(object)"],
+     ["{飲|の}まなければ", "nomanakereba", "not taking"],
+     ["なりません", "narimasen", "won't do (= must)"]
+    ]
+   },
+   {
+    "ja": "{毎日|まいにち} / {漢字|かんじ}を / {勉強|べんきょう}しなければ / なりません。",
+    "romaji": "mainichi / kanji o / benkyou shinakereba / narimasen",
+    "en": "I have to study kanji every day.",
+    "words": [
+     ["{毎日|まいにち}", "mainichi", "every day"],
+     ["{漢字|かんじ}", "kanji", "kanji"],
+     ["を", "o", "(object)"],
+     ["{勉強|べんきょう}", "benkyou", "study"],
+     ["しなければ", "shinakereba", "not doing"],
+     ["なりません", "narimasen", "won't do (= must)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{金曜日|きんようび}に レポートを ___ なりません。",
+   "options": [
+    "{出|だ}さなければ",
+    "{出|だ}さないで",
+    "{出|だ}してから",
+    "{出|だ}したい"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nakute-mo-ii",
+  "pattern": "〜なくてもいいです",
+  "romaji": "~ nakute mo ii desu",
+  "meaning": "don't have to …",
+  "form": "Verb nai-form without the last i + kute mo ii desu (くてもいいです)",
+  "note": "\"You don't have to ...\". Word for word, \"even if you don't, it's okay\": konakute mo ii desu = \"You don't have to come\".",
+  "examples": [
+   {
+    "ja": "{明日|あした}は / {来|こ}なくても / いいです。",
+    "romaji": "ashita wa / konakutemo / ii desu",
+    "en": "You don't have to come tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["{来|こ}なくても", "konakutemo", "even without coming"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{靴|くつ}を / {脱|ぬ}がなくても / いいです。",
+    "romaji": "kutsu o / nuganakutemo / ii desu",
+    "en": "You don't have to take off your shoes.",
+    "words": [
+     ["{靴|くつ}", "kutsu", "shoes"],
+     ["を", "o", "(object)"],
+     ["{脱|ぬ}がなくても", "nuganakutemo", "even without taking off"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "ぜんぶ / {食|た}べなくても / いいですよ。",
+    "romaji": "zenbu / tabenakutemo / ii desu yo",
+    "en": "You don't have to eat it all.",
+    "words": [
+     ["ぜんぶ", "zenbu", "all"],
+     ["{食|た}べなくても", "tabenakutemo", "even without eating"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"],
+     ["よ", "yo", "(you know)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{名前|なまえ}は ___ もいいです。",
+   "options": [
+    "{書|か}かなくて",
+    "{書|か}かない",
+    "{書|か}かなければ",
+    "{書|か}きなくて"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ta-koto-ga-aru",
+  "pattern": "〜たことがあります",
+  "romaji": "~ ta koto ga arimasu",
+  "meaning": "have (ever) done …",
+  "form": "Verb ta-form + koto ga arimasu (ことがあります)",
+  "note": "\"Have done ... before\": talks about experience. Word for word, \"there is the experience of doing it\". The ta-form is the plain past: tabeta, itta, nobotta.",
+  "examples": [
+   {
+    "ja": "{富士山|ふじさん}に / {登|のぼ}ったことが / あります。",
+    "romaji": "fujisan ni / nobotta koto ga / arimasu",
+    "en": "I have climbed Mt. Fuji.",
+    "words": [
+     ["{富士山|ふじさん}", "fujisan", "Mt. Fuji"],
+     ["に", "ni", "at / to / in"],
+     ["{登|のぼ}った", "nobotta", "climbed"],
+     ["こと", "koto", "experience"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is (= have done)"]
+    ]
+   },
+   {
+    "ja": "すしを / {食|た}べたことが / ありますか。",
+    "romaji": "sushi o / tabeta koto ga / arimasu ka",
+    "en": "Have you ever eaten sushi?",
+    "words": [
+     ["すし", "sushi", "sushi"],
+     ["を", "o", "(object)"],
+     ["{食|た}べた", "tabeta", "ate"],
+     ["こと", "koto", "experience"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is (= have done)"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{日本|にほん}へ / {行|い}ったことが / ありません。",
+    "romaji": "nihon e / itta koto ga / arimasen",
+    "en": "I have never been to Japan.",
+    "words": [
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{行|い}った", "itta", "went"],
+     ["こと", "koto", "experience"],
+     ["が", "ga", "(subject)"],
+     ["ありません", "arimasen", "there isn't (= never)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{私|わたし}は {馬|うま}に ___ ことが あります。",
+   "options": [
+    "{乗|の}った",
+    "{乗|の}る",
+    "{乗|の}って",
+    "{乗|の}ります"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "tari-tari",
+  "pattern": "〜たり〜たりします",
+  "romaji": "~ tari ~ tari shimasu",
+  "meaning": "do things like … and …",
+  "form": "Verb ta-form + ri, Verb ta-form + ri, + shimasu (します)",
+  "note": "\"Do things like A and B\": lists a few example actions, not all of them. The last shimasu sets the tense.",
+  "examples": [
+   {
+    "ja": "{休|やす}みの{日|ひ}は / {本|ほん}を{読|よ}んだり / {映画|えいが}を{見|み}たり / します。",
+    "romaji": "yasumi no hi wa / hon o yondari / eiga o mitari / shimasu",
+    "en": "On days off I read books, watch movies and so on.",
+    "words": [
+     ["{休|やす}み", "yasumi", "day off"],
+     ["の", "no", "'s / of"],
+     ["{日|ひ}", "hi", "day"],
+     ["は", "wa", "(topic)"],
+     ["{本|ほん}", "hon", "book"],
+     ["を", "o", "(object)"],
+     ["{読|よ}んだり", "yondari", "read (and so on)"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["を", "o", "(object)"],
+     ["{見|み}たり", "mitari", "watch (and so on)"],
+     ["します", "shimasu", "do"]
+    ]
+   },
+   {
+    "ja": "{昨日|きのう}は / {買|か}い{物|もの}したり / {掃除|そうじ}したり / しました。",
+    "romaji": "kinou wa / kaimono shitari / souji shitari / shimashita",
+    "en": "Yesterday I went shopping, cleaned and so on.",
+    "words": [
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["は", "wa", "(topic)"],
+     ["{買|か}い{物|もの}", "kaimono", "shopping"],
+     ["したり", "shitari", "do (and so on)"],
+     ["{掃除|そうじ}", "souji", "cleaning"],
+     ["したり", "shitari", "do (and so on)"],
+     ["しました", "shimashita", "did"]
+    ]
+   },
+   {
+    "ja": "{週末|しゅうまつ}は / {泳|およ}いだり / {走|はし}ったり / します。",
+    "romaji": "shuumatsu wa / oyoidari / hashittari / shimasu",
+    "en": "On weekends I swim, run and such.",
+    "words": [
+     ["{週末|しゅうまつ}", "shuumatsu", "weekend"],
+     ["は", "wa", "(topic)"],
+     ["{泳|およ}いだり", "oyoidari", "swim (and so on)"],
+     ["{走|はし}ったり", "hashittari", "run (and so on)"],
+     ["します", "shimasu", "do"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{日曜日|にちようび}は {洗濯|せんたく}を ___ 、{料理|りょうり}を したり します。",
+   "options": [
+    "したり",
+    "しだり",
+    "しまり",
+    "するたり"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ta-hou-ga-ii",
+  "pattern": "〜たほうがいいです",
+  "romaji": "~ ta hou ga ii desu",
+  "meaning": "you had better …",
+  "form": "Verb ta-form + hou ga ii desu (ほうがいいです)",
+  "note": "\"You had better ...\": advice. For \"had better not\", use the nai-form: nomanai hou ga ii desu.",
+  "examples": [
+   {
+    "ja": "{早|はや}く / {寝|ね}たほうが / いいですよ。",
+    "romaji": "hayaku / neta hou ga / ii desu yo",
+    "en": "You should go to bed early.",
+    "words": [
+     ["{早|はや}く", "hayaku", "early"],
+     ["{寝|ね}た", "neta", "went to bed"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"],
+     ["よ", "yo", "(you know)"]
+    ]
+   },
+   {
+    "ja": "{病院|びょういん}へ / {行|い}ったほうが / いいです。",
+    "romaji": "byouin e / itta hou ga / ii desu",
+    "en": "You had better go to the hospital.",
+    "words": [
+     ["{病院|びょういん}", "byouin", "hospital"],
+     ["へ", "e", "to"],
+     ["{行|い}った", "itta", "went"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "あまり / {飲|の}まないほうが / いいです。",
+    "romaji": "amari / nomanai hou ga / ii desu",
+    "en": "You'd better not drink too much.",
+    "words": [
+     ["あまり", "amari", "(not) much"],
+     ["{飲|の}まない", "nomanai", "not drink"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{熱|ねつ}が ありますね。{薬|くすり}を ___ ほうが いいですよ。",
+   "options": [
+    "{飲|の}んだ",
+    "{飲|の}みた",
+    "{飲|の}んで",
+    "{飲|の}みます"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mae-ni",
+  "pattern": "〜{前|まえ}に",
+  "romaji": "~ mae ni",
+  "meaning": "before …",
+  "form": "Verb dictionary form, or Noun + no, then + mae ni (まえに)",
+  "note": "\"Before ...\". The verb before mae ni stays in the dictionary form, even when the sentence is in the past. The dictionary form is the plain verb: neru, taberu, iku.",
+  "examples": [
+   {
+    "ja": "{寝|ね}る{前|まえ}に / {歯|は}を / みがきます。",
+    "romaji": "neru mae ni / ha o / migakimasu",
+    "en": "I brush my teeth before going to bed.",
+    "words": [
+     ["{寝|ね}る", "neru", "go to bed"],
+     ["{前|まえ}", "mae", "front / before"],
+     ["に", "ni", "(at)"],
+     ["{歯|は}", "ha", "teeth"],
+     ["を", "o", "(object)"],
+     ["みがきます", "migakimasu", "brush"]
+    ]
+   },
+   {
+    "ja": "{食事|しょくじ}の{前|まえ}に / {手|て}を / {洗|あら}います。",
+    "romaji": "shokuji no mae ni / te o / araimasu",
+    "en": "I wash my hands before meals.",
+    "words": [
+     ["{食事|しょくじ}", "shokuji", "meal"],
+     ["の", "no", "'s / of"],
+     ["{前|まえ}", "mae", "front / before"],
+     ["に", "ni", "(at)"],
+     ["{手|て}", "te", "hand"],
+     ["を", "o", "(object)"],
+     ["{洗|あら}います", "araimasu", "wash"]
+    ]
+   },
+   {
+    "ja": "{日本|にほん}へ{来|く}る{前|まえ}に / {日本語|にほんご}を / {勉強|べんきょう}しました。",
+    "romaji": "nihon e kuru mae ni / nihongo o / benkyou shimashita",
+    "en": "I studied Japanese before coming to Japan.",
+    "words": [
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{来|く}る", "kuru", "come"],
+     ["{前|まえ}", "mae", "front / before"],
+     ["に", "ni", "(at)"],
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["を", "o", "(object)"],
+     ["{勉強|べんきょう}", "benkyou", "study"],
+     ["しました", "shimashita", "did"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{出|で}かける ___ 、{電気|でんき}を {消|け}して ください。",
+   "options": [
+    "{前|まえ}に",
+    "{後|あと}で",
+    "ながら",
+    "より"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ato-de",
+  "pattern": "〜た{後|あと}で",
+  "romaji": "~ ta ato de",
+  "meaning": "after …",
+  "form": "Verb ta-form, or Noun + no, then + ato de (あとで)",
+  "note": "\"After ...\". The verb before ato de is in the ta-form (past), because that action comes first.",
+  "examples": [
+   {
+    "ja": "{授業|じゅぎょう}の{後|あと}で / {図書館|としょかん}へ / {行|い}きます。",
+    "romaji": "jugyou no ato de / toshokan e / ikimasu",
+    "en": "I go to the library after class.",
+    "words": [
+     ["{授業|じゅぎょう}", "jugyou", "class / lesson"],
+     ["の", "no", "'s / of"],
+     ["{後|あと}", "ato", "after"],
+     ["で", "de", "(then)"],
+     ["{図書館|としょかん}", "toshokan", "library"],
+     ["へ", "e", "to"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "ご{飯|はん}を{食|た}べた{後|あと}で / コーヒーを / {飲|の}みます。",
+    "romaji": "gohan o tabeta ato de / koohii o / nomimasu",
+    "en": "I drink coffee after eating.",
+    "words": [
+     ["ご{飯|はん}", "gohan", "rice / meal"],
+     ["を", "o", "(object)"],
+     ["{食|た}べた", "tabeta", "ate"],
+     ["{後|あと}", "ato", "after"],
+     ["で", "de", "(then)"],
+     ["コーヒー", "koohii", "coffee"],
+     ["を", "o", "(object)"],
+     ["{飲|の}みます", "nomimasu", "drink"]
+    ]
+   },
+   {
+    "ja": "{仕事|しごと}が{終|お}わった{後|あと}で / {買|か}い{物|もの}を / しました。",
+    "romaji": "shigoto ga owatta ato de / kaimono o / shimashita",
+    "en": "I went shopping after work was over.",
+    "words": [
+     ["{仕事|しごと}", "shigoto", "job / work"],
+     ["が", "ga", "(subject)"],
+     ["{終|お}わった", "owatta", "finished"],
+     ["{後|あと}", "ato", "after"],
+     ["で", "de", "(then)"],
+     ["{買|か}い{物|もの}", "kaimono", "shopping"],
+     ["を", "o", "(object)"],
+     ["しました", "shimashita", "did"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "テレビは {宿題|しゅくだい}を した ___ {見|み}ます。",
+   "options": [
+    "{後|あと}で",
+    "{前|まえ}に",
+    "ながら",
+    "まで"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "toki",
+  "pattern": "〜とき",
+  "romaji": "~ toki",
+  "meaning": "when …",
+  "form": "Verb or i-adjective + toki (とき); na-adjective + na + toki; Noun + no + toki",
+  "note": "\"When ...\": says when something happens. kodomo no toki = \"when I was a child\".",
+  "examples": [
+   {
+    "ja": "{子|こ}どものとき、 / よく / {川|かわ}で / {泳|およ}ぎました。",
+    "romaji": "kodomo no toki / yoku / kawa de / oyogimashita",
+    "en": "As a child I often swam in the river.",
+    "words": [
+     ["{子|こ}ども", "kodomo", "child"],
+     ["の", "no", "'s / of"],
+     ["とき", "toki", "when / time"],
+     ["よく", "yoku", "often"],
+     ["{川|かわ}", "kawa", "river"],
+     ["で", "de", "at / by / with"],
+     ["{泳|およ}ぎました", "oyogimashita", "swam"]
+    ]
+   },
+   {
+    "ja": "ひまなとき、 / {音楽|おんがく}を / {聞|き}きます。",
+    "romaji": "hima na toki / ongaku o / kikimasu",
+    "en": "When I am free, I listen to music.",
+    "words": [
+     ["ひま", "hima", "free (not busy)"],
+     ["な", "na", "(links adjective)"],
+     ["とき", "toki", "when / time"],
+     ["{音楽|おんがく}", "ongaku", "music"],
+     ["を", "o", "(object)"],
+     ["{聞|き}きます", "kikimasu", "listen"]
+    ]
+   },
+   {
+    "ja": "{寒|さむ}いとき、 / コートを / {着|き}ます。",
+    "romaji": "samui toki / kooto o / kimasu",
+    "en": "When it is cold, I wear a coat.",
+    "words": [
+     ["{寒|さむ}い", "samui", "cold"],
+     ["とき", "toki", "when / time"],
+     ["コート", "kooto", "coat"],
+     ["を", "o", "(object)"],
+     ["{着|き}ます", "kimasu", "wear"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{頭|あたま}が {痛|いた}い ___ 、この {薬|くすり}を {飲|の}みます。",
+   "options": [
+    "とき",
+    "まえ",
+    "あと",
+    "ながら"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kara-because",
+  "pattern": "〜から (because)",
+  "romaji": "~ kara (because)",
+  "meaning": "because …, so …",
+  "form": "Reason + kara (から), then Result",
+  "note": "\"Because ...\", \"so ...\". The reason comes first, then kara, then what happens: atsui desu kara, mado o akemashou = \"It's hot, so let's open the window\".",
+  "examples": [
+   {
+    "ja": "{時間|じかん}が / ありませんから、 / タクシーで / {行|い}きます。",
+    "romaji": "jikan ga / arimasen kara / takushii de / ikimasu",
+    "en": "I'll take a taxi because there is no time.",
+    "words": [
+     ["{時間|じかん}", "jikan", "time"],
+     ["が", "ga", "(subject)"],
+     ["ありません", "arimasen", "there isn't"],
+     ["から", "kara", "because / so"],
+     ["タクシー", "takushii", "taxi"],
+     ["で", "de", "at / by / with"],
+     ["{行|い}きます", "ikimasu", "go"]
+    ]
+   },
+   {
+    "ja": "{暑|あつ}いですから、 / {窓|まど}を / {開|あ}けましょう。",
+    "romaji": "atsui desu kara / mado o / akemashou",
+    "en": "It's hot, so let's open the window.",
+    "words": [
+     ["{暑|あつ}い", "atsui", "hot"],
+     ["です", "desu", "(polite)"],
+     ["から", "kara", "because / so"],
+     ["{窓|まど}", "mado", "window"],
+     ["を", "o", "(object)"],
+     ["{開|あ}けましょう", "akemashou", "let's open"]
+    ]
+   },
+   {
+    "ja": "{明日|あした}は / テストですから、 / {勉強|べんきょう}します。",
+    "romaji": "ashita wa / tesuto desu kara / benkyou shimasu",
+    "en": "I have a test tomorrow, so I will study.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["テスト", "tesuto", "test"],
+     ["です", "desu", "is"],
+     ["から", "kara", "because / so"],
+     ["{勉強|べんきょう}", "benkyou", "study"],
+     ["します", "shimasu", "do"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "おなかが すきました ___ 、{何|なに}か {食|た}べましょう。",
+   "options": [
+    "から",
+    "まで",
+    "に",
+    "より"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-but",
+  "pattern": "〜が、〜",
+  "romaji": "~ ga, ~",
+  "meaning": "…, but …",
+  "form": "Sentence + ga (が), Sentence",
+  "note": "\"..., but ...\": a polite \"but\" that joins two sentences. This ga is not the subject marker ga.",
+  "examples": [
+   {
+    "ja": "この{店|みせ}は / {安|やす}いですが、 / おいしくないです。",
+    "romaji": "kono mise wa / yasui desu ga / oishikunai desu",
+    "en": "This place is cheap, but the food isn't good.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{店|みせ}", "mise", "shop"],
+     ["は", "wa", "(topic)"],
+     ["{安|やす}い", "yasui", "cheap"],
+     ["です", "desu", "(polite)"],
+     ["が", "ga", "but"],
+     ["おいしくない", "oishikunai", "not tasty"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{日本語|にほんご}は / {難|むずか}しいですが、 / おもしろいです。",
+    "romaji": "nihongo wa / muzukashii desu ga / omoshiroi desu",
+    "en": "Japanese is difficult, but interesting.",
+    "words": [
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["は", "wa", "(topic)"],
+     ["{難|むずか}しい", "muzukashii", "difficult"],
+     ["です", "desu", "(polite)"],
+     ["が", "ga", "but"],
+     ["おもしろい", "omoshiroi", "interesting"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "すみませんが、 / {駅|えき}は / どこですか。",
+    "romaji": "sumimasen ga / eki wa / doko desu ka",
+    "en": "Excuse me, but where is the station?",
+    "words": [
+     ["すみません", "sumimasen", "excuse me"],
+     ["が", "ga", "but"],
+     ["{駅|えき}", "eki", "station"],
+     ["は", "wa", "(topic)"],
+     ["どこ", "doko", "where"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{部屋|へや}は {広|ひろ}いです ___ 、{駅|えき}から {遠|とお}いです。",
+   "options": [
+    "が",
+    "を",
+    "に",
+    "へ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kedo",
+  "pattern": "〜けど",
+  "romaji": "~ kedo",
+  "meaning": "…, but … (casual)",
+  "form": "Sentence + kedo (けど), Sentence",
+  "note": "A casual \"but\". It is also used to soften what you say.",
+  "examples": [
+   {
+    "ja": "{行|い}きたいけど、 / {時間|じかん}が / ない。",
+    "romaji": "ikitai kedo / jikan ga / nai",
+    "en": "I want to go, but I don't have time.",
+    "words": [
+     ["{行|い}きたい", "ikitai", "want to go"],
+     ["けど", "kedo", "but"],
+     ["{時間|じかん}", "jikan", "time"],
+     ["が", "ga", "(subject)"],
+     ["ない", "nai", "don't have"]
+    ]
+   },
+   {
+    "ja": "この{本|ほん}は / {高|たか}いけど、 / おもしろいよ。",
+    "romaji": "kono hon wa / takai kedo / omoshiroi yo",
+    "en": "This book is expensive, but it's interesting.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{本|ほん}", "hon", "book"],
+     ["は", "wa", "(topic)"],
+     ["{高|たか}い", "takai", "expensive"],
+     ["けど", "kedo", "but"],
+     ["おもしろい", "omoshiroi", "interesting"],
+     ["よ", "yo", "(you know)"]
+    ]
+   },
+   {
+    "ja": "{雨|あめ}だけど、 / {出|で}かけます。",
+    "romaji": "ame da kedo / dekakemasu",
+    "en": "It's raining, but I'm going out.",
+    "words": [
+     ["{雨|あめ}", "ame", "rain"],
+     ["だ", "da", "is (casual)"],
+     ["けど", "kedo", "but"],
+     ["{出|で}かけます", "dekakemasu", "go out"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この カレーは おいしい ___ 、ちょっと {辛|から}い。",
+   "options": [
+    "けど",
+    "から",
+    "まで",
+    "より"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "yori",
+  "pattern": "AはBより〜",
+  "romaji": "A wa B yori ~",
+  "meaning": "A is more … than B",
+  "form": "A + wa + B + yori (より) + Adjective",
+  "note": "yori (より) means \"than\". The adjective does not change: toukyou wa oosaka yori ookii desu = \"Tokyo is bigger than Osaka\".",
+  "examples": [
+   {
+    "ja": "{東京|とうきょう}は / {大阪|おおさか}より / {大|おお}きいです。",
+    "romaji": "toukyou wa / oosaka yori / ookii desu",
+    "en": "Tokyo is bigger than Osaka.",
+    "words": [
+     ["{東京|とうきょう}", "toukyou", "Tokyo"],
+     ["は", "wa", "(topic)"],
+     ["{大阪|おおさか}", "oosaka", "Osaka"],
+     ["より", "yori", "than"],
+     ["{大|おお}きい", "ookii", "big"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{今日|きょう}は / {昨日|きのう}より / {寒|さむ}いです。",
+    "romaji": "kyou wa / kinou yori / samui desu",
+    "en": "Today is colder than yesterday.",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["より", "yori", "than"],
+     ["{寒|さむ}い", "samui", "cold"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{電車|でんしゃ}は / バスより / {速|はや}いです。",
+    "romaji": "densha wa / basu yori / hayai desu",
+    "en": "The train is faster than the bus.",
+    "words": [
+     ["{電車|でんしゃ}", "densha", "train"],
+     ["は", "wa", "(topic)"],
+     ["バス", "basu", "bus"],
+     ["より", "yori", "than"],
+     ["{速|はや}い", "hayai", "fast"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{兄|あに}は {私|わたし} ___ {背|せ}が {高|たか}いです。",
+   "options": [
+    "より",
+    "まで",
+    "から",
+    "ほう"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "no-hou-ga",
+  "pattern": "AよりBのほうが〜",
+  "romaji": "A yori B no hou ga ~",
+  "meaning": "B is more … than A",
+  "form": "A + yori + B + no hou ga (のほうが) + Adjective",
+  "note": "\"B is more ... than A\". It puts the focus on the winner, B. hou means \"side\": \"B's side is more ...\".",
+  "examples": [
+   {
+    "ja": "バスより / {自転車|じてんしゃ}のほうが / {便利|べんり}です。",
+    "romaji": "basu yori / jitensha no hou ga / benri desu",
+    "en": "A bike is handier than the bus.",
+    "words": [
+     ["バス", "basu", "bus"],
+     ["より", "yori", "than"],
+     ["{自転車|じてんしゃ}", "jitensha", "bicycle"],
+     ["の", "no", "(the)"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["{便利|べんり}", "benri", "handy"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "{夏|なつ}より / {冬|ふゆ}のほうが / {好|す}きです。",
+    "romaji": "natsu yori / fuyu no hou ga / suki desu",
+    "en": "I like winter more than summer.",
+    "words": [
+     ["{夏|なつ}", "natsu", "summer"],
+     ["より", "yori", "than"],
+     ["{冬|ふゆ}", "fuyu", "winter"],
+     ["の", "no", "(the)"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "コーヒーより / お{茶|ちゃ}のほうが / いいです。",
+    "romaji": "koohii yori / ocha no hou ga / ii desu",
+    "en": "I'd rather have tea than coffee.",
+    "words": [
+     ["コーヒー", "koohii", "coffee"],
+     ["より", "yori", "than"],
+     ["お{茶|ちゃ}", "ocha", "tea"],
+     ["の", "no", "(the)"],
+     ["ほう", "hou", "side / way"],
+     ["が", "ga", "(subject)"],
+     ["いい", "ii", "good / OK"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{肉|にく}より {魚|さかな}の ___ が {好|す}きです。",
+   "options": [
+    "ほう",
+    "より",
+    "まで",
+    "とき"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ichiban",
+  "pattern": "〜でいちばん〜",
+  "romaji": "~ de ichiban ~",
+  "meaning": "the most … in / of …",
+  "form": "Group + de (で) + ichiban (いちばん) + Adjective",
+  "note": "ichiban means \"number one\", \"the most\". de marks the group: kurasu de ichiban = \"the most in the class\".",
+  "examples": [
+   {
+    "ja": "クラスで / {田中|たなか}さんが / いちばん / {背|せ}が{高|たか}いです。",
+    "romaji": "kurasu de / tanaka san ga / ichiban / se ga takai desu",
+    "en": "Tanaka is the tallest in the class.",
+    "words": [
+     ["クラス", "kurasu", "class"],
+     ["で", "de", "in / among"],
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["が", "ga", "(subject)"],
+     ["いちばん", "ichiban", "most"],
+     ["{背|せ}", "se", "height"],
+     ["が", "ga", "(subject)"],
+     ["{高|たか}い", "takai", "tall"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{日本|にほん}で / いちばん{高|たか}い{山|やま}は / {富士山|ふじさん}です。",
+    "romaji": "nihon de / ichiban takai yama wa / fujisan desu",
+    "en": "The highest mountain in Japan is Mt. Fuji.",
+    "words": [
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["で", "de", "in / among"],
+     ["いちばん", "ichiban", "most"],
+     ["{高|たか}い", "takai", "high"],
+     ["{山|やま}", "yama", "mountain"],
+     ["は", "wa", "(topic)"],
+     ["{富士山|ふじさん}", "fujisan", "Mt. Fuji"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "くだものの{中|なか}で / {何|なに}が / いちばん / {好|す}きですか。",
+    "romaji": "kudamono no naka de / nani ga / ichiban / suki desu ka",
+    "en": "Which fruit do you like best?",
+    "words": [
+     ["くだもの", "kudamono", "fruit"],
+     ["の", "no", "'s / of"],
+     ["{中|なか}", "naka", "inside"],
+     ["で", "de", "in / among"],
+     ["{何|なに}", "nani", "what"],
+     ["が", "ga", "(subject)"],
+     ["いちばん", "ichiban", "most"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{家族|かぞく}で {父|ちち}が ___ {早|はや}く {起|お}きます。",
+   "options": [
+    "いちばん",
+    "より",
+    "ほう",
+    "まで"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "dochira",
+  "pattern": "AとBとどちらが〜",
+  "romaji": "A to B to dochira ga ~",
+  "meaning": "which is more …, A or B?",
+  "form": "A + to + B + to + dochira ga (どちらが) + Adjective + desu ka",
+  "note": "\"Which is more ..., A or B?\". dochira means \"which (of two)\". Answer with ~ no hou ga.",
+  "examples": [
+   {
+    "ja": "{犬|いぬ}と{猫|ねこ}と / どちらが / {好|す}きですか。",
+    "romaji": "inu to neko to / dochira ga / suki desu ka",
+    "en": "Which do you like better, dogs or cats?",
+    "words": [
+     ["{犬|いぬ}", "inu", "dog"],
+     ["と", "to", "and"],
+     ["{猫|ねこ}", "neko", "cat"],
+     ["と", "to", "and"],
+     ["どちら", "dochira", "which"],
+     ["が", "ga", "(subject)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "バスと{電車|でんしゃ}と / どちらが / {速|はや}いですか。",
+    "romaji": "basu to densha to / dochira ga / hayai desu ka",
+    "en": "Which is faster, the bus or the train?",
+    "words": [
+     ["バス", "basu", "bus"],
+     ["と", "to", "and"],
+     ["{電車|でんしゃ}", "densha", "train"],
+     ["と", "to", "and"],
+     ["どちら", "dochira", "which"],
+     ["が", "ga", "(subject)"],
+     ["{速|はや}い", "hayai", "fast"],
+     ["です", "desu", "(polite)"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{夏|なつ}と{冬|ふゆ}と / どちらが / {好|す}きですか。",
+    "romaji": "natsu to fuyu to / dochira ga / suki desu ka",
+    "en": "Which do you prefer, summer or winter?",
+    "words": [
+     ["{夏|なつ}", "natsu", "summer"],
+     ["と", "to", "and"],
+     ["{冬|ふゆ}", "fuyu", "winter"],
+     ["と", "to", "and"],
+     ["どちら", "dochira", "which"],
+     ["が", "ga", "(subject)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "コーヒーと {紅茶|こうちゃ}と ___ が いいですか。",
+   "options": [
+    "どちら",
+    "どこ",
+    "だれ",
+    "いつ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mada-te-imasen",
+  "pattern": "まだ〜ていません",
+  "romaji": "mada ~ te imasen",
+  "meaning": "have not … yet",
+  "form": "mada (まだ) + Verb te-form + imasen (いません)",
+  "note": "\"Have not ... yet\": something that has not happened yet. mada mite imasen = \"I haven't seen it yet\".",
+  "examples": [
+   {
+    "ja": "{宿題|しゅくだい}は / まだ / {終|お}わっていません。",
+    "romaji": "shukudai wa / mada / owatte imasen",
+    "en": "My homework isn't finished yet.",
+    "words": [
+     ["{宿題|しゅくだい}", "shukudai", "homework"],
+     ["は", "wa", "(topic)"],
+     ["まだ", "mada", "(not) yet"],
+     ["{終|お}わって", "owatte", "finish"],
+     ["いません", "imasen", "isn't (-ing)"]
+    ]
+   },
+   {
+    "ja": "その{映画|えいが}は / まだ / {見|み}ていません。",
+    "romaji": "sono eiga wa / mada / mite imasen",
+    "en": "I haven't seen that movie yet.",
+    "words": [
+     ["その", "sono", "that"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["は", "wa", "(topic)"],
+     ["まだ", "mada", "(not) yet"],
+     ["{見|み}て", "mite", "seen"],
+     ["いません", "imasen", "isn't (-ing)"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんは / まだ / {来|き}ていません。",
+    "romaji": "tanaka san wa / mada / kite imasen",
+    "en": "Mr. Tanaka hasn't come yet.",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["まだ", "mada", "(not) yet"],
+     ["{来|き}て", "kite", "come"],
+     ["いません", "imasen", "isn't (-ing)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: もう {昼|ひる}ご{飯|はん}を {食|た}べましたか。 B: いいえ、まだ ___ 。",
+   "options": [
+    "{食|た}べていません",
+    "{食|た}べました",
+    "{食|た}べませんでした",
+    "{食|た}べましょう"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "mou",
+  "pattern": "もう〜ました",
+  "romaji": "mou ~ mashita",
+  "meaning": "already did …",
+  "form": "mou (もう) + Verb in mashita",
+  "note": "mou means \"already\": mou tabemashita = \"I already ate\". To answer \"not yet\", say mada desu.",
+  "examples": [
+   {
+    "ja": "もう / {昼|ひる}ご{飯|はん}を / {食|た}べました。",
+    "romaji": "mou / hirugohan o / tabemashita",
+    "en": "I already ate lunch.",
+    "words": [
+     ["もう", "mou", "already"],
+     ["{昼|ひる}ご{飯|はん}", "hirugohan", "lunch"],
+     ["を", "o", "(object)"],
+     ["{食|た}べました", "tabemashita", "ate"]
+    ]
+   },
+   {
+    "ja": "{電車|でんしゃ}は / もう / {出|で}ました。",
+    "romaji": "densha wa / mou / demashita",
+    "en": "The train has already left.",
+    "words": [
+     ["{電車|でんしゃ}", "densha", "train"],
+     ["は", "wa", "(topic)"],
+     ["もう", "mou", "already"],
+     ["{出|で}ました", "demashita", "left"]
+    ]
+   },
+   {
+    "ja": "もう / {宿題|しゅくだい}を / しましたか。",
+    "romaji": "mou / shukudai o / shimashita ka",
+    "en": "Have you done your homework already?",
+    "words": [
+     ["もう", "mou", "already"],
+     ["{宿題|しゅくだい}", "shukudai", "homework"],
+     ["を", "o", "(object)"],
+     ["しました", "shimashita", "did"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: {新|あたら}しい {映画|えいが}を ___ {見|み}ましたか。 B: はい、{見|み}ました。",
+   "options": [
+    "もう",
+    "まだ",
+    "あまり",
+    "ぜんぜん"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "naru",
+  "pattern": "〜になります・〜くなります",
+  "romaji": "~ ni narimasu / ~ ku narimasu",
+  "meaning": "become …",
+  "form": "Noun or na-adjective + ni narimasu (になります); i-adjective without the last i + ku narimasu (くなります)",
+  "note": "\"Become ...\": talks about a change. haru ni narimashita = \"Spring has come\", atsuku narimasu = \"It gets hot\".",
+  "examples": [
+   {
+    "ja": "{春|はる}に / なりました。",
+    "romaji": "haru ni / narimashita",
+    "en": "Spring has come.",
+    "words": [
+     ["{春|はる}", "haru", "spring"],
+     ["に", "ni", "(into)"],
+     ["なりました", "narimashita", "became"]
+    ]
+   },
+   {
+    "ja": "{部屋|へや}が / きれいに / なりました。",
+    "romaji": "heya ga / kirei ni / narimashita",
+    "en": "The room became clean.",
+    "words": [
+     ["{部屋|へや}", "heya", "room"],
+     ["が", "ga", "(subject)"],
+     ["きれい", "kirei", "clean"],
+     ["に", "ni", "(into)"],
+     ["なりました", "narimashita", "became"]
+    ]
+   },
+   {
+    "ja": "だんだん / {暑|あつ}く / なりますね。",
+    "romaji": "dandan / atsuku / narimasu ne",
+    "en": "It's getting hotter, isn't it?",
+    "words": [
+     ["だんだん", "dandan", "gradually"],
+     ["{暑|あつ}く", "atsuku", "hot"],
+     ["なります", "narimasu", "become"],
+     ["ね", "ne", "(right?)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{私|わたし}は {先生|せんせい} ___ なりたいです。",
+   "options": [
+    "に",
+    "が",
+    "を",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "deshou",
+  "pattern": "〜でしょう",
+  "romaji": "~ deshou",
+  "meaning": "probably …",
+  "form": "Plain verb, adjective or noun + deshou (でしょう)",
+  "note": "\"Probably ...\": a guess. Weather forecasts use it a lot: ashita wa ame deshou = \"It will probably rain tomorrow\".",
+  "examples": [
+   {
+    "ja": "{明日|あした}は / {雨|あめ}でしょう。",
+    "romaji": "ashita wa / ame deshou",
+    "en": "It will probably rain tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["{雨|あめ}", "ame", "rain"],
+     ["でしょう", "deshou", "probably"]
+    ]
+   },
+   {
+    "ja": "{山|やま}は / {寒|さむ}いでしょう。",
+    "romaji": "yama wa / samui deshou",
+    "en": "It is probably cold in the mountains.",
+    "words": [
+     ["{山|やま}", "yama", "mountain"],
+     ["は", "wa", "(topic)"],
+     ["{寒|さむ}い", "samui", "cold"],
+     ["でしょう", "deshou", "probably"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんも / {来|く}るでしょう。",
+    "romaji": "tanaka san mo / kuru deshou",
+    "en": "Mr. Tanaka will probably come too.",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["も", "mo", "too / also"],
+     ["{来|く}る", "kuru", "come"],
+     ["でしょう", "deshou", "probably"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{午後|ごご}は {晴|は}れる ___ 。",
+   "options": [
+    "でしょう",
+    "ましょう",
+    "ください",
+    "ません"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "koto-ga-dekiru",
+  "pattern": "〜ことができます",
+  "romaji": "~ koto ga dekimasu",
+  "meaning": "can …",
+  "form": "Verb dictionary form + koto ga dekimasu (ことができます)",
+  "note": "\"Can ...\": what someone is able to do. koto turns the verb into a noun (\"swimming\"). With a noun, just say Noun + ga dekimasu.",
+  "examples": [
+   {
+    "ja": "{私|わたし}は / {泳|およ}ぐことが / できます。",
+    "romaji": "watashi wa / oyogu koto ga / dekimasu",
+    "en": "I can swim.",
+    "words": [
+     ["{私|わたし}", "watashi", "I"],
+     ["は", "wa", "(topic)"],
+     ["{泳|およ}ぐ", "oyogu", "swim"],
+     ["こと", "koto", "(-ing)"],
+     ["が", "ga", "(subject)"],
+     ["できます", "dekimasu", "can"]
+    ]
+   },
+   {
+    "ja": "ここで / {切符|きっぷ}を{買|か}うことが / できます。",
+    "romaji": "koko de / kippu o kau koto ga / dekimasu",
+    "en": "You can buy tickets here.",
+    "words": [
+     ["ここ", "koko", "here"],
+     ["で", "de", "at / by / with"],
+     ["{切符|きっぷ}", "kippu", "ticket"],
+     ["を", "o", "(object)"],
+     ["{買|か}う", "kau", "buy"],
+     ["こと", "koto", "(-ing)"],
+     ["が", "ga", "(subject)"],
+     ["できます", "dekimasu", "can"]
+    ]
+   },
+   {
+    "ja": "{兄|あに}は / {車|くるま}を{運転|うんてん}することが / できません。",
+    "romaji": "ani wa / kuruma o unten suru koto ga / dekimasen",
+    "en": "My older brother can't drive.",
+    "words": [
+     ["{兄|あに}", "ani", "(my) older brother"],
+     ["は", "wa", "(topic)"],
+     ["{車|くるま}", "kuruma", "car"],
+     ["を", "o", "(object)"],
+     ["{運転|うんてん}", "unten", "driving"],
+     ["する", "suru", "do"],
+     ["こと", "koto", "(-ing)"],
+     ["が", "ga", "(subject)"],
+     ["できません", "dekimasen", "can't"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "リンさんは ピアノを ___ ことが できます。",
+   "options": [
+    "{弾|ひ}く",
+    "{弾|ひ}いて",
+    "{弾|ひ}き",
+    "{弾|ひ}いた"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "counters",
+  "pattern": "〜つ・〜{人|にん}・〜{枚|まい}",
+  "romaji": "~ tsu / ~ nin / ~ mai",
+  "meaning": "counters (how many)",
+  "form": "Noun + o / ga + Number with counter + Verb",
+  "note": "Japanese counts with a word that fits the thing: ~tsu for general things, ~nin for people, ~mai for flat things. The number comes after the noun, with no particle: ringo o mittsu = \"three apples\".",
+  "examples": [
+   {
+    "ja": "りんごを / {三|みっ}つ / ください。",
+    "romaji": "ringo o / mittsu / kudasai",
+    "en": "Three apples, please.",
+    "words": [
+     ["りんご", "ringo", "apple"],
+     ["を", "o", "(object)"],
+     ["{三|みっ}つ", "mittsu", "three (things)"],
+     ["ください", "kudasai", "please"]
+    ]
+   },
+   {
+    "ja": "{教室|きょうしつ}に / {学生|がくせい}が / {五人|ごにん} / います。",
+    "romaji": "kyoushitsu ni / gakusei ga / gonin / imasu",
+    "en": "There are five students in the classroom.",
+    "words": [
+     ["{教室|きょうしつ}", "kyoushitsu", "classroom"],
+     ["に", "ni", "at / to / in"],
+     ["{学生|がくせい}", "gakusei", "student"],
+     ["が", "ga", "(subject)"],
+     ["{五人|ごにん}", "gonin", "five people"],
+     ["います", "imasu", "there is (someone)"]
+    ]
+   },
+   {
+    "ja": "{切手|きって}を / {二枚|にまい} / {買|か}いました。",
+    "romaji": "kitte o / nimai / kaimashita",
+    "en": "I bought two stamps.",
+    "words": [
+     ["{切手|きって}", "kitte", "stamp"],
+     ["を", "o", "(object)"],
+     ["{二枚|にまい}", "nimai", "two (flat things)"],
+     ["{買|か}いました", "kaimashita", "bought"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{家族|かぞく}は {四|よ} ___ です。",
+   "options": [
+    "{人|にん}",
+    "{枚|まい}",
+    "{本|ほん}",
+    "{台|だい}"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "dake",
+  "pattern": "〜だけ",
+  "romaji": "~ dake",
+  "meaning": "only, just",
+  "form": "Noun or Number + dake (だけ)",
+  "note": "dake means \"only\" or \"just\": mizu dake = \"only water\", hitotsu dake = \"just one\".",
+  "examples": [
+   {
+    "ja": "{水|みず}だけ / {飲|の}みました。",
+    "romaji": "mizu dake / nomimashita",
+    "en": "I only drank water.",
+    "words": [
+     ["{水|みず}", "mizu", "water"],
+     ["だけ", "dake", "only"],
+     ["{飲|の}みました", "nomimashita", "drank"]
+    ]
+   },
+   {
+    "ja": "ひらがなだけ / {読|よ}むことが / できます。",
+    "romaji": "hiragana dake / yomu koto ga / dekimasu",
+    "en": "I can only read hiragana.",
+    "words": [
+     ["ひらがな", "hiragana", "hiragana"],
+     ["だけ", "dake", "only"],
+     ["{読|よ}む", "yomu", "read"],
+     ["こと", "koto", "(-ing)"],
+     ["が", "ga", "(subject)"],
+     ["できます", "dekimasu", "can"]
+    ]
+   },
+   {
+    "ja": "{一|ひと}つだけ / ください。",
+    "romaji": "hitotsu dake / kudasai",
+    "en": "Just one, please.",
+    "words": [
+     ["{一|ひと}つ", "hitotsu", "one (thing)"],
+     ["だけ", "dake", "only"],
+     ["ください", "kudasai", "please"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{今日|きょう}は {十分|じゅっぷん} ___ {休|やす}みました。",
+   "options": [
+    "だけ",
+    "から",
+    "を",
+    "より"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ne",
+  "pattern": "〜ね",
+  "romaji": "~ ne",
+  "meaning": "…, isn't it? / right?",
+  "form": "Sentence + ne (ね)",
+  "note": "Like \"..., isn't it?\" or \"right?\": asks the listener to agree, or shares a feeling.",
+  "examples": [
+   {
+    "ja": "{今日|きょう}は / いい{天気|てんき}ですね。",
+    "romaji": "kyou wa / ii tenki desu ne",
+    "en": "Nice weather today, isn't it?",
+    "words": [
+     ["{今日|きょう}", "kyou", "today"],
+     ["は", "wa", "(topic)"],
+     ["いい", "ii", "good / OK"],
+     ["{天気|てんき}", "tenki", "weather"],
+     ["です", "desu", "is"],
+     ["ね", "ne", "(right?)"]
+    ]
+   },
+   {
+    "ja": "この{料理|りょうり}、 / おいしいですね。",
+    "romaji": "kono ryouri / oishii desu ne",
+    "en": "This food is delicious, isn't it?",
+    "words": [
+     ["この", "kono", "this"],
+     ["{料理|りょうり}", "ryouri", "food"],
+     ["おいしい", "oishii", "tasty"],
+     ["です", "desu", "(polite)"],
+     ["ね", "ne", "(right?)"]
+    ]
+   },
+   {
+    "ja": "{明日|あした}は / {休|やす}みですね。",
+    "romaji": "ashita wa / yasumi desu ne",
+    "en": "Tomorrow is a day off, right?",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["{休|やす}み", "yasumi", "day off"],
+     ["です", "desu", "is"],
+     ["ね", "ne", "(right?)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: {暑|あつ}いです ___ 。 B: ええ、ほんとうに {暑|あつ}いですね。",
+   "options": [
+    "ね",
+    "を",
+    "に",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "yo",
+  "pattern": "〜よ",
+  "romaji": "~ yo",
+  "meaning": "(I tell you) …",
+  "form": "Sentence + yo (よ)",
+  "note": "Like \"you know\" or \"I tell you\": gives the listener new information or a reminder.",
+  "examples": [
+   {
+    "ja": "この{本|ほん}、 / おもしろいですよ。",
+    "romaji": "kono hon / omoshiroi desu yo",
+    "en": "This book is interesting, you know.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{本|ほん}", "hon", "book"],
+     ["おもしろい", "omoshiroi", "interesting"],
+     ["です", "desu", "(polite)"],
+     ["よ", "yo", "(you know)"]
+    ]
+   },
+   {
+    "ja": "もう / {八時|はちじ}ですよ。",
+    "romaji": "mou / hachiji desu yo",
+    "en": "It's already eight o'clock!",
+    "words": [
+     ["もう", "mou", "already"],
+     ["{八時|はちじ}", "hachiji", "eight o'clock"],
+     ["です", "desu", "is"],
+     ["よ", "yo", "(you know)"]
+    ]
+   },
+   {
+    "ja": "あそこに / {郵便局|ゆうびんきょく}が / ありますよ。",
+    "romaji": "asoko ni / yuubinkyoku ga / arimasu yo",
+    "en": "There's a post office over there.",
+    "words": [
+     ["あそこ", "asoko", "over there"],
+     ["に", "ni", "at / to / in"],
+     ["{郵便局|ゆうびんきょく}", "yuubinkyoku", "post office"],
+     ["が", "ga", "(subject)"],
+     ["あります", "arimasu", "there is"],
+     ["よ", "yo", "(you know)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: {傘|かさ}が ありません。 B: {私|わたし}の {傘|かさ}が あります ___ 。どうぞ。",
+   "options": [
+    "よ",
+    "を",
+    "に",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "question-ga",
+  "pattern": "Question word + が",
+  "romaji": "Question word + ga",
+  "meaning": "who / what … (as the subject)",
+  "form": "dare / nani / dore (だれ・なに・どれ) + ga (が)",
+  "note": "When a question word is the subject (\"who came?\"), it takes ga, never wa. The answer uses ga too.",
+  "examples": [
+   {
+    "ja": "だれが / {窓|まど}を / {開|あ}けましたか。",
+    "romaji": "dare ga / mado o / akemashita ka",
+    "en": "Who opened the window?",
+    "words": [
+     ["だれ", "dare", "who"],
+     ["が", "ga", "(subject)"],
+     ["{窓|まど}", "mado", "window"],
+     ["を", "o", "(object)"],
+     ["{開|あ}けました", "akemashita", "opened"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "どれが / あなたの{傘|かさ}ですか。",
+    "romaji": "dore ga / anata no kasa desu ka",
+    "en": "Which one is your umbrella?",
+    "words": [
+     ["どれ", "dore", "which one"],
+     ["が", "ga", "(subject)"],
+     ["あなた", "anata", "you"],
+     ["の", "no", "'s / of"],
+     ["{傘|かさ}", "kasa", "umbrella"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{何|なに}が / いちばん / {好|す}きですか。",
+    "romaji": "nani ga / ichiban / suki desu ka",
+    "en": "What do you like most?",
+    "words": [
+     ["{何|なに}", "nani", "what"],
+     ["が", "ga", "(subject)"],
+     ["いちばん", "ichiban", "most"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: だれ ___ {来|き}ましたか。 B: {山田|やまだ}さんが {来|き}ました。",
+   "options": [
+    "が",
+    "は",
+    "を",
+    "で"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "donna",
+  "pattern": "どんな + Noun",
+  "romaji": "donna + Noun",
+  "meaning": "what kind of …",
+  "form": "donna (どんな) + Noun",
+  "note": "\"What kind of ...\": asks about the kind or quality of something. donna hito = \"what kind of person\".",
+  "examples": [
+   {
+    "ja": "どんな{音楽|おんがく}を / {聞|き}きますか。",
+    "romaji": "donna ongaku o / kikimasu ka",
+    "en": "What kind of music do you listen to?",
+    "words": [
+     ["どんな", "donna", "what kind of"],
+     ["{音楽|おんがく}", "ongaku", "music"],
+     ["を", "o", "(object)"],
+     ["{聞|き}きます", "kikimasu", "listen"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{新|あたら}しい{先生|せんせい}は / どんな{人|ひと}ですか。",
+    "romaji": "atarashii sensei wa / donna hito desu ka",
+    "en": "What is the new teacher like?",
+    "words": [
+     ["{新|あたら}しい", "atarashii", "new"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["は", "wa", "(topic)"],
+     ["どんな", "donna", "what kind of"],
+     ["{人|ひと}", "hito", "person"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "どんな{映画|えいが}が / {好|す}きですか。",
+    "romaji": "donna eiga ga / suki desu ka",
+    "en": "What kind of movies do you like?",
+    "words": [
+     ["どんな", "donna", "what kind of"],
+     ["{映画|えいが}", "eiga", "movie"],
+     ["が", "ga", "(subject)"],
+     ["{好|す}き", "suki", "like"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{大阪|おおさか}は ___ {町|まち}ですか。",
+   "options": [
+    "どんな",
+    "どう",
+    "どれ",
+    "どこ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "dou",
+  "pattern": "〜はどうですか",
+  "romaji": "~ wa dou desu ka",
+  "meaning": "how is …? / how about …?",
+  "form": "Noun + wa dou desu ka (はどうですか)",
+  "note": "\"How is ...?\" or \"How about ...?\": asks for an opinion or makes a suggestion. ikaga desu ka is more polite.",
+  "examples": [
+   {
+    "ja": "{日本|にほん}の{生活|せいかつ}は / どうですか。",
+    "romaji": "nihon no seikatsu wa / dou desu ka",
+    "en": "How is life in Japan?",
+    "words": [
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["の", "no", "'s / of"],
+     ["{生活|せいかつ}", "seikatsu", "life"],
+     ["は", "wa", "(topic)"],
+     ["どう", "dou", "how"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{明日|あした}は / どうですか。",
+    "romaji": "ashita wa / dou desu ka",
+    "en": "How about tomorrow?",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["は", "wa", "(topic)"],
+     ["どう", "dou", "how"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "コーヒーは / いかがですか。",
+    "romaji": "koohii wa / ikaga desu ka",
+    "en": "Would you care for some coffee?",
+    "words": [
+     ["コーヒー", "koohii", "coffee"],
+     ["は", "wa", "(topic)"],
+     ["いかが", "ikaga", "how (polite)"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{新|あたら}しい {仕事|しごと}は ___ ですか。",
+   "options": [
+    "どう",
+    "どんな",
+    "どれ",
+    "だれ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "doushite",
+  "pattern": "どうして〜か",
+  "romaji": "doushite ~ ka",
+  "meaning": "why …?",
+  "form": "doushite (どうして) + Sentence + ka",
+  "note": "\"Why ...?\". naze means the same. Answer with ~ kara desu = \"because ...\".",
+  "examples": [
+   {
+    "ja": "どうして / {昨日|きのう} / {休|やす}みましたか。",
+    "romaji": "doushite / kinou / yasumimashita ka",
+    "en": "Why were you absent yesterday?",
+    "words": [
+     ["どうして", "doushite", "why"],
+     ["{昨日|きのう}", "kinou", "yesterday"],
+     ["{休|やす}みました", "yasumimashita", "were absent"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "どうして / {日本語|にほんご}を / {勉強|べんきょう}しますか。",
+    "romaji": "doushite / nihongo o / benkyou shimasu ka",
+    "en": "Why do you study Japanese?",
+    "words": [
+     ["どうして", "doushite", "why"],
+     ["{日本語|にほんご}", "nihongo", "Japanese (language)"],
+     ["を", "o", "(object)"],
+     ["{勉強|べんきょう}", "benkyou", "study"],
+     ["します", "shimasu", "do"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{頭|あたま}が / {痛|いた}かった / からです。",
+    "romaji": "atama ga / itakatta / kara desu",
+    "en": "Because I had a headache.",
+    "words": [
+     ["{頭|あたま}", "atama", "head"],
+     ["が", "ga", "(subject)"],
+     ["{痛|いた}かった", "itakatta", "hurt"],
+     ["から", "kara", "because"],
+     ["です", "desu", "is"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: ___ {遅|おく}れましたか。 B: バスが {来|こ}なかったからです。",
+   "options": [
+    "どうして",
+    "どこ",
+    "どれ",
+    "だれ"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ni-au-noru",
+  "pattern": "〜に{会|あ}います・〜に{乗|の}ります",
+  "romaji": "~ ni aimasu / ~ ni norimasu",
+  "meaning": "meet (someone), get on (a vehicle)",
+  "form": "Person + ni (に) + aimasu; Vehicle + ni (に) + norimasu",
+  "note": "aimasu (meet) and norimasu (get on, ride) take ni, not o: sensei ni aimashita = \"I met the teacher\".",
+  "examples": [
+   {
+    "ja": "{駅|えき}で / {先生|せんせい}に / {会|あ}いました。",
+    "romaji": "eki de / sensei ni / aimashita",
+    "en": "I met my teacher at the station.",
+    "words": [
+     ["{駅|えき}", "eki", "station"],
+     ["で", "de", "at / by / with"],
+     ["{先生|せんせい}", "sensei", "teacher"],
+     ["に", "ni", "(meet / ride + に)"],
+     ["{会|あ}いました", "aimashita", "met"]
+    ]
+   },
+   {
+    "ja": "{毎朝|まいあさ} / {電車|でんしゃ}に / {乗|の}ります。",
+    "romaji": "maiasa / densha ni / norimasu",
+    "en": "I take the train every morning.",
+    "words": [
+     ["{毎朝|まいあさ}", "maiasa", "every morning"],
+     ["{電車|でんしゃ}", "densha", "train"],
+     ["に", "ni", "(meet / ride + に)"],
+     ["{乗|の}ります", "norimasu", "ride"]
+    ]
+   },
+   {
+    "ja": "{明日|あした} / {友達|ともだち}に / {会|あ}います。",
+    "romaji": "ashita / tomodachi ni / aimasu",
+    "en": "I will meet a friend tomorrow.",
+    "words": [
+     ["{明日|あした}", "ashita", "tomorrow"],
+     ["{友達|ともだち}", "tomodachi", "friend"],
+     ["に", "ni", "(meet / ride + に)"],
+     ["{会|あ}います", "aimasu", "meet"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{東京駅|とうきょうえき}で {新幹線|しんかんせん} ___ {乗|の}りました。",
+   "options": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "kute-de",
+  "pattern": "〜くて・〜で",
+  "romaji": "~ kute / ~ de",
+  "meaning": "… and … (joining descriptions)",
+  "form": "i-adjective without the last i + kute (くて); na-adjective or Noun + de (で)",
+  "note": "\"... and ...\" for descriptions: joins two in one sentence. hirokute akarui = \"big and bright\", shinsetsu de omoshiroi = \"kind and funny\".",
+  "examples": [
+   {
+    "ja": "この{部屋|へや}は / {広|ひろ}くて / {明|あか}るいです。",
+    "romaji": "kono heya wa / hirokute / akarui desu",
+    "en": "This room is big and bright.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{部屋|へや}", "heya", "room"],
+     ["は", "wa", "(topic)"],
+     ["{広|ひろ}くて", "hirokute", "big and"],
+     ["{明|あか}るい", "akarui", "bright"],
+     ["です", "desu", "(polite)"]
+    ]
+   },
+   {
+    "ja": "{田中|たなか}さんは / {親切|しんせつ}で / おもしろい{人|ひと}です。",
+    "romaji": "tanaka san wa / shinsetsu de / omoshiroi hito desu",
+    "en": "Mr. Tanaka is a kind and funny person.",
+    "words": [
+     ["{田中|たなか}", "tanaka", "Tanaka"],
+     ["さん", "san", "Mr. / Ms."],
+     ["は", "wa", "(topic)"],
+     ["{親切|しんせつ}", "shinsetsu", "kind"],
+     ["で", "de", "and"],
+     ["おもしろい", "omoshiroi", "interesting"],
+     ["{人|ひと}", "hito", "person"],
+     ["です", "desu", "is"]
+    ]
+   },
+   {
+    "ja": "この{店|みせ}は / {安|やす}くて / おいしいです。",
+    "romaji": "kono mise wa / yasukute / oishii desu",
+    "en": "This place is cheap and good.",
+    "words": [
+     ["この", "kono", "this"],
+     ["{店|みせ}", "mise", "shop"],
+     ["は", "wa", "(topic)"],
+     ["{安|やす}くて", "yasukute", "cheap and"],
+     ["おいしい", "oishii", "tasty"],
+     ["です", "desu", "(polite)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "この かばんは ___ じょうぶです。",
+   "options": [
+    "{軽|かる}くて",
+    "{軽|かる}いで",
+    "{軽|かる}いくて",
+    "{軽|かる}くで"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "itsu",
+  "pattern": "いつ",
+  "romaji": "itsu",
+  "meaning": "when",
+  "form": "itsu (いつ) + Verb + ka",
+  "note": "itsu means \"when\" and asks about time. It takes no ni.",
+  "examples": [
+   {
+    "ja": "いつ / {日本|にほん}へ / {来|き}ましたか。",
+    "romaji": "itsu / nihon e / kimashita ka",
+    "en": "When did you come to Japan?",
+    "words": [
+     ["いつ", "itsu", "when"],
+     ["{日本|にほん}", "nihon", "Japan"],
+     ["へ", "e", "to"],
+     ["{来|き}ました", "kimashita", "came"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "{誕生日|たんじょうび}は / いつですか。",
+    "romaji": "tanjoubi wa / itsu desu ka",
+    "en": "When is your birthday?",
+    "words": [
+     ["{誕生日|たんじょうび}", "tanjoubi", "birthday"],
+     ["は", "wa", "(topic)"],
+     ["いつ", "itsu", "when"],
+     ["です", "desu", "is"],
+     ["か", "ka", "(question)"]
+    ]
+   },
+   {
+    "ja": "いつ / {国|くに}へ / {帰|かえ}りますか。",
+    "romaji": "itsu / kuni e / kaerimasu ka",
+    "en": "When will you go back to your country?",
+    "words": [
+     ["いつ", "itsu", "when"],
+     ["{国|くに}", "kuni", "home country"],
+     ["へ", "e", "to"],
+     ["{帰|かえ}ります", "kaerimasu", "go home"],
+     ["か", "ka", "(question)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "A: ___ {東京|とうきょう}へ {行|い}きますか。 B: {来週|らいしゅう} {行|い}きます。",
+   "options": [
+    "いつ",
+    "どこ",
+    "だれ",
+    "いくら"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "nanimo",
+  "pattern": "{何|なに}も〜ません",
+  "romaji": "nani mo ~ masen",
+  "meaning": "nothing, not anything",
+  "form": "nani mo / dare mo / doko e mo (なにも・だれも・どこへも) + negative verb",
+  "note": "A question word + mo with a negative verb means \"none at all\": nani mo tabemasen deshita = \"I didn't eat anything\".",
+  "examples": [
+   {
+    "ja": "{今朝|けさ}は / {何|なに}も / {食|た}べませんでした。",
+    "romaji": "kesa wa / nani mo / tabemasen deshita",
+    "en": "I didn't eat anything this morning.",
+    "words": [
+     ["{今朝|けさ}", "kesa", "this morning"],
+     ["は", "wa", "(topic)"],
+     ["{何|なに}", "nani", "what (+ も = nothing)"],
+     ["も", "mo", "(not) any-"],
+     ["{食|た}べません", "tabemasen", "don't eat"],
+     ["でした", "deshita", "(past)"]
+    ]
+   },
+   {
+    "ja": "{教室|きょうしつ}に / だれも / いません。",
+    "romaji": "kyoushitsu ni / dare mo / imasen",
+    "en": "There is nobody in the classroom.",
+    "words": [
+     ["{教室|きょうしつ}", "kyoushitsu", "classroom"],
+     ["に", "ni", "at / to / in"],
+     ["だれ", "dare", "who (+ も = nobody)"],
+     ["も", "mo", "(not) any-"],
+     ["いません", "imasen", "there isn't (anyone)"]
+    ]
+   },
+   {
+    "ja": "{日曜日|にちようび}は / どこへも / {行|い}きませんでした。",
+    "romaji": "nichiyoubi wa / doko e mo / ikimasen deshita",
+    "en": "I didn't go anywhere on Sunday.",
+    "words": [
+     ["{日曜日|にちようび}", "nichiyoubi", "Sunday"],
+     ["は", "wa", "(topic)"],
+     ["どこ", "doko", "where (+ も = nowhere)"],
+     ["へ", "e", "to"],
+     ["も", "mo", "(not) any-"],
+     ["{行|い}きません", "ikimasen", "don't go"],
+     ["でした", "deshita", "(past)"]
+    ]
+   }
+  ],
+  "blank": {
+   "ja": "{冷蔵庫|れいぞうこ}に {何|なに} ___ ありません。",
+   "options": [
+    "も",
+    "が",
+    "を",
+    "に"
+   ],
+   "answer": 0
+  }
+ }
+]

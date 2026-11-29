@@ -1,0 +1,167 @@
+import 'package:flutter/cupertino.dart' show CupertinoPageTransition, CupertinoPageTransitionsBuilder;
+import 'package:flutter/foundation.dart' show defaultTargetPlatform;
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+
+import 'core/api/auth_api.dart';
+import 'core/audio/background_music.dart';
+import 'core/theme/app_colors.dart';
+import 'features/auth/email_login_screen.dart';
+import 'features/home/home_screen.dart';
+import 'features/splash/splash_screen.dart';
+
+const _noOverlay = ButtonStyle(overlayColor: WidgetStatePropertyAll(Colors.transparent));
+
+void main() => runApp(KotobanaApp(api: AuthApi()));
+
+class KotobanaApp extends StatelessWidget {
+  const KotobanaApp({super.key, required this.api});
+  final AuthApi api;
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Kotobana',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        // iOS look on every platform: slide + swipe-back transitions, bounce scroll, centred titles.
+        platform: TargetPlatform.iOS,
+        // Android gesture nav already owns the left-edge swipe; with Cupertino's too, one swipe pops twice and exits.
+        pageTransitionsTheme: PageTransitionsTheme(
+          builders: {
+            TargetPlatform.iOS: defaultTargetPlatform == TargetPlatform.iOS
+                ? const CupertinoPageTransitionsBuilder()
+                : const _SlideNoSwipe(),
+          },
+        ),
+        splashFactory: NoSplash.splashFactory,
+        // No Material pressed overlay; Pressable gives the iOS shrink-and-dim instead.
+        textButtonTheme: const TextButtonThemeData(style: _noOverlay),
+        filledButtonTheme: const FilledButtonThemeData(style: _noOverlay),
+        outlinedButtonTheme: const OutlinedButtonThemeData(style: _noOverlay),
+        iconButtonTheme: const IconButtonThemeData(style: _noOverlay),
+        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.petal),
+        fontFamily: GoogleFonts.notoSansJp().fontFamily,
+      ),
+      navigatorObservers: [routeObserver],
+      home: AuthGate(api: api),
+    );
+  }
+}
+
+/// iOS slide-in transition without the edge swipe-back gesture.
+class _SlideNoSwipe extends PageTransitionsBuilder {
+  const _SlideNoSwipe();
+
+  @override
+  Widget buildTransitions<T>(
+    PageRoute<T> route,
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+    Widget child,
+  ) => CupertinoPageTransition(
+    primaryRouteAnimation: animation,
+    secondaryRouteAnimation: secondaryAnimation,
+    linearTransition: false,
+    child: child,
+  );
+}
+
+/// Shows Splash until signed in, then the app. Restores a saved session on start.
+class AuthGate extends StatefulWidget {
+  const AuthGate({super.key, required this.api});
+  final AuthApi api;
+
+  @override
+  State<AuthGate> createState() => _AuthGateState();
+}
+
+class _AuthGateState extends State<AuthGate> {
+  AuthUser? _user;
+  var _restoring = true;
+  final _music = BackgroundMusic();
+
+  @override
+  void dispose() {
+    _music.dispose();
+    super.dispose();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    widget.api.restore().then((u) {
+      if (!mounted) return;
+      setState(() {
+        _user = u;
+        _restoring = false;
+      });
+    });
+  }
+
+  Future<void> _emailLogin() async {
+    final user = await Navigator.of(context)
+        .push<AuthUser>(MaterialPageRoute(builder: (_) => EmailLoginScreen(api: widget.api)));
+    if (user != null && mounted) setState(() => _user = user);
+  }
+
+  Future<void> _googleLogin() async {
+    try {
+      final user = await widget.api.signInWithGoogle();
+      if (user != null && mounted) setState(() => _user = user);
+    } on AuthException catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(content: Text(e.message)));
+    }
+  }
+
+  Future<void> _logout() async {
+    await widget.api.logout();
+    if (mounted) {
+      setState(() => _user = null);
+    }
+  }
+
+  /// Splash zooms in and fades out while Home settles in; logout plays it backwards.
+  @override
+  Widget build(BuildContext context) {
+    // Light backdrop so the cross-fade never dips through the black window behind it.
+    return ColoredBox(
+      color: AppColors.mistTop,
+      child: AnimatedSwitcher(
+        duration: const Duration(milliseconds: 700),
+        reverseDuration: const Duration(milliseconds: 500),
+        switchInCurve: Curves.easeOutCubic,
+        switchOutCurve: Curves.easeInCubic,
+        transitionBuilder: (child, animation) => FadeTransition(
+          opacity: animation,
+          child: ScaleTransition(scale: Tween(begin: 1.12, end: 1.0).animate(animation), child: child),
+        ),
+        child: _page(),
+      ),
+    );
+  }
+
+  Widget _page() {
+    if (_restoring) {
+      return const Scaffold(
+        backgroundColor: AppColors.lavender,
+        body: Center(child: CircularProgressIndicator(color: AppColors.plum)),
+      );
+    }
+    final user = _user;
+    if (user != null) {
+      return HomeScreen(
+        name: user.email.split('@').first,
+        onLogout: _logout,
+        api: widget.api,
+        music: _music,
+        userId: user.id,
+      );
+    }
+    return SplashScreen(onGoogle: _googleLogin, onEmail: _emailLogin);
+  }
+}

@@ -1,0 +1,50 @@
+# Kotobana on the VPS, run by deploy-daniel with rootless Docker from ~/apps/kotobana:
+#   docker compose -f compose.prod.yml --env-file .env.production up -d --build
+# The API listens on 127.0.0.1:18081; HTTPS comes from the server's Caddy (block in ./Caddyfile).
+# Postgres listens on 127.0.0.1:15432 only. From a PC, reach it through an SSH tunnel:
+#   ssh -N -L 15432:127.0.0.1:15432 vps
+# Containers count against deploy-daniel's 1.5 GB / 0.75 CPU share (shared with meowshot-api).
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
+services:
+  db:
+    image: 10.3.11.234:5000/postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kotobana
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env.production}
+      POSTGRES_DB: kotobana
+    ports: ["127.0.0.1:15432:5432"]
+    volumes: [pgdata:/var/lib/postgresql]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kotobana -d kotobana"]
+      interval: 5s
+      retries: 20
+    mem_limit: 256m
+    cpus: 0.25
+    logging: *logging
+
+  api:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://kotobana:${POSTGRES_PASSWORD}@db:5432/kotobana?sslmode=disable
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      PORT: "8080"
+      GOMEMLIMIT: 100MiB # GC harder before the container memory cap
+    # Reached through the server's Caddy only (see Caddyfile).
+    ports: ["127.0.0.1:18081:8080"]
+    depends_on:
+      db: { condition: service_healthy }
+    mem_limit: 128m
+    cpus: 0.25
+    logging: *logging
+
+volumes:
+  pgdata:

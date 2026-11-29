@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "remote-work",
+  "type": "story",
+  "title": "{在宅|ざいたく}{勤務|きんむ}の {光|ひかり}と {影|かげ}",
+  "sentences": [
+   {
+    "ja": "{感染症|かんせんしょう}の {流行|りゅうこう}を きっかけに、 {在宅|ざいたく}{勤務|きんむ}を {取|と}り{入|い}れる {企業|きぎょう}が {一気|いっき}に {増|ふ}えた。",
+    "romaji": "kansenshou no ryuukou o kikkake ni, zaitaku kinmu o toriireru kigyou ga ikki ni fueta",
+    "en": "Triggered by the spread of an infectious disease, the number of companies adopting remote work rose sharply."
+   },
+   {
+    "ja": "{通勤|つうきん}の {時間|じかん}が なくなった ことで、 {家族|かぞく}と {過|す}ごす {時間|じかん}が {増|ふ}えたと {喜|よろこ}ぶ {人|ひと}は {多|おお}い。",
+    "romaji": "tsuukin no jikan ga nakunatta koto de, kazoku to sugosu jikan ga fueta to yorokobu hito wa ooi",
+    "en": "Many people are glad that, with no commute, they have more time with their families."
+   },
+   {
+    "ja": "その {一方|いっぽう}で、 {同僚|どうりょう}と {直接|ちょくせつ} {話|はな}す {機会|きかい}が {減|へ}り、 {孤独|こどく}を {感|かん}じる {人|ひと}も {少|すく}なくない。",
+    "romaji": "sono ippou de, douryou to chokusetsu hanasu kikai ga heri, kodoku o kanjiru hito mo sukunakunai",
+    "en": "On the other hand, quite a few people feel lonely because they have fewer chances to talk with colleagues face to face."
+   },
+   {
+    "ja": "また、 {仕事|しごと}と {生活|せいかつ}の {区別|くべつ}が つきにくく、 {夜|よる} {遅|おそ}くまで {働|はたら}いて しまう という {声|こえ}も ある。",
+    "romaji": "mata, shigoto to seikatsu no kubetsu ga tsukinikuku, yoru osoku made hataraite shimau to iu koe mo aru",
+    "en": "Some also say that work and home life are hard to separate, so they end up working late at night."
+   },
+   {
+    "ja": "{最近|さいきん}では、 {週|しゅう}に {数日|すうじつ}だけ {出社|しゅっしゃ}する {働|はたら}き{方|かた}が {注目|ちゅうもく}されて いる。",
+    "romaji": "saikin dewa, shuu ni suujitsu dake shussha suru hatarakikata ga chuumoku sarete iru",
+    "en": "Recently, a style of working that involves coming to the office only a few days a week has been attracting attention."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What led to the rise in remote work?",
+    "options": [
+     "The spread of an infectious disease",
+     "New laws",
+     "Higher train fares",
+     "A shortage of offices"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What negative effect is mentioned?",
+    "options": [
+     "Feeling lonely",
+     "Lower salaries",
+     "Worse internet",
+     "Longer commutes"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What working style is getting attention now?",
+    "options": [
+     "Going to the office only a few days a week",
+     "Working only at night",
+     "Never going to the office",
+     "Working at cafes"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "price-notice",
+  "type": "notice",
+  "title": "{料金|りょうきん} {改定|かいてい}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{平素|へいそ}より {当館|とうかん}を ご{利用|りよう} いただき、 {誠|まこと}に ありがとう ございます。",
+    "romaji": "heiso yori toukan o goriyou itadaki, makoto ni arigatou gozaimasu",
+    "en": "Thank you very much for your continued patronage of our facility."
+   },
+   {
+    "ja": "{燃料費|ねんりょうひ}の {高騰|こうとう}に より、 {四月|しがつ} {一日|ついたち}から {入館|にゅうかん}{料|りょう}を {改定|かいてい}させて いただく ことに なりました。",
+    "romaji": "nenryouhi no koutou ni yori, shigatsu tsuitachi kara nyuukan ryou o kaitei sasete itadaku koto ni narimashita",
+    "en": "Due to the sharp rise in fuel costs, we will revise our admission fee from April 1."
+   },
+   {
+    "ja": "{大人|おとな}は {八百円|はっぴゃくえん}から {千円|せんえん}に、 {子供|こども}は {四百円|よんひゃくえん}から {五百円|ごひゃくえん}に なります。",
+    "romaji": "otona wa happyakuen kara sen'en ni, kodomo wa yonhyakuen kara gohyakuen ni narimasu",
+    "en": "Adults will go from 800 to 1,000 yen, and children from 400 to 500 yen."
+   },
+   {
+    "ja": "なお、 {年間|ねんかん}パスポートの {料金|りょうきん}は これまでどおり {据|す}え{置|お}きと いたします。",
+    "romaji": "nao, nenkan pasupooto no ryoukin wa koremadedoori sueoki to itashimasu",
+    "en": "The price of the annual pass, however, will stay the same as before."
+   },
+   {
+    "ja": "お{客様|きゃくさま}には ご{負担|ふたん}を おかけしますが、 ご{理解|りかい}の ほど よろしく お{願|ねが}い{申|もう}し{上|あ}げます。",
+    "romaji": "okyakusama ni wa gofutan o okakeshimasu ga, gorikai no hodo yoroshiku onegaimoushiagemasu",
+    "en": "We apologize for the added burden and ask for your understanding."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the fee being changed?",
+    "options": [
+     "Fuel costs rose sharply",
+     "The building was renovated",
+     "Fewer visitors came",
+     "A new law was passed"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What will an adult ticket cost?",
+    "options": [
+     "1,000 yen",
+     "800 yen",
+     "500 yen",
+     "400 yen"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What will not change?",
+    "options": [
+     "The annual pass price",
+     "The child ticket price",
+     "The opening hours",
+     "The adult ticket price"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "client-mail",
+  "type": "message",
+  "title": "{打|う}ち{合|あ}わせ {日程|にってい}の ご{相談|そうだん}",
+  "sentences": [
+   {
+    "ja": "{株式会社|かぶしきがいしゃ} みどり {営業部|えいぎょうぶ} {高橋|たかはし}{様|さま}",
+    "romaji": "kabushikigaisha midori eigyoubu takahashi sama",
+    "en": "To Mr. Takahashi, Sales Department, Midori Co., Ltd."
+   },
+   {
+    "ja": "いつも お{世話|せわ}に なって おります。 さくら {商事|しょうじ}の {森|もり}です。",
+    "romaji": "itsumo osewa ni natte orimasu sakura shouji no mori desu",
+    "en": "Thank you for your continued support. This is Mori from Sakura Trading."
+   },
+   {
+    "ja": "{来週|らいしゅう}の {打|う}ち{合|あ}わせに ついて、 {大変|たいへん} {申|もう}し{訳|わけ}ない のですが、 {日程|にってい}を {変更|へんこう}して いただけないでしょうか。",
+    "romaji": "raishuu no uchiawase ni tsuite, taihen moushiwakenai no desu ga, nittei o henkou shite itadakenai deshou ka",
+    "en": "Regarding next week's meeting, I am very sorry, but could we change the date?"
+   },
+   {
+    "ja": "{当日|とうじつ}、 {急|きゅう}な {出張|しゅっちょう}が {入|はい}って しまい、 {伺|うかが}う わけには いかなく なりました。",
+    "romaji": "toujitsu, kyuu na shutchou ga haitte shimai, ukagau wake ni wa ikanaku narimashita",
+    "en": "An urgent business trip has come up that day, so I can no longer visit you."
+   },
+   {
+    "ja": "{再来週|さらいしゅう}の {火曜日|かようび} か {水曜日|すいようび}で あれば、 {終日|しゅうじつ} {空|あ}いて おります。",
+    "romaji": "saraishuu no kayoubi ka suiyoubi de areba, shuujitsu aite orimasu",
+    "en": "I am free all day on Tuesday or Wednesday of the week after next."
+   },
+   {
+    "ja": "ご{都合|つごう}を お{聞|き}かせ いただければ {幸|さいわ}いです。",
+    "romaji": "gotsugou o okikase itadakereba saiwai desu",
+    "en": "I would be grateful if you could let me know what suits you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Mori want?",
+    "options": [
+     "To change the meeting date",
+     "To cancel the contract",
+     "To lower a price",
+     "To invite Takahashi to dinner"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "Why can Mori not come?",
+    "options": [
+     "An urgent business trip came up",
+     "Mori is sick",
+     "Mori's train was delayed",
+     "Mori forgot the meeting"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "When is Mori free?",
+    "options": [
+     "Tuesday or Wednesday of the week after next",
+     "Next Monday",
+     "This Friday",
+     "Any day next week"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "food-waste",
+  "type": "story",
+  "title": "{食品|しょくひん}ロス",
+  "sentences": [
+   {
+    "ja": "{日本|にほん}では、 まだ {食|た}べられる {食品|しょくひん}が {毎年|まいとし} {大量|たいりょう}に {捨|す}てられて いる。",
+    "romaji": "nihon dewa, mada taberareru shokuhin ga maitoshi tairyou ni suterarete iru",
+    "en": "In Japan, large amounts of food that could still be eaten are thrown away every year."
+   },
+   {
+    "ja": "その {半分|はんぶん}{近|ちか}くは {家庭|かてい}から {出|で}て いる ことから、 {一人一人|ひとりひとり}の {意識|いしき}が {大切|たいせつ}だと {言|い}える。",
+    "romaji": "sono hanbun chikaku wa katei kara dete iru koto kara, hitorihitori no ishiki ga taisetsu da to ieru",
+    "en": "Since nearly half of it comes from households, it can be said that each person's awareness matters."
+   },
+   {
+    "ja": "{例|たと}えば、 {買|か}い{物|もの}の {前|まえ}に {冷蔵庫|れいぞうこ}の {中|なか}を {確認|かくにん}する だけでも、 {無駄|むだ}は {減|へ}らせる。",
+    "romaji": "tatoeba, kaimono no mae ni reizouko no naka o kakunin suru dake demo, muda wa heraseru",
+    "en": "For example, just checking inside the fridge before shopping can reduce waste."
+   },
+   {
+    "ja": "また、 {最近|さいきん}では {賞味|しょうみ}{期限|きげん}が {近|ちか}い {商品|しょうひん}を {安|やす}く {売|う}る {店|みせ}も {増|ふ}えて きた。",
+    "romaji": "mata, saikin dewa shoumi kigen ga chikai shouhin o yasuku uru mise mo fuete kita",
+    "en": "Also, more shops have recently begun selling products close to their best-before date cheaply."
+   },
+   {
+    "ja": "{少|すこ}しの {工夫|くふう}で、 {環境|かんきょう}にも {家計|かけい}にも やさしい {生活|せいかつ}が できるのでは ないだろうか。",
+    "romaji": "sukoshi no kufuu de, kankyou ni mo kakei ni mo yasashii seikatsu ga dekiru no dewa nai darou ka",
+    "en": "With a little ingenuity, perhaps we can live in a way that is kind both to the environment and to our household budget."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does the writer say individual awareness matters?",
+    "options": [
+     "Nearly half of the waste comes from homes",
+     "Shops refuse to change",
+     "The government asked people",
+     "Food is very expensive"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What simple action is suggested?",
+    "options": [
+     "Checking the fridge before shopping",
+     "Shopping only once a month",
+     "Growing your own food",
+     "Eating out more often"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What are some shops doing?",
+    "options": [
+     "Selling items near their best-before date cheaply",
+     "Closing earlier",
+     "Raising prices",
+     "Giving away bags"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "apartment-repair",
+  "type": "notice",
+  "title": "{給水管|きゅうすいかん} {工事|こうじ}の ご{案内|あんない}",
+  "sentences": [
+   {
+    "ja": "{居住者|きょじゅうしゃ}の {皆様|みなさま}へ",
+    "romaji": "kyojuusha no minasama e",
+    "en": "To all residents,"
+   },
+   {
+    "ja": "{建物|たてもの}の {老朽化|ろうきゅうか}に {伴|ともな}い、 {下記|かき}の {日程|にってい}で {給水管|きゅうすいかん}の {交換|こうかん}{工事|こうじ}を {行|おこな}います。",
+    "romaji": "tatemono no roukyuuka ni tomonai, kaki no nittei de kyuusuikan no koukan kouji o okonaimasu",
+    "en": "Because the building is aging, we will replace the water pipes on the schedule below."
+   },
+   {
+    "ja": "{工事|こうじ}{期間|きかん}は {六月|ろくがつ} {十日|とおか}から {二十日|はつか}までの {平日|へいじつ}、 {午前|ごぜん} {九時|くじ}から {午後|ごご} {五時|ごじ}までです。",
+    "romaji": "kouji kikan wa rokugatsu tooka kara hatsuka made no heijitsu, gozen kuji kara gogo goji made desu",
+    "en": "The work will take place on weekdays from June 10 to 20, from 9 a.m. to 5 p.m."
+   },
+   {
+    "ja": "{工事|こうじ}{中|ちゅう}は {一時的|いちじてき}に {断水|だんすい}する ことが ありますので、 {事前|じぜん}に {水|みず}を {汲|く}み{置|お}きして ください。",
+    "romaji": "kouji chuu wa ichijiteki ni dansui suru koto ga arimasu node, jizen ni mizu o kumiokishite kudasai",
+    "en": "The water may be cut off temporarily during the work, so please store water in advance."
+   },
+   {
+    "ja": "また、 {作業員|さぎょういん}が お{部屋|へや}に {入|はい}る {必要|ひつよう}が ある {場合|ばあい}は、 {前|まえ}もって ご{連絡|れんらく}します。",
+    "romaji": "mata, sagyouin ga oheya ni hairu hitsuyou ga aru baai wa, maemotte gorenraku shimasu",
+    "en": "Also, if workers need to enter your apartment, we will contact you beforehand."
+   },
+   {
+    "ja": "ご{不便|ふべん}を おかけしますが、 ご{協力|きょうりょく}を お{願|ねが}い いたします。 {管理|かんり}{組合|くみあい}",
+    "romaji": "gofuben o okakeshimasu ga, gokyouryoku o onegai itashimasu kanri kumiai",
+    "en": "We apologize for the inconvenience and ask for your cooperation. The management association"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the work being done?",
+    "options": [
+     "The building is aging",
+     "A pipe burst last week",
+     "Residents complained about taste",
+     "A new law requires it"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What should residents prepare?",
+    "options": [
+     "Store water in advance",
+     "Leave their apartment",
+     "Pay a fee",
+     "Turn off the electricity"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What happens if workers must enter an apartment?",
+    "options": [
+     "Residents are contacted beforehand",
+     "They enter without notice",
+     "Residents must be away",
+     "The work is canceled"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "night-train",
+  "type": "story",
+  "title": "{寝台|しんだい}{列車|れっしゃ}の {旅|たび}",
+  "sentences": [
+   {
+    "ja": "{飛行機|ひこうき}なら {一時間|いちじかん}で {着|つ}く ところを、 {私|わたし}は あえて {寝台|しんだい}{列車|れっしゃ}で {行|い}く ことに した。",
+    "romaji": "hikouki nara ichijikan de tsuku tokoro o, watashi wa aete shindai ressha de iku koto ni shita",
+    "en": "Though a plane would get there in an hour, I deliberately chose to go by sleeper train."
+   },
+   {
+    "ja": "{狭|せま}い {個室|こしつ}では あった ものの、 ベッドに {横|よこ}に なって {窓|まど}の {外|そと}を {眺|なが}める {時間|じかん}は {格別|かくべつ}だった。",
+    "romaji": "semai koshitsu dewa atta mono no, beddo ni yoko ni natte mado no soto o nagameru jikan wa kakubetsu datta",
+    "en": "Although the compartment was small, lying in bed and gazing out the window was exceptional."
+   },
+   {
+    "ja": "{夜中|よなか}に {目|め}が {覚|さ}めると、 {知|し}らない {町|まち}の {明|あ}かりが {静|しず}かに {流|なが}れて いった。",
+    "romaji": "yonaka ni me ga sameru to, shiranai machi no akari ga shizuka ni nagarete itta",
+    "en": "When I woke in the middle of the night, the lights of unknown towns flowed quietly past."
+   },
+   {
+    "ja": "{早|はや}く {着|つ}く ことばかりを {考|かんが}えて いた {私|わたし}に とって、 {移動|いどう}{自体|じたい}を {楽|たの}しむ という {経験|けいけん}は {新鮮|しんせん}だった。",
+    "romaji": "hayaku tsuku koto bakari o kangaete ita watashi ni totte, idou jitai o tanoshimu to iu keiken wa shinsen datta",
+    "en": "For me, who had only thought about arriving quickly, enjoying the journey itself was a fresh experience."
+   },
+   {
+    "ja": "{効率|こうりつ}だけでは {測|はか}れない {価値|かち}が ある に {違|ちが}いない。",
+    "romaji": "kouritsu dake dewa hakarenai kachi ga aru ni chigainai",
+    "en": "There must be value that cannot be measured by efficiency alone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the sleeper train choice notable?",
+    "options": [
+     "A plane would have been much faster",
+     "It was the only option",
+     "It was cheaper than walking",
+     "The writer was afraid of trains"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How does the writer describe the compartment?",
+    "options": [
+     "Small, but the time there was exceptional",
+     "Large and luxurious",
+     "Dirty and noisy",
+     "Shared with many people"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What does the writer conclude?",
+    "options": [
+     "There is value beyond efficiency",
+     "Planes are always better",
+     "Trains are too slow",
+     "Travel is tiring"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "volunteer-guide",
+  "type": "story",
+  "title": "{観光|かんこう}ボランティア",
+  "sentences": [
+   {
+    "ja": "{定年|ていねん}{退職|たいしょく}を {機|き}に、 {父|ちち}は {地元|じもと}の {観光|かんこう}ボランティアを {始|はじ}めた。",
+    "romaji": "teinen taishoku o ki ni, chichi wa jimoto no kankou borantia o hajimeta",
+    "en": "On retiring, my father started working as a local tourist guide volunteer."
+   },
+   {
+    "ja": "{海外|かいがい}からの {旅行者|りょこうしゃ}を {案内|あんない}する ため、 {六十|ろくじゅう}を {過|す}ぎてから {英語|えいご}の {勉強|べんきょう}を {始|はじ}めたのだ。",
+    "romaji": "kaigai kara no ryokousha o an'nai suru tame, rokujuu o sugite kara eigo no benkyou o hajimeta no da",
+    "en": "To guide travelers from abroad, he began studying English after turning sixty."
+   },
+   {
+    "ja": "{最初|さいしょ}は {単語|たんご}が {出|で}て こず、 {身振|みぶ}りで {説明|せつめい}する ことが {多|おお}かったらしい。",
+    "romaji": "saisho wa tango ga dete kozu, miburi de setsumei suru koto ga ookattarashii",
+    "en": "Apparently at first the words would not come, and he often explained with gestures."
+   },
+   {
+    "ja": "それにもかかわらず、 {旅行者|りょこうしゃ}からは {感謝|かんしゃ}の {手紙|てがみ}が {何通|なんつう}も {届|とど}いて いる。",
+    "romaji": "sorenimokakawarazu, ryokousha kara wa kansha no tegami ga nantsuu mo todoite iru",
+    "en": "Despite that, he has received many letters of thanks from travelers."
+   },
+   {
+    "ja": "{父|ちち}は 「{言葉|ことば}より {気持|きも}ちが {大事|だいじ}なんだ」と {笑|わら}って いる。",
+    "romaji": "chichi wa \"kotoba yori kimochi ga daijinanda\" to waratte iru",
+    "en": "My father laughs and says, \"Feelings matter more than words.\""
+   }
+  ],
+  "questions": [
+   {
+    "q": "When did the father start volunteering?",
+    "options": [
+     "After retiring",
+     "As a student",
+     "After moving abroad",
+     "When he was forty"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "How did he explain things at first?",
+    "options": [
+     "Often with gestures",
+     "With a translation app",
+     "Through his child",
+     "In writing"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What does the father think matters most?",
+    "options": [
+     "Feelings rather than words",
+     "Perfect grammar",
+     "A good salary",
+     "Knowing history"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "recycling-change",
+  "type": "notice",
+  "title": "ごみの {分別|ぶんべつ}{方法|ほうほう}の {変更|へんこう}",
+  "sentences": [
+   {
+    "ja": "{来年度|らいねんど}から、 {当市|とうし}の ごみの {分|わ}け{方|かた}が {一部|いちぶ} {変|か}わります。",
+    "romaji": "rainendo kara, toushi no gomi no wakekata ga ichibu kawarimasu",
+    "en": "From next fiscal year, part of the city's garbage sorting rules will change."
+   },
+   {
+    "ja": "これまで {燃|も}える ごみ として {出|だ}して いた プラスチック{製品|せいひん}は、 {資源|しげん} ごみ として {回収|かいしゅう}します。",
+    "romaji": "kore made moeru gomi toshite dashite ita purasuchikku seihin wa, shigen gomi toshite kaishuu shimasu",
+    "en": "Plastic products that used to be put out as burnable garbage will be collected as recyclables."
+   },
+   {
+    "ja": "{回収|かいしゅう}{日|び}は {毎週|まいしゅう} {金曜日|きんようび}で、 {中身|なかみ}が {見|み}える {袋|ふくろ}に {入|い}れて {出|だ}して ください。",
+    "romaji": "kaishuu bi wa maishuu kin'youbi de, nakami ga mieru fukuro ni irete dashite kudasai",
+    "en": "Collection day is every Friday; please put them out in a see-through bag."
+   },
+   {
+    "ja": "{汚|よご}れが {落|お}ちない ものに ついては、 {従来|じゅうらい}どおり {燃|も}える ごみで かまいません。",
+    "romaji": "yogore ga ochinai mono ni tsuite wa, juuraidoori moeru gomi de kamaimasen",
+    "en": "Items whose dirt will not come off may still be put out as burnable garbage, as before."
+   },
+   {
+    "ja": "{詳|くわ}しくは、 {各|かく}{家庭|かてい}に {配布|はいふ}する {冊子|さっし}を ご{覧|らん} ください。",
+    "romaji": "kuwashiku wa, kaku katei ni haifu suru sasshi o goran kudasai",
+    "en": "For details, please see the booklet distributed to each household."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What will change?",
+    "options": [
+     "Plastic products become recyclables",
+     "Glass is no longer collected",
+     "Burnable garbage is collected less often",
+     "Garbage bags become free"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "How should plastic be put out?",
+    "options": [
+     "In a see-through bag on Fridays",
+     "In a black bag on Mondays",
+     "Tied with string on Sundays",
+     "In boxes every day"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What about plastic that cannot be cleaned?",
+    "options": [
+     "It can still go out as burnable garbage",
+     "It must be washed at a center",
+     "It must be kept at home",
+     "It is collected monthly"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "quit-letter",
+  "type": "message",
+  "title": "{退職|たいしょく}の ご{挨拶|あいさつ}",
+  "sentences": [
+   {
+    "ja": "{皆様|みなさま}",
+    "romaji": "minasama",
+    "en": "Dear all,"
+   },
+   {
+    "ja": "{私事|わたくしごと}で {恐縮|きょうしゅく}ですが、 {今月|こんげつ}{末|まつ}を もって {退職|たいしょく}する ことに なりました。",
+    "romaji": "watakushigoto de kyoushuku desu ga, kongetsu matsu o motte taishoku suru koto ni narimashita",
+    "en": "Excuse me for bringing up a personal matter, but I will be leaving the company at the end of this month."
+   },
+   {
+    "ja": "{入社|にゅうしゃ}{以来|いらい} {十年間|じゅうねんかん}、 {皆様|みなさま}には {大変|たいへん} お{世話|せわ}に なりました。",
+    "romaji": "nyuusha irai juunenkan, minasama ni wa taihen osewa ni narimashita",
+    "en": "I am deeply grateful to all of you for your support over the ten years since I joined."
+   },
+   {
+    "ja": "{退職|たいしょく}{後|ご}は {故郷|こきょう}に {戻|もど}り、 {家業|かぎょう}の {旅館|りょかん}を {継|つ}ぐ {予定|よてい}です。",
+    "romaji": "taishoku go wa kokyou ni modori, kagyou no ryokan o tsugu yotei desu",
+    "en": "After leaving, I plan to return to my hometown and take over the family inn."
+   },
+   {
+    "ja": "{近|ちか}くに お{越|こ}しの {際|さい}は、 ぜひ お{立|た}ち{寄|よ}り ください。",
+    "romaji": "chikaku ni okoshi no sai wa, zehi otachiyori kudasai",
+    "en": "If you are ever in the area, please do stop by."
+   },
+   {
+    "ja": "{皆様|みなさま}の ますますの ご{活躍|かつやく}を お{祈|いの}り して おります。 {中村|なかむら}",
+    "romaji": "minasama no masumasu no gokatsuyaku o oinori shite orimasu nakamura",
+    "en": "I wish you all continued success. Nakamura"
+   }
+  ],
+  "questions": [
+   {
+    "q": "When will Nakamura leave the company?",
+    "options": [
+     "At the end of this month",
+     "Next year",
+     "Tomorrow",
+     "In ten years"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "How long did Nakamura work there?",
+    "options": [
+     "Ten years",
+     "One year",
+     "Twenty years",
+     "Five years"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What will Nakamura do next?",
+    "options": [
+     "Take over the family inn",
+     "Start a new company",
+     "Study abroad",
+     "Retire and travel"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "aging-towns",
+  "type": "story",
+  "title": "{過疎|かそ}の {町|まち}の {挑戦|ちょうせん}",
+  "sentences": [
+   {
+    "ja": "{山間|さんかん}{部|ぶ}の ある {町|まち}では、 {若者|わかもの}が {都市|とし}へ {出|で}て {行|い}き、 {人口|じんこう}が {半分|はんぶん}に {減|へ}った。",
+    "romaji": "sankan bu no aru machi dewa, wakamono ga toshi e dete iki, jinkou ga hanbun ni hetta",
+    "en": "In a certain mountain town, young people moved to the cities and the population fell by half."
+   },
+   {
+    "ja": "{小学校|しょうがっこう}も {閉校|へいこう}せざるを {得|え}なく なり、 {町|まち}は {活気|かっき}を {失|うしな}いつつ あった。",
+    "romaji": "shougakkou mo heikou sezaru o enaku nari, machi wa kakki o ushinaitsutsu atta",
+    "en": "The elementary school had no choice but to close, and the town was losing its energy."
+   },
+   {
+    "ja": "そこで {町|まち}は、 {空|あ}き{家|や}を {安|やす}く {貸|か}し{出|だ}す {取|と}り{組|く}みを {始|はじ}めた。",
+    "romaji": "soko de machi wa, akiya o yasuku kashidasu torikumi o hajimeta",
+    "en": "So the town began renting out empty houses cheaply."
+   },
+   {
+    "ja": "すると、 {自然|しぜん}の {中|なか}で {子育|こそだ}てを したい {家族|かぞく}が {次々|つぎつぎ}と {移|うつ}り{住|す}んで きた。",
+    "romaji": "suru to, shizen no naka de kosodate o shitai kazoku ga tsugitsugi to utsurisunde kita",
+    "en": "Families who wanted to raise children surrounded by nature then moved in one after another."
+   },
+   {
+    "ja": "{今年|ことし}、 {閉校|へいこう}した {学校|がっこう}は {地域|ちいき}の {交流|こうりゅう}{施設|しせつ} として {生|う}まれ{変|か}わった。",
+    "romaji": "kotoshi, heikou shita gakkou wa chiiki no kouryuu shisetsu toshite umarekawatta",
+    "en": "This year, the closed school was reborn as a community center."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did the population fall?",
+    "options": [
+     "Young people moved to cities",
+     "A factory closed",
+     "A disaster struck",
+     "Taxes went up"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What did the town start doing?",
+    "options": [
+     "Renting out empty houses cheaply",
+     "Building a big station",
+     "Opening a casino",
+     "Selling the school"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What happened to the closed school?",
+    "options": [
+     "It became a community center",
+     "It was torn down",
+     "It reopened as a school",
+     "It became a hotel"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "sleep-study",
+  "type": "story",
+  "title": "{睡眠|すいみん}と {記憶|きおく}",
+  "sentences": [
+   {
+    "ja": "{試験|しけん}の {前|まえ}に {徹夜|てつや}で {勉強|べんきょう}する {学生|がくせい}は {多|おお}いが、 これは {効果的|こうかてき}とは {言|い}えない。",
+    "romaji": "shiken no mae ni tetsuya de benkyou suru gakusei wa ooi ga, kore wa koukateki to wa ienai",
+    "en": "Many students study all night before an exam, but this cannot be called effective."
+   },
+   {
+    "ja": "{研究|けんきゅう}に よれば、 {人|ひと}は {眠|ねむ}って いる {間|あいだ}に その {日|ひ}に {覚|おぼ}えた ことを {整理|せいり}して いる という。",
+    "romaji": "kenkyuu ni yoreba, hito wa nemutte iru aida ni sono hi ni oboeta koto o seiri shite iru to iu",
+    "en": "According to research, people sort out what they learned that day while they sleep."
+   },
+   {
+    "ja": "つまり、 {睡眠|すいみん}を {削|けず}る ことは、 {覚|おぼ}えた {内容|ないよう}を {定着|ていちゃく}させる {機会|きかい}を {失|うしな}う ことに なる。",
+    "romaji": "tsumari, suimin o kezuru koto wa, oboeta naiyou o teichaku saseru kikai o ushinau koto ni naru",
+    "en": "In other words, cutting sleep means losing the chance to make what you learned stick."
+   },
+   {
+    "ja": "さらに、 {寝不足|ねぶそく}は {集中力|しゅうちゅうりょく}を {低下|ていか}させる ばかりか、 {体調|たいちょう}を {崩|くず}す {原因|げんいん}にも なる。",
+    "romaji": "sarani, nebusoku wa shuuchuuryoku o teika saseru bakari ka, taichou o kuzusu gen'in ni mo naru",
+    "en": "What is more, lack of sleep not only lowers concentration but can also make you ill."
+   },
+   {
+    "ja": "{本番|ほんばん}で {力|ちから}を {出|だ}す ためにも、 しっかり {眠|ねむ}る ことを {勧|すす}めたい。",
+    "romaji": "honban de chikara o dasu tame ni mo, shikkari nemuru koto o susumetai",
+    "en": "To perform well on the day, I recommend getting a good sleep."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What happens while people sleep, according to research?",
+    "options": [
+     "The brain sorts what was learned",
+     "Memories are erased",
+     "The body stops working",
+     "People learn new words"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What else does lack of sleep cause?",
+    "options": [
+     "Lower concentration and poor health",
+     "Better memory",
+     "Higher scores",
+     "Stronger muscles"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What does the writer recommend?",
+    "options": [
+     "Sleeping well",
+     "Studying all night",
+     "Drinking coffee",
+     "Skipping the exam"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "customer-apology",
+  "type": "message",
+  "title": "{商品|しょうひん}{発送|はっそう}{遅延|ちえん}の お{詫|わ}び",
+  "sentences": [
+   {
+    "ja": "{山口|やまぐち}{様|さま}",
+    "romaji": "yamaguchi sama",
+    "en": "Dear Ms. Yamaguchi,"
+   },
+   {
+    "ja": "この{度|たび}は、 {当店|とうてん}を ご{利用|りよう} いただき、 {誠|まこと}に ありがとう ございます。",
+    "romaji": "konotabi wa, touten o goriyou itadaki, makoto ni arigatou gozaimasu",
+    "en": "Thank you very much for shopping with us."
+   },
+   {
+    "ja": "ご{注文|ちゅうもん} いただいた {商品|しょうひん}ですが、 {予想|よそう}を {上回|うわまわ}る ご{注文|ちゅうもん}を いただいた ため、 {発送|はっそう}が {一週間|いっしゅうかん}ほど {遅|おく}れる {見込|みこ}みです。",
+    "romaji": "gochuumon itadaita shouhin desu ga, yosou o uwamawaru gochuumon o itadaita tame, hassou ga isshuukan hodo okureru mikomi desu",
+    "en": "Because orders far exceeded our expectations, shipping of the item you ordered is expected to be delayed by about a week."
+   },
+   {
+    "ja": "お{急|いそ}ぎの {場合|ばあい}は、 キャンセルも {承|うけたまわ}ります。",
+    "romaji": "oisogi no baai wa, kyanseru mo uketamawarimasu",
+    "en": "If you are in a hurry, we can also accept a cancellation."
+   },
+   {
+    "ja": "お{詫|わ}びの {印|しるし} として、 {次回|じかい} ご{利用|りよう} いただける {割引|わりびき}{券|けん}を {同封|どうふう} いたします。",
+    "romaji": "owabi no shirushi toshite, jikai goriyou itadakeru waribiki ken o doufuu itashimasu",
+    "en": "As a token of our apology, we will enclose a discount coupon for your next purchase."
+   },
+   {
+    "ja": "ご{迷惑|めいわく}を おかけし、 {大変|たいへん} {申|もう}し{訳|わけ} ございません。",
+    "romaji": "gomeiwaku o okakeshi, taihen moushiwake gozaimasen",
+    "en": "We sincerely apologize for the inconvenience."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is shipping delayed?",
+    "options": [
+     "There were far more orders than expected",
+     "A typhoon hit",
+     "The item was broken",
+     "The address was wrong"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What can the customer do if in a hurry?",
+    "options": [
+     "Cancel the order",
+     "Pick it up at a store",
+     "Pay for express shipping",
+     "Order a different color"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What will the shop send with the item?",
+    "options": [
+     "A discount coupon",
+     "A free gift",
+     "A refund",
+     "A handwritten card"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "museum-hours",
+  "type": "notice",
+  "title": "{夜間|やかん}{開館|かいかん}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{当|とう}{美術館|びじゅつかん}では、 {七月|しちがつ}から {九月|くがつ}までの {毎週|まいしゅう} {金曜日|きんようび}に {夜間|やかん}{開館|かいかん}を {実施|じっし}します。",
+    "romaji": "tou bijutsukan dewa, shichigatsu kara kugatsu made no maishuu kin'youbi ni yakan kaikan o jisshi shimasu",
+    "en": "This museum will open in the evenings every Friday from July to September."
+   },
+   {
+    "ja": "{開館|かいかん}{時間|じかん}は {通常|つうじょう}の {午後|ごご} {五時|ごじ}から、 {午後|ごご} {八時|はちじ}まで {延長|えんちょう}されます。",
+    "romaji": "kaikan jikan wa tsuujou no gogo goji kara, gogo hachiji made enchou saremasu",
+    "en": "Opening hours will be extended from the usual 5 p.m. to 8 p.m."
+   },
+   {
+    "ja": "{午後|ごご} {六時|ろくじ}{以降|いこう}に {入館|にゅうかん}される {方|かた}は、 {料金|りょうきん}が {半額|はんがく}に なります。",
+    "romaji": "gogo rokuji ikou ni nyuukan sareru kata wa, ryoukin ga hangaku ni narimasu",
+    "en": "Visitors entering after 6 p.m. pay half price."
+   },
+   {
+    "ja": "また、 {毎回|まいかい} {学芸員|がくげいいん}に よる {作品|さくひん}{解説|かいせつ}も {行|おこな}います。",
+    "romaji": "mata, maikai gakugeiin ni yoru sakuhin kaisetsu mo okonaimasu",
+    "en": "Each time, a curator will also give a talk about the works."
+   },
+   {
+    "ja": "{仕事|しごと}{帰|がえ}りに、 ぜひ お{気軽|きがる}に お{越|こ}し ください。",
+    "romaji": "shigoto gaeri ni, zehi okigaru ni okoshi kudasai",
+    "en": "Please feel free to drop by on your way home from work."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the museum open in the evening?",
+    "options": [
+     "Fridays from July to September",
+     "Every day in summer",
+     "Weekends only",
+     "Mondays all year"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What discount is offered?",
+    "options": [
+     "Half price after 6 p.m.",
+     "Free entry on Fridays",
+     "Half price for students",
+     "Free entry after 8 p.m."
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What else happens each evening?",
+    "options": [
+     "A curator explains the works",
+     "A concert",
+     "A free dinner",
+     "A film screening"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "handwriting",
+  "type": "story",
+  "title": "{手書|てが}きの {手紙|てがみ}",
+  "sentences": [
+   {
+    "ja": "メールや SNSが {普及|ふきゅう}した {今|いま}、 {手紙|てがみ}を {書|か}く {機会|きかい}は めっきり {減|へ}った。",
+    "romaji": "meeru ya SNS ga fukyuu shita ima, tegami o kaku kikai wa mekkiri hetta",
+    "en": "Now that email and social media have spread, opportunities to write letters have greatly decreased."
+   },
+   {
+    "ja": "しかし、 {先日|せんじつ}、 {祖母|そぼ}から {手書|てが}きの {手紙|てがみ}が {届|とど}き、 {思|おも}わず {胸|むね}が {熱|あつ}く なった。",
+    "romaji": "shikashi, senjitsu, sobo kara tegaki no tegami ga todoki, omowazu mune ga atsuku natta",
+    "en": "However, the other day I received a handwritten letter from my grandmother, and I was deeply moved."
+   },
+   {
+    "ja": "{少|すこ}し {震|ふる}えた {文字|もじ}から、 {一文字|ひともじ}ずつ {丁寧|ていねい}に {書|か}いて くれた {様子|ようす}が {伝|つた}わって きたからだ。",
+    "romaji": "sukoshi furueta moji kara, hitomoji zutsu teinei ni kaite kureta yousu ga tsutawatte kita kara da",
+    "en": "From the slightly shaky letters, I could sense how carefully she had written each character."
+   },
+   {
+    "ja": "{便利|べんり}さと {引|ひ}き{換|か}えに、 {私|わたし}たちは {何|なに}かを {失|うしな}って きたのかも しれない。",
+    "romaji": "benrisa to hikikae ni, watashitachi wa nanika o ushinatte kita no kamo shirenai",
+    "en": "In exchange for convenience, we may have lost something."
+   },
+   {
+    "ja": "{私|わたし}も {返事|へんじ}は {手書|てが}きで {出|だ}す ことに した。",
+    "romaji": "watashi mo henji wa tegaki de dasu koto ni shita",
+    "en": "I decided to write my reply by hand too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What has decreased?",
+    "options": [
+     "Opportunities to write letters",
+     "The number of post offices",
+     "Email use",
+     "Interest in social media"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "Why was the writer moved by the letter?",
+    "options": [
+     "The shaky letters showed how carefully it was written",
+     "It contained money",
+     "It was very long",
+     "It came from abroad"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How will the writer reply?",
+    "options": [
+     "By hand",
+     "By email",
+     "By phone",
+     "In person"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "team-change",
+  "type": "message",
+  "title": "{部署|ぶしょ}{異動|いどう}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{営業|えいぎょう}{二課|にか}の {皆|みな}さん",
+    "romaji": "eigyou nika no mina-san",
+    "en": "To everyone in Sales Section 2,"
+   },
+   {
+    "ja": "{来月|らいげつ}{一日|ついたち}{付|づ}けで、 {私|わたし}は {大阪|おおさか}{支社|ししゃ}の {企画部|きかくぶ}へ {異動|いどう}する ことに なりました。",
+    "romaji": "raigetsu tsuitachi zuke de, watashi wa oosaka shisha no kikakubu e idou suru koto ni narimashita",
+    "en": "As of the 1st of next month, I will be transferred to the Planning Department at the Osaka branch."
+   },
+   {
+    "ja": "{担当|たんとう}して いた {取引先|とりひきさき}は、 {今週|こんしゅう}{中|ちゅう}に {佐々木|ささき}さんに {引|ひ}き{継|つ}ぎます。",
+    "romaji": "tantou shite ita torihikisaki wa, konshuu chuu ni sasaki-san ni hikitsugimasu",
+    "en": "I will hand over the clients I was in charge of to Sasaki within this week."
+   },
+   {
+    "ja": "{急|きゅう}な {話|はなし}で、 {皆|みな}さんには ご{迷惑|めいわく}を おかけする かと {思|おも}いますが、 よろしく お{願|ねが}いします。",
+    "romaji": "kyuu na hanashi de, mina-san ni wa gomeiwaku o okakesuru ka to omoimasu ga, yoroshiku onegaishimasu",
+    "en": "It is sudden, and it may cause you some trouble, but thank you for your understanding."
+   },
+   {
+    "ja": "{大阪|おおさか}に {来|く}る {際|さい}は、 ぜひ {声|こえ}を かけて ください。 {小林|こばやし}",
+    "romaji": "oosaka ni kuru sai wa, zehi koe o kakete kudasai kobayashi",
+    "en": "If you come to Osaka, please let me know. Kobayashi"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is Kobayashi being transferred?",
+    "options": [
+     "The Planning Department in Osaka",
+     "Sales Section 1 in Tokyo",
+     "An overseas office",
+     "Head office in Nagoya"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Who will take over Kobayashi's clients?",
+    "options": [
+     "Sasaki",
+     "The section chief",
+     "A new employee",
+     "Nobody"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What does Kobayashi ask people to do when they visit Osaka?",
+    "options": [
+     "Let Kobayashi know",
+     "Bring documents",
+     "Visit the clients",
+     "Call the head office"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "cashless",
+  "type": "story",
+  "title": "キャッシュレス{社会|しゃかい}",
+  "sentences": [
+   {
+    "ja": "{近年|きんねん}、 {日本|にほん}でも {現金|げんきん}を {使|つか}わない {支払|しはら}いが {急速|きゅうそく}に {広|ひろ}まって いる。",
+    "romaji": "kin'nen, nihon demo genkin o tsukawanai shiharai ga kyuusoku ni hiromatte iru",
+    "en": "In recent years, cashless payment has been spreading rapidly in Japan too."
+   },
+   {
+    "ja": "スマホ {一台|いちだい}で {買|か}い{物|もの}が できる {手軽|てがる}さに {加|くわ}え、 ポイントが {貯|た}まる ことも {人気|にんき}の {理由|りゆう}だ。",
+    "romaji": "sumaho ichidai de kaimono ga dekiru tegarusa ni kuwae, pointo ga tamaru koto mo ninki no riyuu da",
+    "en": "Besides the ease of shopping with just a smartphone, earning points is another reason for its popularity."
+   },
+   {
+    "ja": "{一方|いっぽう}、 {高齢者|こうれいしゃ}の {中|なか}には {操作|そうさ}に {慣|な}れず、 {不安|ふあん}を {感|かん}じる {人|ひと}も いる。",
+    "romaji": "ippou, koureisha no naka ni wa sousa ni narezu, fuan o kanjiru hito mo iru",
+    "en": "On the other hand, some elderly people are not used to operating it and feel uneasy."
+   },
+   {
+    "ja": "また、 {災害|さいがい}で {停電|ていでん}した {場合|ばあい}、 {支払|しはら}いが できなく なる おそれも ある。",
+    "romaji": "mata, saigai de teiden shita baai, shiharai ga dekinaku naru osore mo aru",
+    "en": "There is also a risk that payment becomes impossible if a disaster cuts the power."
+   },
+   {
+    "ja": "{便利|べんり}さを {生|い}かしつつ、 {誰|だれ}も {取|と}り{残|のこ}されない {仕組|しく}みが {求|もと}められて いる。",
+    "romaji": "benrisa o ikashitsutsu, dare mo torinokosarenai shikumi ga motomerarete iru",
+    "en": "A system that makes use of the convenience while leaving no one behind is needed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is one reason cashless payment is popular?",
+    "options": [
+     "Points can be earned",
+     "It is required by law",
+     "Cash is no longer printed",
+     "Shops charge more for cash"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What risk is mentioned?",
+    "options": [
+     "Payment may fail during a power cut",
+     "Prices may go up",
+     "Phones may be stolen",
+     "Banks may close"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What is needed, according to the writer?",
+    "options": [
+     "A system that leaves no one behind",
+     "Banning cash",
+     "Cheaper smartphones",
+     "More banks"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "festival-volunteers",
+  "type": "notice",
+  "title": "{夏祭|なつまつ}り ボランティア{募集|ぼしゅう}",
+  "sentences": [
+   {
+    "ja": "{今年|ことし}も {八月|はちがつ}に {商店街|しょうてんがい}の {夏祭|なつまつ}りを {開催|かいさい}する {運|はこ}びと なりました。",
+    "romaji": "kotoshi mo hachigatsu ni shoutengai no natsumatsuri o kaisai suru hakobi to narimashita",
+    "en": "We are pleased to announce that the shopping street's summer festival will be held again this August."
+   },
+   {
+    "ja": "{当日|とうじつ}、 {会場|かいじょう}の {案内|あんない}や ごみの {回収|かいしゅう}を {手伝|てつだ}って くださる ボランティアを {募集|ぼしゅう}して います。",
+    "romaji": "toujitsu, kaijou no an'nai ya gomi no kaishuu o tetsudatte kudasaru borantia o boshuu shite imasu",
+    "en": "We are looking for volunteers to help guide visitors and collect garbage at the venue on the day."
+   },
+   {
+    "ja": "{年齢|ねんれい}や {経験|けいけん}は {問|と}いませんが、 {高校生|こうこうせい}{以下|いか}の {方|かた}は {保護者|ほごしゃ}の {同意|どうい}が {必要|ひつよう}です。",
+    "romaji": "nenrei ya keiken wa toimasen ga, koukousei ika no kata wa hogosha no doui ga hitsuyou desu",
+    "en": "Age and experience do not matter, but those of high school age or younger need a guardian's consent."
+   },
+   {
+    "ja": "{参加|さんか}{者|しゃ}には、 {記念|きねん}の シャツと お{弁当|べんとう}を ご{用意|ようい}します。",
+    "romaji": "sanka sha ni wa, kinen no shatsu to obentou o goyoui shimasu",
+    "en": "Participants will receive a commemorative T-shirt and a boxed lunch."
+   },
+   {
+    "ja": "{七月|しちがつ} {末|すえ}までに、 {商店街|しょうてんがい}{事務所|じむしょ}まで お{申|もう}し{込|こ}み ください。",
+    "romaji": "shichigatsu sue made ni, shoutengai jimusho made omoushikomi kudasai",
+    "en": "Please apply at the shopping street office by the end of July."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What will volunteers do?",
+    "options": [
+     "Guide visitors and collect garbage",
+     "Cook food for sale",
+     "Perform on stage",
+     "Sell tickets"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "Who needs a guardian's consent?",
+    "options": [
+     "High school students and younger",
+     "Everyone under 30",
+     "First-time volunteers",
+     "Shop owners"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What will participants receive?",
+    "options": [
+     "A T-shirt and a boxed lunch",
+     "Money",
+     "Free tickets to a concert",
+     "A certificate only"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "language-learning",
+  "type": "story",
+  "title": "{外国語|がいこくご}を {学|まな}ぶ {意味|いみ}",
+  "sentences": [
+   {
+    "ja": "{翻訳|ほんやく}アプリの {精度|せいど}が {上|あ}がり、 {外国語|がいこくご}を {学|まな}ぶ {必要|ひつよう}は ない という {意見|いけん}も ある。",
+    "romaji": "hon'yaku apuri no seido ga agari, gaikokugo o manabu hitsuyou wa nai to iu iken mo aru",
+    "en": "With translation apps becoming more accurate, some say there is no need to learn foreign languages."
+   },
+   {
+    "ja": "{確|たし}かに、 {旅行|りょこう}で {道|みち}を {尋|たず}ねる {程度|ていど}なら、 アプリで {十分|じゅうぶん}だろう。",
+    "romaji": "tashika ni, ryokou de michi o tazuneru teido nara, apuri de juubun darou",
+    "en": "Certainly, for asking directions while traveling, an app is probably enough."
+   },
+   {
+    "ja": "しかし、 {言葉|ことば}には その {国|くに}の {文化|ぶんか}や {考|かんが}え{方|かた}が {込|こ}められて いる。",
+    "romaji": "shikashi, kotoba ni wa sono kuni no bunka ya kangaekata ga komerarete iru",
+    "en": "However, words carry the culture and way of thinking of their country."
+   },
+   {
+    "ja": "{相手|あいて}の {言葉|ことば}で {話|はな}そうと する {姿勢|しせい}{自体|じたい}が、 {信頼|しんらい}{関係|かんけい}を {生|う}む ことも {少|すく}なくない。",
+    "romaji": "aite no kotoba de hanasou to suru shisei jitai ga, shinrai kankei o umu koto mo sukunakunai",
+    "en": "The very attitude of trying to speak in the other person's language often builds trust."
+   },
+   {
+    "ja": "{外国語|がいこくご}を {学|まな}ぶ ことは、 {単|たん}なる {道具|どうぐ}{以上|いじょう}の {意味|いみ}を {持|も}って いるのだ。",
+    "romaji": "gaikokugo o manabu koto wa, tannaru dougu ijou no imi o motte iru no da",
+    "en": "Learning a foreign language has a meaning beyond being a mere tool."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What opinion is mentioned at the start?",
+    "options": [
+     "There is no need to learn languages",
+     "Apps are useless",
+     "Everyone should learn English",
+     "Travel is dangerous"
+    ],
+    "answer": 0,
+    "from": 0
+   },
+   {
+    "q": "What do words carry, according to the writer?",
+    "options": [
+     "Culture and ways of thinking",
+     "Only grammar",
+     "Money",
+     "Secrets"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What can trying to speak someone's language create?",
+    "options": [
+     "Trust",
+     "Confusion",
+     "Arguments",
+     "Embarrassment"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ },
+ {
+  "id": "gym-closing",
+  "type": "notice",
+  "title": "スポーツジム {閉店|へいてん}の お{知|し}らせ",
+  "sentences": [
+   {
+    "ja": "{会員|かいいん}の {皆様|みなさま}へ",
+    "romaji": "kaiin no minasama e",
+    "en": "To all members,"
+   },
+   {
+    "ja": "{誠|まこと}に {勝手|かって}ながら、 {当|とう}ジムは {十二月|じゅうにがつ} {三十一日|さんじゅういちにち}を もちまして {閉店|へいてん}する ことと なりました。",
+    "romaji": "makoto ni kattenagara, tou jimu wa juunigatsu sanjuuichinichi o mochimashite heiten suru koto to narimashita",
+    "en": "We regret to inform you that our gym will close as of December 31."
+   },
+   {
+    "ja": "{開店|かいてん}{以来|いらい} {十五年|じゅうごねん}に わたり、 ご{愛顧|あいこ}を いただき、 {心|こころ}より {感謝|かんしゃ} {申|もう}し{上|あ}げます。",
+    "romaji": "kaiten irai juugonen ni watari, goaiko o itadaki, kokoro yori kansha moushiagemasu",
+    "en": "We sincerely thank you for your patronage over the fifteen years since we opened."
+   },
+   {
+    "ja": "{十二月|じゅうにがつ}{分|ぶん}の {会費|かいひ}は いただきません。",
+    "romaji": "juunigatsu bun no kaihi wa itadakimasen",
+    "en": "We will not charge the membership fee for December."
+   },
+   {
+    "ja": "また、 {駅|えき}の {反対|はんたい}{側|がわ}に ある {系列|けいれつ}{店|てん}へ {入会|にゅうかい}{金|きん}なしで {移|うつ}る ことが できます。",
+    "romaji": "mata, eki no hantai gawa ni aru keiretsu ten e nyuukai kinnashi de utsuru koto ga dekimasu",
+    "en": "You can also transfer to our sister gym on the other side of the station without an enrollment fee."
+   },
+   {
+    "ja": "ご{不明|ふめい}な {点|てん}は、 {受付|うけつけ}まで お{問|と}い{合|あ}わせ ください。",
+    "romaji": "gofumei na ten wa, uketsuke made otoiawase kudasai",
+    "en": "If you have any questions, please contact the front desk."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How long has the gym been open?",
+    "options": [
+     "Fifteen years",
+     "Five years",
+     "Thirty-one years",
+     "One year"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "What about the December fee?",
+    "options": [
+     "It will not be charged",
+     "It is doubled",
+     "It must be paid in advance",
+     "It is refunded in January"
+    ],
+    "answer": 0,
+    "from": 3
+   },
+   {
+    "q": "What option do members have?",
+    "options": [
+     "Move to the sister gym with no enrollment fee",
+     "Get a free year at another gym",
+     "Keep using the closed gym",
+     "Get a refund for all past fees"
+    ],
+    "answer": 0,
+    "from": 4
+   }
+  ]
+ },
+ {
+  "id": "first-salary",
+  "type": "story",
+  "title": "{初任給|しょにんきゅう}",
+  "sentences": [
+   {
+    "ja": "{社会人|しゃかいじん}に なって {初|はじ}めての {給料|きゅうりょう}を もらった {日|ひ}の ことは、 {今|いま}でも よく {覚|おぼ}えて いる。",
+    "romaji": "shakaijin ni natte hajimete no kyuuryou o moratta hi no koto wa, ima demo yoku oboete iru",
+    "en": "I still remember well the day I got my first salary as a working adult."
+   },
+   {
+    "ja": "{金額|きんがく}{自体|じたい}は {決|けっ}して {多|おお}くは なかった ものの、 {自分|じぶん}で {稼|かせ}いだ お{金|かね}だと {思|おも}うと {重|おも}みが {違|ちが}った。",
+    "romaji": "kingaku jitai wa kesshite ooku wa nakatta mono no, jibun de kaseida okane da to omou to omomi ga chigatta",
+    "en": "Though the amount itself was by no means large, it felt different knowing I had earned it myself."
+   },
+   {
+    "ja": "{私|わたし}は その お{金|かね}で、 {両親|りょうしん}を {温泉|おんせん}{旅行|りょこう}に {招待|しょうたい}した。",
+    "romaji": "watashi wa sono okane de, ryoushin o onsen ryokou ni shoutai shita",
+    "en": "With that money, I invited my parents on a hot spring trip."
+   },
+   {
+    "ja": "{普段|ふだん} {感情|かんじょう}を {表|おもて}に {出|だ}さない {父|ちち}が、 {照|て}れくさそうに 「ありがとう」と {言|い}った。",
+    "romaji": "fudan kanjou o omote ni dasanai chichi ga, terekusasou ni \"arigatou\" to itta",
+    "en": "My father, who usually does not show his feelings, said \"thank you\" with a shy look."
+   },
+   {
+    "ja": "{育|そだ}てて くれた {恩|おん}を {少|すこ}しでも {返|かえ}せた ような {気|き}が した。",
+    "romaji": "sodatete kureta on o sukoshi demo kaeseta you na ki ga shita",
+    "en": "I felt as if I had repaid, even a little, my debt for being raised."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How did the writer feel about the salary?",
+    "options": [
+     "It felt weighty because they earned it",
+     "It was much larger than expected",
+     "It was disappointing",
+     "It was quickly spent on clothes"
+    ],
+    "answer": 0,
+    "from": 1
+   },
+   {
+    "q": "What did the writer do with the money?",
+    "options": [
+     "Invited their parents on a hot spring trip",
+     "Saved it all",
+     "Bought a car",
+     "Gave it to a charity"
+    ],
+    "answer": 0,
+    "from": 2
+   },
+   {
+    "q": "How did the father react?",
+    "options": [
+     "He said thank you shyly",
+     "He refused the trip",
+     "He cried loudly",
+     "He said nothing"
+    ],
+    "answer": 0,
+    "from": 3
+   }
+  ]
+ }
+]
