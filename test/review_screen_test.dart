@@ -19,9 +19,11 @@ import 'package:kotobana/features/learn/goal_check.dart';
 import 'package:kotobana/features/learn/goal_screen.dart' show LevelData;
 import 'package:kotobana/features/learn/kanji_path.dart';
 import 'package:kotobana/features/learn/path_goals.dart';
+import 'package:kotobana/features/listening/listening_lesson_screen.dart';
 import 'package:kotobana/features/profile/daily_stats.dart';
 import 'package:kotobana/features/review/forgotten_words.dart';
 import 'package:kotobana/features/review/review_screen.dart';
+import 'package:kotobana/features/speaking/speaking_lesson_screen.dart';
 import 'package:kotobana/features/vocab/vocab_data.dart';
 import 'package:kotobana/features/vocab/vocab_progress.dart';
 
@@ -89,7 +91,7 @@ void main() {
     expect(find.text('Review'), findsOneWidget);
     expect(find.text('Forgotten words'), findsOneWidget);
     expect(find.text('Free practice'), findsOneWidget);
-    expect(find.text('Nothing learned yet'), findsNWidgets(3));
+    expect(find.text('Nothing learned yet'), findsNWidgets(5));
     expect(tester.widget<FilledButton>(find.widgetWithText(FilledButton, 'Practice')).onPressed, isNull);
   });
 
@@ -194,12 +196,43 @@ void main() {
       },
     );
     expect(find.text('${words.length} words'), findsOneWidget);
-    expect(find.text('Nothing learned yet'), findsNWidgets(2));
+    expect(find.text('Nothing learned yet'), findsNWidgets(4));
     await tester.tap(find.text('Vocabulary'));
     await tester.pumpAndSettle();
     final check = tester.widget<GoalCheckScreen>(find.byType(GoalCheckScreen));
     expect(check.questions.map((q) => q.word).toSet().difference(words.toSet()), isEmpty);
     expect(check.passTitle, 'Practice done');
+  });
+
+  testWidgets('the Listening and Speaking tiles practise sentences of finished listening steps', (tester) async {
+    final goal = data.goals.first;
+    await pump(
+      tester,
+      stored: {
+        'path_progress': jsonEncode({
+          'lessons': {
+            '${goal.id}-listening': {
+              'status': 'done',
+              'score': 1,
+              'completed_at': '2026-11-29T00:00:00Z',
+              'client_updated_at': '2026-11-29T00:00:00Z',
+            },
+          },
+        }),
+      },
+    );
+    expect(find.text('${goal.sentences.length} sentences'), findsNWidgets(2));
+    await tester.ensureVisible(find.text('Listening'));
+    await tester.tap(find.text('Listening'));
+    await tester.pumpAndSettle();
+    final heard = tester.widget<ListeningLessonScreen>(find.byType(ListeningLessonScreen)).lesson.sentences;
+    expect(heard.toSet().difference(goal.sentences.toSet()), isEmpty);
+    await tester.tap(find.byTooltip('Close lesson'));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Speaking'));
+    await tester.tap(find.text('Speaking'));
+    await tester.pumpAndSettle();
+    expect(find.byType(SpeakingLessonScreen), findsOneWidget);
   });
 
   testWidgets('while the dictionary is being prepared, the rest of Review works', (tester) async {
@@ -255,6 +288,7 @@ void main() {
         },
       );
       expect(find.text('Search words…'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Word of the Day'), 200);
       expect(find.text('Word of the Day'), findsOneWidget);
       await tester.scrollUntilVisible(find.text('Browse by topic'), 200);
       expect(find.text('Collection'), findsOneWidget);
@@ -276,6 +310,8 @@ void main() {
     testWidgets('a topic opens the words of that goal', (tester) async {
       await pump(tester, loadDictionary: () async => db);
       await tester.scrollUntilVisible(find.text('Browse by topic'), 200);
+      await tester.ensureVisible(find.text('Browse by topic'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Browse by topic'));
       await tester.pumpAndSettle();
       await tester.tap(find.text(data.goals.first.title));

@@ -88,6 +88,21 @@ void main() {
     expect(orderIsRight(q, ['{本|ほん}', 'を', 'を']), isFalse);
   });
 
+  test('a typed order answer counts in kanji, kana, katakana or romaji, not in another order', () {
+    final p = parse([
+      point('desu', examples: [example('{私|わたし}は / {学生|がくせい}です。', 'watashi wa / gakusei desu', 'I am a student.')]),
+    ]).single;
+    final q = buildGrammarQuiz(GrammarLesson('grammar-n5-l1', 5, 1, [p]), [
+      p,
+    ], math.Random(1)).firstWhere((q) => q.kind == GrammarQuizKind.order);
+    for (final typed in ['私は学生です。', 'わたしは がくせいです', 'ワタシハガクセイデス', 'Watashi wa gakusei desu.']) {
+      expect(typedIsRight(q, typed), isTrue, reason: typed);
+    }
+    for (final typed in ['', ' ', '学生は私です', 'gakusei wa watashi desu']) {
+      expect(typedIsRight(q, typed), isFalse, reason: typed);
+    }
+  });
+
   test('content problems are reported', () {
     List<String> problems(Map<String, Object?> p) => grammarProblems(parse([p]));
     expect(problems(point('ok')), isEmpty);

@@ -6,11 +6,17 @@ import '../learn/goal_check.dart';
 import '../learn/goal_screen.dart' show LevelData;
 import '../learn/kanji_path.dart';
 import '../learn/path_goals.dart';
+import '../listening/listening_data.dart';
 import '../vocab/vocab_data.dart';
 import 'forgotten_words.dart';
 
-/// What the user has finished learning, each item once.
-typedef Learned = ({List<VocabWord> words, List<KanjiEntry> kanji, List<GrammarPoint> points});
+/// What the user has finished learning, each item once. [sentences]: of finished listening or speaking steps.
+typedef Learned = ({
+  List<VocabWord> words,
+  List<KanjiEntry> kanji,
+  List<GrammarPoint> points,
+  List<GrammarExample> sentences,
+});
 
 /// Items of finished lessons: Learning Path steps ([pathDone]), the Vocabulary and Grammar menus' lessons
 /// ([vocabDone], [grammarDone]) and kanji written in the Kanji menu ([written]).
@@ -24,6 +30,7 @@ Learned learnedItems(
   final words = <String, VocabWord>{};
   final kanji = <String, KanjiEntry>{};
   final points = <String, GrammarPoint>{};
+  final sentences = <String, GrammarExample>{};
   for (final g in data.goals) {
     if (!pathDone.any((id) => id.startsWith('${g.id}-'))) continue;
     for (final s in goalSteps(g, words: data.words, kanji: data.kanji, points: data.points)) {
@@ -40,6 +47,10 @@ Learned learnedItems(
         case final GrammarLesson l:
           for (final p in l.points) {
             points.putIfAbsent('${p.level}:${p.id}', () => p);
+          }
+        case final ListeningLesson l:
+          for (final s in l.sentences) {
+            sentences.putIfAbsent(s.ja, () => s);
           }
       }
     }
@@ -59,7 +70,12 @@ Learned learnedItems(
   for (final k in data.kanji) {
     if (written.contains(k.kanji)) kanji.putIfAbsent(k.kanji, () => k);
   }
-  return (words: words.values.toList(), kanji: kanji.values.toList(), points: points.values.toList());
+  return (
+    words: words.values.toList(),
+    kanji: kanji.values.toList(),
+    points: points.values.toList(),
+    sentences: sentences.values.toList(),
+  );
 }
 
 List<T> _some<T>(Iterable<T> items, math.Random random, int n) => ([...items]..shuffle(random)).take(n).toList();
@@ -98,6 +114,10 @@ List<CheckQuestion> kanjiPractice(List<KanjiEntry> kanji, LevelData data, math.R
       hint: firstSoundHint(k.examples.first.$2, word: k.examples.first.$1),
     ),
 ];
+
+/// Up to [n] of [sentences] as one lesson, for the listening or speaking practice.
+ListeningLesson sentencePractice(List<GrammarExample> sentences, math.Random random, {int n = 10}) =>
+    ListeningLesson('review-sentences', 0, 1, _some(sentences, random, n));
 
 /// "What does this pattern mean?" for up to [n] of [points].
 List<CheckQuestion> grammarPractice(List<GrammarPoint> points, LevelData data, math.Random random, {int n = 10}) => [

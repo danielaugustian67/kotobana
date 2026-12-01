@@ -24,7 +24,10 @@ class FakeSync {
     baseUrl: 'http://api',
     client: MockClient((req) async {
       expect(req.headers['Authorization'], 'Bearer T');
-      expect(req.url.path, req.method == 'POST' ? '/rest/v1/rpc/sync_push_user_lesson_progress' : '/rest/v1/user_lesson_progress');
+      expect(
+        req.url.path,
+        req.method == 'POST' ? '/rest/v1/rpc/sync_push_user_lesson_progress' : '/rest/v1/user_lesson_progress',
+      );
       if (req.method == 'POST') {
         if (failPush) return http.Response('{"code":"XX000","message":"boom"}', 500);
         if (rejectPush) return http.Response('{"code":"23514","message":"check violation"}', 400);

@@ -41,7 +41,22 @@ void main() {
 
   test('nothing finished: nothing learned', () {
     final learned = learnedItems(data, pathDone: {}, vocabDone: {}, grammarDone: {}, written: {});
-    expect([learned.words, learned.kanji, learned.points], everyElement(isEmpty));
+    expect([learned.words, learned.kanji, learned.points, learned.sentences], everyElement(isEmpty));
+  });
+
+  test('sentences come from finished listening or speaking steps, each once', () {
+    final g = data.goals.first;
+    final learned = learnedItems(
+      data,
+      pathDone: {'${g.id}-listening', '${g.id}-speaking'},
+      vocabDone: {},
+      grammarDone: {},
+      written: {},
+    );
+    expect(learned.sentences.map((s) => s.ja), g.sentences.map((s) => s.ja));
+    final lesson = sentencePractice(learned.sentences, math.Random(1));
+    expect(lesson.sentences, hasLength(10));
+    expect(lesson.sentences.toSet().difference(learned.sentences.toSet()), isEmpty);
   });
 
   test('practice gives at most 10 questions, fewer when fewer items', () {

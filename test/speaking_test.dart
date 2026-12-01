@@ -121,6 +121,27 @@ void main() {
     expect(popped, [null]);
   });
 
+  testWidgets('Previous goes back a sentence; a sentence said counts once', (tester) async {
+    final popped = await open(tester, () async => '私は学生です');
+    expect(find.byTooltip('Previous'), findsNothing, reason: 'nothing before the first sentence');
+    await tapAndSettle(tester, find.bySemanticsLabel('Speak'));
+    await tapAndSettle(tester, find.text('Next'));
+    await tapAndSettle(tester, find.byTooltip('Previous'));
+    expect(find.text('I am a student.'), findsOneWidget);
+    await tapAndSettle(tester, find.text('Skip'));
+    await tapAndSettle(tester, find.text('Skip'));
+    expect(find.text('1/2'), findsOneWidget);
+    expect(find.byTooltip('Previous'), findsNothing, reason: 'the result is final');
+    await tapAndSettle(tester, find.text('Done'));
+    expect(popped, [0.5]);
+  });
+
+  testWidgets('Skip speaking finishes the step with what was said so far', (tester) async {
+    final popped = await open(tester, () async => '');
+    await tapAndSettle(tester, find.text('Skip speaking'));
+    expect(popped, [0.0]);
+  });
+
   testWidgets('closing before the result pops null', (tester) async {
     final popped = await open(tester, () async => '');
     await tapAndSettle(tester, find.byTooltip('Close lesson'));

@@ -7,13 +7,6 @@ import '../grammar/grammar_data.dart';
 /// Share of a sentence's characters that must be heard for it to count as said.
 const passScore = 0.8;
 
-final _noise = RegExp(r'[\s。、．，,.!?！？「」『』（）()・…〜~]');
-
-/// Hiragana, without spaces or punctuation, so recognizer output and the sentence compare char by char.
-String normalizeSpoken(String s) => String.fromCharCodes(
-  s.replaceAll(_noise, '').runes.map((c) => c >= 0x30A1 && c <= 0x30F6 ? c - 0x60 : c), // katakana → hiragana
-);
-
 /// For each character of [target], whether it was heard: the longest common subsequence with [heard].
 List<bool> heardChars(String target, String heard) {
   final t = target.runes.toList(), h = heard.runes.toList();

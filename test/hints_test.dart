@@ -100,11 +100,11 @@ void main() {
           if (k.level == l) k,
       ];
       final goals = PathGoal.parse(read('path_n$l.json'), l);
-      final meanings = [for (final g in goals) ...g.kanji.map((k) => k.meaning)];
+      final goalKanji = [for (final g in goals) ...g.kanji];
       for (final g in goals) {
         final steps = goalSteps(g, words: words, kanji: kanji, points: points);
         final questions = [
-          ...buildKanjiQuiz(g, levelKanji: levelKanji, levelMeanings: meanings, random: math.Random(1)),
+          ...buildKanjiQuiz(g, levelKanji: levelKanji, levelGoalKanji: goalKanji, random: math.Random(1)),
           for (var seed = 0; seed < 10; seed++)
             ...buildGoalCheck(
               steps,

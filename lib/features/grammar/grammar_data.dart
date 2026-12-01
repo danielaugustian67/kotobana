@@ -175,6 +175,26 @@ class GrammarQuestion {
 /// Right when the tapped chunks make the same sentence, so two identical chunks may swap places.
 bool orderIsRight(GrammarQuestion q, List<String> tapped) => plainOf(tapped.join()) == plainOf(q.example!.ja);
 
+final _noise = RegExp(r'[\s。、．，,.!?！？「」『』（）()・…〜~]');
+
+/// Hiragana, without spaces or punctuation, so heard or typed text and the sentence compare char by char.
+String normalizeSpoken(String s) => String.fromCharCodes(
+  s.replaceAll(_noise, '').runes.map((c) => c >= 0x30A1 && c <= 0x30F6 ? c - 0x60 : c), // katakana → hiragana
+);
+
+/// An order question answered by typing: the sentence as written, all in kana or in romaji; spaces, punctuation
+/// and case aside.
+// shortcut: whole-sentence forms only; a mix (私はがくせいです) is marked wrong. Compare per chunk if learners ask.
+bool typedIsRight(GrammarQuestion q, String typed) {
+  final e = q.example!;
+  String latin(String s) => s.toLowerCase().replaceAll(RegExp('[^a-z]'), '');
+  final t = normalizeSpoken(typed);
+  if (t.isEmpty) return false;
+  return t == normalizeSpoken(plainOf(e.ja)) ||
+      t == normalizeSpoken(kanaOf(e.ja)) ||
+      (latin(typed).isNotEmpty && latin(typed) == latin(e.romaji));
+}
+
 /// Per pattern: a blank, an order and a meaning question, all shuffled.
 List<GrammarQuestion> buildGrammarQuiz(GrammarLesson lesson, List<GrammarPoint> levelPoints, math.Random random) {
   final quiz = <GrammarQuestion>[];

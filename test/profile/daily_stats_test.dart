@@ -15,7 +15,10 @@ class FakeSync {
   late final api = AuthApi(
     baseUrl: 'http://api',
     client: MockClient((req) async {
-      expect(req.url.path, req.method == 'POST' ? '/rest/v1/rpc/sync_push_user_daily_stats' : '/rest/v1/user_daily_stats');
+      expect(
+        req.url.path,
+        req.method == 'POST' ? '/rest/v1/rpc/sync_push_user_daily_stats' : '/rest/v1/user_daily_stats',
+      );
       if (req.method == 'POST') {
         pushed.addAll([for (final r in (jsonDecode(req.body) as Map)['rows'] as List) r as Map<String, dynamic>]);
         return http.Response('1', 200);

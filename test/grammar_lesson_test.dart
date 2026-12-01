@@ -170,6 +170,28 @@ void main() {
     }
   });
 
+  testWidgets('the order question can be typed instead of built from chunks', (tester) async {
+    await open(tester);
+    await tapAndSettle(tester, find.text('Next'));
+    await tapAndSettle(tester, find.text('Start quiz'));
+    final quiz = buildGrammarQuiz(lesson, lesson.points, math.Random(1));
+    for (final q in quiz) {
+      if (q.kind == GrammarQuizKind.order) {
+        await tapAndSettle(tester, find.text('Type it instead'));
+        expect(find.byKey(const ValueKey('chunk-0')), findsNothing);
+        expect(tester.widget<FilledButton>(find.widgetWithText(FilledButton, 'Check')).onPressed, isNull);
+        await tester.enterText(find.byType(TextField), q.example!.romaji.replaceAll('/', ''));
+        await tester.pump();
+        await tapAndSettle(tester, find.text('Check'));
+        expect(find.byKey(const ValueKey('answer-correct')), findsOneWidget);
+        return;
+      }
+      await tapAndSettle(tester, find.byKey(ValueKey('option-${q.answer}')));
+      await tapAndSettle(tester, find.text('Next'));
+    }
+    fail('no order question');
+  });
+
   testWidgets('X on the result page and system back still pop the score', (tester) async {
     var popped = await open(tester);
     await finishQuiz(tester);

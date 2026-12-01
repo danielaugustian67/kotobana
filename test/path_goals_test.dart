@@ -84,7 +84,12 @@ void main() {
       final dropped = l != 5
           ? const <String>{}
           : {
-              'キロ|キログラム', 'キログラム|キロ', 'キロ|キロメートル', 'キロメートル|キロ', 'じゃ|じゃあ', 'じゃあ|じゃ', //
+              'キロ|キログラム',
+              'キログラム|キロ',
+              'キロ|キロメートル',
+              'キロメートル|キロ',
+              'じゃ|じゃあ',
+              'じゃあ|じゃ', //
               'そうして|そして', 'そして|そうして',
             };
       // A goal word without |reading stands for every reading of that word.
@@ -186,15 +191,19 @@ void main() {
     }
   });
 
-  test('the kanji quiz asks each kanji\'s meaning and its first word\'s reading', () {
+  test('the kanji quiz asks each kanji\'s meaning, the kanji for its meaning and its first word\'s reading', () {
     final g = goals.first;
     final quiz = buildKanjiQuiz(
       g,
       levelKanji: n5Kanji,
-      levelMeanings: [for (final g in goals) ...g.kanji.map((k) => k.meaning)],
+      levelGoalKanji: [for (final g in goals) ...g.kanji],
       random: math.Random(2),
     );
-    expect(quiz, hasLength(g.kanji.length * 2));
+    expect(quiz, hasLength(g.kanji.length * 3));
+    final sunDay = quiz.firstWhere((q) => q.prompt == 'sun; day');
+    expect(sunDay.options[sunDay.answer], '日');
+    final goalKanji = [for (final g in goals) ...g.kanji];
+    expect(sunDay.options.where((o) => goalKanji.any((k) => k.kanji == o && k.meaning == 'sun; day')), hasLength(1));
     for (final q in quiz) {
       expect(q.options.toSet(), hasLength(4));
     }
@@ -215,7 +224,7 @@ void main() {
     final quiz = buildKanjiQuiz(
       one,
       levelKanji: n5Kanji,
-      levelMeanings: [for (final g in goals) ...g.kanji.map((k) => k.meaning)],
+      levelGoalKanji: [for (final g in goals) ...g.kanji],
       random: math.Random(1),
     );
     for (final q in quiz) {

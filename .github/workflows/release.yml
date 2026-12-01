@@ -1,0 +1,78 @@
+# On a version tag (v1.2.3): builds the Android APKs and an unsigned iOS IPA, and attaches them to a GitHub Release.
+# The IPA has no signature: install it with Sideloadly or SideStore (a free Apple ID re-signs it every 7 days).
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch: # a manual run builds the files as artifacts, without a Release
+
+env:
+  FLUTTER_VERSION: '3.47.6'
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # shortcut: signed with the debug key (as in android/app/build.gradle.kts); add a release keystore as a secret
+      # before publishing on the Play Store.
+      - run: flutter build apk --release --split-per-abi
+      - run: |
+          mkdir dist
+          for abi in arm64-v8a armeabi-v7a x86_64; do
+            cp build/app/outputs/flutter-apk/app-$abi-release.apk dist/kotobana-${{ github.ref_name }}-android-$abi.apk
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: dist/*.apk
+
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      - run: |
+          mkdir -p dist/Payload
+          cp -R build/ios/iphoneos/Runner.app dist/Payload/
+          cd dist && zip -qr kotobana-${{ github.ref_name }}-ios-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios
+          path: dist/*.ipa
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [android, ios]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
+          body: |
+            **Android:** most phones use `arm64-v8a`; older 32-bit phones `armeabi-v7a`.
+            **iOS:** the IPA is unsigned. Install it with Sideloadly or SideStore using your Apple ID.

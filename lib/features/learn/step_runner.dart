@@ -92,7 +92,7 @@ Future<Set<String>?> runStep(
   return doneIn(await progress.complete(step.id, score));
 }
 
-/// Read and write each kanji, then a quiz on their meanings and readings. Null until every kanji is written and
+/// Read and write each kanji, then a quiz on their meanings, kanji and readings. Null until every kanji is written and
 /// the quiz is passed.
 Future<double?> _kanjiLesson(
   BuildContext context, {
@@ -136,9 +136,9 @@ Future<double?> _kanjiLesson(
         questions: buildKanjiQuiz(
           goal,
           levelKanji: levelKanji,
-          levelMeanings: [
+          levelGoalKanji: [
             for (final g in data.goals)
-              if (g.level == goal.level) ...g.kanji.map((k) => k.meaning),
+              if (g.level == goal.level) ...g.kanji,
           ],
           random: math.Random(),
         ),

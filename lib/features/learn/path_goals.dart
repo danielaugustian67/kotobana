@@ -253,12 +253,13 @@ CheckQuestion choiceQuestion(
   );
 }
 
-/// The kanji lesson's quiz: each kanji's meaning and the reading of its first theme word, shuffled.
-/// [levelMeanings]: every goal's kanji meanings of the level, so a goal of one or two kanji still gets 4 options.
+/// The kanji lesson's quiz: each kanji's meaning, the kanji for that meaning and the reading of its first theme
+/// word, shuffled. [levelGoalKanji]: every goal's kanji of the level, so a goal of one or two kanji still gets 4
+/// options.
 List<CheckQuestion> buildKanjiQuiz(
   PathGoal g, {
   required List<KanjiEntry> levelKanji,
-  required List<String> levelMeanings,
+  required List<GoalKanji> levelGoalKanji,
   required math.Random random,
 }) {
   final readings = [
@@ -272,8 +273,17 @@ List<CheckQuestion> buildKanjiQuiz(
         'What does this kanji mean?',
         k.kanji,
         k.meaning,
-        levelMeanings,
+        levelGoalKanji.map((x) => x.meaning),
         hint: 'You saw it in: ${k.words.map((w) => _seenWord(w, k.meaning)).join(', ')}.',
+      ),
+      choiceQuestion(
+        random,
+        'Which kanji means this?',
+        k.meaning,
+        k.kanji,
+        // Another kanji with the same meaning would be a second right answer.
+        levelGoalKanji.where((x) => x.meaning != k.meaning).map((x) => x.kanji),
+        hint: 'You saw it in words read: ${k.words.map((w) => '${w.$2} (${toRomaji(w.$2)})').join(', ')}.',
       ),
       choiceQuestion(
         random,

@@ -25,7 +25,10 @@ void main() {
             expect(req.url.queryParameters['grant_type'], 'password');
             final b = jsonDecode(req.body) as Map;
             if (b['password'] != 'hanami123') {
-              return http.Response('{"code":400,"error_code":"invalid_credentials","msg":"Invalid login credentials"}', 400);
+              return http.Response(
+                '{"code":400,"error_code":"invalid_credentials","msg":"Invalid login credentials"}',
+                400,
+              );
             }
             return http.Response(_session('A1', 'R1'), 200);
           case '/auth/v1/user':
@@ -84,7 +87,10 @@ void main() {
       baseUrl: 'http://api',
       client: MockClient((req) async {
         if (req.url.path == '/auth/v1/token') {
-          return http.Response('{"code":400,"error_code":"refresh_token_not_found","msg":"Invalid Refresh Token"}', 400);
+          return http.Response(
+            '{"code":400,"error_code":"refresh_token_not_found","msg":"Invalid Refresh Token"}',
+            400,
+          );
         }
         return http.Response('{"code":403,"error_code":"bad_jwt","msg":"invalid JWT"}', 403);
       }),
@@ -206,7 +212,10 @@ void main() {
             return http.Response('{}', 200);
           case '/auth/v1/verify':
             if (b['token'] != '123456') {
-              return http.Response('{"code":403,"error_code":"otp_expired","msg":"Token has expired or is invalid"}', 403);
+              return http.Response(
+                '{"code":403,"error_code":"otp_expired","msg":"Token has expired or is invalid"}',
+                403,
+              );
             }
             return http.Response(_session('V1', 'VR'), 200);
           case '/auth/v1/user':

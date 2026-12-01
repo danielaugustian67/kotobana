@@ -19,6 +19,9 @@ import '../learn/goal_check.dart';
 import '../profile/daily_stats.dart';
 import '../learn/goal_screen.dart' show LevelData, doneIn;
 import '../learn/learn_screen.dart' show loadLevelData;
+import '../listening/listening_data.dart';
+import '../listening/listening_lesson_screen.dart';
+import '../speaking/speaking_lesson_screen.dart';
 import '../vocab/vocab_progress.dart';
 import 'forgotten_words.dart';
 import 'review_data.dart';
@@ -125,6 +128,17 @@ class _ReviewScreenState extends State<ReviewScreen> {
     );
     if (score != null) {
       await widget.stats?.review(answered: questions.length, correct: (score * questions.length).round());
+    }
+    await _load();
+  }
+
+  /// A listening or speaking lesson of learned sentences; its score counts like a quiz's.
+  Future<void> _practiseSentences(Widget Function(ListeningLesson lesson) screen) async {
+    final lesson = sentencePractice(_learned!.sentences, _random);
+    final score = await Navigator.of(context).push<double>(MaterialPageRoute(builder: (_) => screen(lesson)));
+    if (score != null) {
+      final n = lesson.sentences.length;
+      await widget.stats?.review(answered: n, correct: (score * n).round());
     }
     await _load();
   }
@@ -374,6 +388,36 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 unit: 'patterns',
                 color: const Color(0xFF3F9A62),
                 onTap: () => _practise(grammarPractice(learned.points, data, _random)),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _SkillTile(
+                glyph: '聞',
+                name: 'Listening',
+                count: learned.sentences.length,
+                unit: 'sentences',
+                color: const Color(0xFF4F84C4),
+                onTap: () => _practiseSentences(
+                  (lesson) => ListeningLessonScreen(
+                    lesson: lesson,
+                    levelSentences: [for (final g in data.goals) ...g.sentences],
+                  ),
+                ),
+              ),
+              const SizedBox(width: 10),
+              _SkillTile(
+                glyph: '話',
+                name: 'Speaking',
+                count: learned.sentences.length,
+                unit: 'sentences',
+                color: const Color(0xFFD9692F),
+                onTap: () => _practiseSentences((lesson) => SpeakingLessonScreen(lesson: lesson)),
               ),
             ],
           ),

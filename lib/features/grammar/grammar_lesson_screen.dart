@@ -41,6 +41,8 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   final _picks = <int, int>{};
   final _placedAt = <int, List<int>>{}; // order: option indices in the order tapped
   final _orderRightAt = <int, bool>{};
+  final _typedAt = <int, String>{}; // order, typed instead of built from chunks
+  var _typing = false; // kept for the next order question: the learner chose to type
   var _correct = 0;
 
   int? get _picked => _picks[_step];
@@ -69,7 +71,9 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
 
   void _check() {
     final q = _question!;
-    final right = orderIsRight(q, [for (final i in _placed) q.options[i]]);
+    final right = _typing
+        ? typedIsRight(q, _typedAt[_step] ?? '')
+        : orderIsRight(q, [for (final i in _placed) q.options[i]]);
     setState(() {
       _orderRightAt[_step] = right;
       if (right) _correct++;
@@ -101,7 +105,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
     final VoidCallback? onPressed = q == null
         ? _next
         : checking
-        ? (_placed.length == q.options.length ? _check : null)
+        ? ((_typing ? (_typedAt[_step] ?? '').trim().isNotEmpty : _placed.length == q.options.length) ? _check : null)
         : (_answered ? _next : null);
     return PopScope<double>(
       canPop: !_done, // system back on the result page pops the score too
@@ -159,6 +163,10 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
                                 ? (i) => setState(() => _placed = [..._placed]..remove(i))
                                 : null,
                             onSpeak: _say,
+                            typing: _typing,
+                            typed: _typedAt[_step] ?? '',
+                            onTyped: (v) => setState(() => _typedAt[_step] = v),
+                            onToggleTyping: _orderRight == null ? () => setState(() => _typing = !_typing) : null,
                           ),
                   ),
                 ),
@@ -388,6 +396,10 @@ class _QuestionView extends StatelessWidget {
     required this.onPlace,
     required this.onUnplace,
     required this.onSpeak,
+    required this.typing,
+    required this.typed,
+    required this.onTyped,
+    required this.onToggleTyping,
   });
   final GrammarQuestion question;
   final Color color;
@@ -398,6 +410,12 @@ class _QuestionView extends StatelessWidget {
   final ValueChanged<int>? onPlace;
   final ValueChanged<int>? onUnplace;
   final Future<void> Function(String) onSpeak;
+
+  /// Order: typed instead of built from chunks; [onToggleTyping] is null once answered.
+  final bool typing;
+  final String typed;
+  final ValueChanged<String> onTyped;
+  final VoidCallback? onToggleTyping;
 
   @override
   Widget build(BuildContext context) {
@@ -485,21 +503,45 @@ class _QuestionView extends StatelessWidget {
         style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: AppColors.ink),
       ),
       const SizedBox(height: 16),
-      Container(
-        constraints: const BoxConstraints(minHeight: 64),
-        padding: const EdgeInsets.all(10),
-        decoration: _box,
-        child: Wrap(spacing: 8, runSpacing: 8, children: [for (final i in placed) chunk(i, 'placed', onUnplace)]),
-      ),
-      const SizedBox(height: 18),
-      Wrap(
-        spacing: 8,
-        runSpacing: 8,
-        children: [
-          for (var i = 0; i < q.options.length; i++)
-            if (!placed.contains(i)) chunk(i, 'chunk', onPlace),
-        ],
-      ),
+      if (typing)
+        TextFormField(
+          initialValue: typed,
+          enabled: onToggleTyping != null,
+          onChanged: onTyped,
+          style: const TextStyle(fontSize: 20, color: AppColors.ink),
+          decoration: const InputDecoration(
+            hintText: 'Type it in Japanese or romaji',
+            filled: true,
+            fillColor: Colors.white,
+            border: OutlineInputBorder(borderRadius: BorderRadius.all(Radius.circular(12))),
+          ),
+        )
+      else ...[
+        Container(
+          constraints: const BoxConstraints(minHeight: 64),
+          padding: const EdgeInsets.all(10),
+          decoration: _box,
+          child: Wrap(spacing: 8, runSpacing: 8, children: [for (final i in placed) chunk(i, 'placed', onUnplace)]),
+        ),
+        const SizedBox(height: 18),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (var i = 0; i < q.options.length; i++)
+              if (!placed.contains(i)) chunk(i, 'chunk', onPlace),
+          ],
+        ),
+      ],
+      if (onToggleTyping case final toggle?)
+        Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton(
+            onPressed: toggle,
+            style: TextButton.styleFrom(foregroundColor: color),
+            child: Text(typing ? 'Use the word tiles' : 'Type it instead'),
+          ),
+        ),
       if (orderRight case final right?) ...[
         const SizedBox(height: 18),
         AnswerTile(

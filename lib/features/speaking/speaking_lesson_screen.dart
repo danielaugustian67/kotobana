@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../grammar/furigana.dart';
 import '../grammar/grammar_data.dart';
@@ -13,7 +14,7 @@ import 'speaking_data.dart';
 
 /// A speaking lesson: each sentence is shown and can be heard, the user says it into the microphone and sees which
 /// characters were heard. A sentence counts when [passScore] of it is heard, on any try. Without speech
-/// recognition the user checks themselves. Pops the score (said / sentences) when finished, null when closed.
+/// recognition the user checks themselves. Pops the score (said / sentences) when finished or skipped, null when closed.
 /// Share of sentences said right that finishes a speaking lesson; skipping through does not.
 const speakingPass = 0.5;
 
@@ -42,12 +43,13 @@ class SpeakingLessonScreen extends StatefulWidget {
 class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
   List<GrammarExample> get _sentences => widget.lesson.sentences;
   var _step = 0;
-  var _said = 0;
+  final _saidAt = <int>{}; // sentences said right; a set so going back and on does not count one twice
   var _listening = false;
   var _selfCheck = false; // no speech recognition on this device
   String? _heard;
   SpokenMatch? _best;
 
+  int get _said => _saidAt.length;
   bool get _done => _step == _sentences.length;
   double get _score => _said / _sentences.length;
   bool get _passed => _score >= speakingPass;
@@ -86,12 +88,18 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
       return;
     }
     setState(() {
-      if (said || (_best?.passed ?? false)) _said++;
+      if (said || (_best?.passed ?? false)) _saidAt.add(_step);
       _step++;
       _heard = null;
       _best = null;
     });
   }
+
+  void _back() => setState(() {
+    _step--;
+    _heard = null;
+    _best = null;
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -120,6 +128,15 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
             icon: const Icon(CupertinoIcons.xmark),
             onPressed: () => Navigator.of(context).pop(_done ? _result : null),
           ),
+          actions: [
+            // Speaking is the learner's choice (no mic, noisy place): skipping still finishes the step.
+            if (!_done)
+              TextButton(
+                onPressed: () => Navigator.of(context).pop(_score),
+                style: TextButton.styleFrom(foregroundColor: AppColors.muted),
+                child: const Text('Skip speaking'),
+              ),
+          ],
           title: ClipRRect(
             borderRadius: const BorderRadius.all(Radius.circular(5)),
             child: TweenAnimationBuilder<double>(
@@ -163,18 +180,25 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
                 ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Pressable(
-                  child: FilledButton(
-                    onPressed: withHaptic(_listening ? null : () => _next(said: _selfCheck)),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: color,
-                      foregroundColor: Colors.white,
-                      minimumSize: const Size.fromHeight(54),
-                      shape: const StadiumBorder(),
-                      textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                child: Row(
+                  children: [
+                    if (_step > 0 && !_done && !_listening) LessonBackButton(color: color, onPressed: _back),
+                    Expanded(
+                      child: Pressable(
+                        child: FilledButton(
+                          onPressed: withHaptic(_listening ? null : () => _next(said: _selfCheck)),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size.fromHeight(54),
+                            shape: const StadiumBorder(),
+                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                          ),
+                          child: Text(label),
+                        ),
+                      ),
                     ),
-                    child: Text(label),
-                  ),
+                  ],
                 ),
               ),
             ],
