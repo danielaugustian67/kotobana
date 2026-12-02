@@ -25,8 +25,18 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      # shortcut: signed with the debug key (as in android/app/build.gradle.kts); add a release keystore as a secret
-      # before publishing on the Play Store.
+      # The runner's debug key is new on every run, so its SHA-1 never matches Google Cloud: sign with the fixed release key.
+      - name: Write release signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
+            echo "::error::Add the ANDROID_KEYSTORE_BASE64 and ANDROID_KEYSTORE_PASSWORD secrets (Google sign-in needs the release key)."
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.jks
+          printf 'storeFile=release.jks\nstorePassword=%s\nkeyAlias=upload\nkeyPassword=%s\n' "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > android/key.properties
       - run: flutter build apk --release --split-per-abi
       - run: |
           mkdir dist
