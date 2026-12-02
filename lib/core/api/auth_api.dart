@@ -38,6 +38,7 @@ class AuthException implements Exception {
     'invalid_email' => 'Enter a valid email address.',
     'invalid_google_token' => 'Google sign-in failed. Please try again.',
     'google_unsupported' => 'Google sign-in is not available here. Use email instead.',
+    'google_config' => "Google sign-in isn't set up for this app build. Use email for now.",
     'invalid_code' => 'That code is wrong or has expired.',
     'confirm_email' => 'Check your email to confirm your account, then sign in.',
     'rate_limited' => 'Too many attempts. Wait a minute and try again.',
@@ -87,22 +88,51 @@ class AuthApi {
   Future<AuthUser?> signInWithGoogle() async {
     final g = GoogleSignIn.instance;
     final ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
-    _googleInit ??= g.initialize(
-      clientId: kIsWeb ? googleWebClientId : (ios ? googleIosClientId : null),
-      serverClientId: kIsWeb ? null : googleWebClientId,
-    );
-    await _googleInit;
+    try {
+      await (_googleInit ??= g.initialize(
+        clientId: kIsWeb ? googleWebClientId : (ios ? googleIosClientId : null),
+        serverClientId: kIsWeb ? null : googleWebClientId,
+      ));
+    } catch (e) {
+      // A failed init would otherwise be cached and rethrown on every tap.
+      _googleInit = null;
+      debugPrint('Google sign-in init failed: $e');
+      throw const AuthException('google_config');
+    }
     // shortcut: web needs Google's rendered button (renderButton) instead of authenticate(); add it if the web build gets sign-in.
     if (!g.supportsAuthenticate()) throw const AuthException('google_unsupported');
     final String? idToken;
     try {
       idToken = (await g.authenticate()).authentication.idToken;
     } on GoogleSignInException catch (e) {
-      if (e.code == GoogleSignInExceptionCode.canceled) return null;
+      debugPrint('Google sign-in failed: ${e.code.name} ${e.description}');
+      final code = googleErrorCode(e.code, e.description);
+      if (code == null) return null;
+      throw AuthException(code);
+    } catch (e) {
+      // PlatformException etc. from the plugin: never let it escape silently.
+      debugPrint('Google sign-in failed: $e');
       throw const AuthException('invalid_google_token');
     }
     if (idToken == null) throw const AuthException('invalid_google_token');
     return google(idToken);
+  }
+
+  /// App code for a google_sign_in failure; null for a real user cancel.
+  /// Android's Credential Manager reports a misconfigured app (APK's SHA-1 not registered on an Android
+  /// OAuth client, wrong package name) as a *cancel* with "[16] Account reauth failed" or "[28444] Developer
+  /// console is not set up correctly", so those are told apart by the message.
+  @visibleForTesting
+  static String? googleErrorCode(GoogleSignInExceptionCode code, String? description) {
+    final d = description ?? '';
+    final misconfigured = RegExp(r'\[(10|16|28444)\]|reauth|developer console', caseSensitive: false).hasMatch(d);
+    return switch (code) {
+      GoogleSignInExceptionCode.canceled => misconfigured ? 'google_config' : null,
+      GoogleSignInExceptionCode.clientConfigurationError ||
+      GoogleSignInExceptionCode.providerConfigurationError => 'google_config',
+      _ when misconfigured => 'google_config',
+      _ => 'invalid_google_token',
+    };
   }
 
   /// Signs in with a Google ID token (from google_sign_in, issued for the web client ID).

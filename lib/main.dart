@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart' show CupertinoPageTransition, CupertinoPageTransitionsBuilder;
-import 'package:flutter/foundation.dart' show defaultTargetPlatform;
+import 'package:flutter/foundation.dart' show debugPrint, defaultTargetPlatform;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -80,6 +80,7 @@ class AuthGate extends StatefulWidget {
 class _AuthGateState extends State<AuthGate> {
   AuthUser? _user;
   var _restoring = true;
+  var _googleBusy = false;
   final _music = BackgroundMusic();
 
   @override
@@ -107,15 +108,28 @@ class _AuthGateState extends State<AuthGate> {
   }
 
   Future<void> _googleLogin() async {
+    // A second tap while the picker is up would start another request and interrupt the first.
+    if (_googleBusy) return;
+    _googleBusy = true;
     try {
       final user = await widget.api.signInWithGoogle();
       if (user != null && mounted) setState(() => _user = user);
     } on AuthException catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context)
-        ..hideCurrentSnackBar()
-        ..showSnackBar(SnackBar(content: Text(e.message)));
+      _toast(e.message);
+    } catch (e, st) {
+      // Anything unexpected must still surface, or the tap looks like it did nothing.
+      debugPrint('Google login error: $e\n$st');
+      _toast(const AuthException('internal').message);
+    } finally {
+      _googleBusy = false;
     }
+  }
+
+  void _toast(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
   }
 
   Future<void> _logout() async {
