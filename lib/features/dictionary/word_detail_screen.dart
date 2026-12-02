@@ -117,7 +117,7 @@ class _WordDetailScreenState extends State<WordDetailScreen> {
         ],
       ),
       body: e == null
-          ? const Center(
+          ? Center(
               child: Text('This word is not in the dictionary.', style: TextStyle(color: AppColors.muted)),
             )
           : _Body(entry: e, kanjiLevels: widget.kanjiLevels, speak: widget.speak),
@@ -165,7 +165,7 @@ class _Body extends StatelessWidget {
           runSpacing: 6,
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [
-            Text(e.romaji, style: const TextStyle(fontSize: 15, color: AppColors.muted)),
+            Text(e.romaji, style: TextStyle(fontSize: 15, color: AppColors.muted)),
             if (e.jlpt case final level?) _Tag('N$level', strong: true),
             if (e.isCommon) const _Tag('Common'),
             // Read from the kana: the kanji alone could be read several ways.
@@ -185,7 +185,7 @@ class _Body extends StatelessWidget {
               padding: EdgeInsets.only(top: i == 0 ? 0 : 12, bottom: 4),
               child: Text(
                 s.pos.join(' · '),
-                style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
+                style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
               ),
             ),
           Padding(
@@ -195,10 +195,10 @@ class _Body extends StatelessWidget {
               children: [
                 SizedBox(
                   width: 26,
-                  child: Text('${s.number}', style: const TextStyle(fontSize: 16, color: AppColors.muted)),
+                  child: Text('${s.number}', style: TextStyle(fontSize: 16, color: AppColors.muted)),
                 ),
                 Expanded(
-                  child: Text(s.gloss, style: const TextStyle(fontSize: 16, color: AppColors.ink)),
+                  child: Text(s.gloss, style: TextStyle(fontSize: 16, color: AppColors.ink)),
                 ),
               ],
             ),
@@ -264,7 +264,7 @@ class _Section extends StatelessWidget {
     padding: const EdgeInsets.only(top: 24, bottom: 8),
     child: Text(
       title,
-      style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
+      style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
     ),
   );
 }

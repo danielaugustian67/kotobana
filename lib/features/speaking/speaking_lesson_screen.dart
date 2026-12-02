@@ -145,7 +145,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
               builder: (context, value, _) => LinearProgressIndicator(
                 value: value,
                 minHeight: 10,
-                backgroundColor: const Color(0xB3D6C6E2),
+                backgroundColor: AppColors.line,
                 color: color,
                 semanticsLabel: 'Lesson progress',
               ),
@@ -215,7 +215,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
       children: [
         Text(
           '${_step + 1} / ${_sentences.length} · Say it in Japanese',
-          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
+          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
         ),
         const SizedBox(height: 14),
         Container(
@@ -231,10 +231,10 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
               const SizedBox(height: 4),
               Text(
                 chunkTextsOf(s.romaji).join(' '),
-                style: const TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
+                style: TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
               ),
               const SizedBox(height: 6),
-              Text(s.en, style: const TextStyle(fontSize: 14.5, color: AppColors.ink)),
+              Text(s.en, style: TextStyle(fontSize: 14.5, color: AppColors.ink)),
             ],
           ),
         ),
@@ -277,7 +277,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
                 ? 'Listening… tap the mic when you are done'
                 : 'Tap the microphone and say the sentence',
             textAlign: TextAlign.center,
-            style: const TextStyle(fontSize: 13.5, color: AppColors.muted),
+            style: TextStyle(fontSize: 13.5, color: AppColors.muted),
           ),
         ),
         if (_heard != null && best != null) ...[const SizedBox(height: 18), _Result(heard: _heard!, best: best)],
@@ -352,7 +352,7 @@ class _Result extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             heard.isEmpty ? 'Nothing was heard.' : 'Heard: $heard',
-            style: const TextStyle(fontSize: 14, color: AppColors.muted),
+            style: TextStyle(fontSize: 14, color: AppColors.muted),
           ),
           const SizedBox(height: 8),
           Semantics(

@@ -98,7 +98,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               backgroundColor: AppColors.blush,
               child: Text(
                 widget.name.isEmpty ? '?' : widget.name.characters.first.toUpperCase(),
-                style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
+                style: TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
               ),
             ),
             const SizedBox(width: 14),
@@ -107,7 +107,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 widget.name,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.ink),
+                style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.ink),
               ),
             ),
           ],
@@ -124,7 +124,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   children: [
                     Text(
                       'Level $level',
-                      style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.ink),
+                      style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.ink),
                     ),
                     const SizedBox(height: 6),
                     ClipRRect(
@@ -139,7 +139,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     const SizedBox(height: 6),
                     Text(
                       '${total.xp} XP · ${to - total.xp} to level ${level + 1}',
-                      style: const TextStyle(fontSize: 13.5, color: AppColors.muted),
+                      style: TextStyle(fontSize: 13.5, color: AppColors.muted),
                     ),
                   ],
                 ),
@@ -155,7 +155,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               const SizedBox(width: 12),
               Expanded(
                 child: streak.current == 0
-                    ? const Text(
+                    ? Text(
                         'Start your streak today',
                         style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink),
                       )
@@ -168,10 +168,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             children: [
                               Text(
                                 '${streak.current}',
-                                style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w800, color: AppColors.ink),
+                                style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800, color: AppColors.ink),
                               ),
                               const SizedBox(width: 6),
-                              const Text(
+                              Text(
                                 'day streak',
                                 style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
                               ),
@@ -182,7 +182,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                               streak.activeToday ? 'Done for today' : 'Study today to keep it',
                               'longest ${streak.longest}',
                             ].join(' · '),
-                            style: const TextStyle(fontSize: 13.5, color: AppColors.muted),
+                            style: TextStyle(fontSize: 13.5, color: AppColors.muted),
                           ),
                         ],
                       ),
@@ -213,7 +213,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             Text(
               '${_months[_month.month - 1]} ${_month.year}',
-              style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink),
+              style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink),
             ),
             IconButton(
               tooltip: 'Next month',
@@ -249,6 +249,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
           ],
         ),
         const SizedBox(height: 26),
+        const _Heading('Theme'),
+        const _Card(child: _ThemePicker()),
+        const SizedBox(height: 26),
         _Heading('Today · ${days[today]?.xp ?? 0} / ${_goal.xp} XP'),
         _Card(
           child: StudySettings(stats: widget.stats, reminders: _reminders, onGoal: (g) => setState(() => _goal = g)),
@@ -263,7 +266,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 label: const Text('Log out'),
                 style: OutlinedButton.styleFrom(
                   foregroundColor: AppColors.plum,
-                  side: const BorderSide(color: AppColors.petal),
+                  side: BorderSide(color: AppColors.petal),
                   minimumSize: const Size(0, 44),
                   shape: const StadiumBorder(),
                 ),
@@ -276,6 +279,34 @@ class _ProfileScreenState extends State<ProfileScreen> {
   }
 }
 
+/// Colours and pictures of the app: one segment per theme, with its accent as a dot.
+class _ThemePicker extends StatelessWidget {
+  const _ThemePicker();
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+    width: double.infinity,
+    child: SegmentedButton<AppTheme>(
+      segments: [
+        for (final t in AppTheme.values)
+          ButtonSegment(
+            value: t,
+            icon: Icon(Icons.circle, color: t.palette.rose, size: 14),
+            label: Text(t.label),
+          ),
+      ],
+      selected: {AppTheme.current.value},
+      showSelectedIcon: false,
+      onSelectionChanged: (s) => AppTheme.select(s.single),
+      style: SegmentedButton.styleFrom(
+        selectedBackgroundColor: AppColors.blush,
+        selectedForegroundColor: AppColors.roseDeep,
+        padding: const EdgeInsets.symmetric(vertical: 10),
+      ),
+    ),
+  );
+}
+
 class _Heading extends StatelessWidget {
   const _Heading(this.text);
   final String text;
@@ -285,7 +316,7 @@ class _Heading extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: 10),
     child: Text(
       text,
-      style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
+      style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
     ),
   );
 }
@@ -300,7 +331,9 @@ class _Card extends StatelessWidget {
     decoration: BoxDecoration(
       color: Colors.white.withValues(alpha: 0.85),
       borderRadius: const BorderRadius.all(Radius.circular(18)),
-      boxShadow: const [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 4), blurRadius: 12)],
+      boxShadow: [
+        BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 4), blurRadius: 12),
+      ],
     ),
     child: child,
   );
@@ -350,7 +383,7 @@ class _StampBook extends StatelessWidget {
             for (final d in const ['M', 'T', 'W', 'T', 'F', 'S', 'S'])
               Expanded(
                 child: Center(
-                  child: Text(d, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                  child: Text(d, style: TextStyle(fontSize: 12, color: AppColors.muted)),
                 ),
               ),
           ],
@@ -423,7 +456,7 @@ class _Week extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
-                  Text(xp[i] == 0 ? '' : '${xp[i]}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+                  Text(xp[i] == 0 ? '' : '${xp[i]}', style: TextStyle(fontSize: 11, color: AppColors.muted)),
                   const SizedBox(height: 4),
                   Container(
                     width: 18,
@@ -468,10 +501,10 @@ class _Stat extends StatelessWidget {
           FittedBox(
             child: Text(
               value,
-              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: AppColors.ink),
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: AppColors.ink),
             ),
           ),
-          Text(label, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+          Text(label, style: TextStyle(fontSize: 12, color: AppColors.muted)),
         ],
       ),
     ),
@@ -538,15 +571,15 @@ class _StudySettingsState extends State<StudySettings> {
 
   @override
   Widget build(BuildContext context) {
-    const title = TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink);
-    const note = TextStyle(fontSize: 13.5, color: AppColors.muted);
+    final title = TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink);
+    final note = TextStyle(fontSize: 13.5, color: AppColors.muted);
     final goal = _goal;
     if (goal == null) return const SizedBox(height: 120);
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Row(
+        Row(
           children: [
             Icon(CupertinoIcons.flag_fill, color: AppColors.plum),
             SizedBox(width: 12),
@@ -575,13 +608,13 @@ class _StudySettingsState extends State<StudySettings> {
           ),
         ),
         const SizedBox(height: 6),
-        const Text('A lesson is 10 XP; each right answer 1 XP.', style: note),
+        Text('A lesson is 10 XP; each right answer 1 XP.', style: note),
         const Divider(height: 28),
         Row(
           children: [
-            const Icon(CupertinoIcons.bell_fill, color: AppColors.plum),
+            Icon(CupertinoIcons.bell_fill, color: AppColors.plum),
             const SizedBox(width: 12),
-            const Expanded(child: Text('Daily reminder', style: title)),
+            Expanded(child: Text('Daily reminder', style: title)),
             Switch(
               value: _reminder != null,
               activeThumbColor: AppColors.rose,
@@ -593,7 +626,7 @@ class _StudySettingsState extends State<StudySettings> {
           Row(
             children: [
               const SizedBox(width: 36),
-              const Expanded(child: Text("Skipped once the day's goal is reached.", style: note)),
+              Expanded(child: Text("Skipped once the day's goal is reached.", style: note)),
               TextButton(
                 onPressed: _pickTime,
                 style: TextButton.styleFrom(foregroundColor: AppColors.plum),
@@ -620,13 +653,13 @@ Future<void> showLevelUp(BuildContext context, XpGain gain) {
           const SizedBox(height: 18),
           Text(
             'Level $level!',
-            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.ink),
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.ink),
           ),
           const SizedBox(height: 6),
           Text(
             '+${gain.xp} XP · ${xpForLevel(level + 1) - gain.total} XP to level ${level + 1}',
             textAlign: TextAlign.center,
-            style: const TextStyle(color: AppColors.muted),
+            style: TextStyle(color: AppColors.muted),
           ),
         ],
       ),

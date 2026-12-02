@@ -12,7 +12,11 @@ import 'features/splash/splash_screen.dart';
 
 const _noOverlay = ButtonStyle(overlayColor: WidgetStatePropertyAll(Colors.transparent));
 
-void main() => runApp(KotobanaApp(api: AuthApi()));
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AppTheme.load(); // before the first frame, so the saved theme never flashes Sakura first
+  runApp(KotobanaApp(api: AuthApi()));
+}
 
 class KotobanaApp extends StatelessWidget {
   const KotobanaApp({super.key, required this.api});
@@ -147,7 +151,7 @@ class _AuthGateState extends State<AuthGate> {
 
   Widget _page() {
     if (_restoring) {
-      return const Scaffold(
+      return Scaffold(
         backgroundColor: AppColors.lavender,
         body: Center(child: CircularProgressIndicator(color: AppColors.plum)),
       );

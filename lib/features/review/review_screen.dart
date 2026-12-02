@@ -190,12 +190,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                       [if (word.kana != word.headword) word.kana, word.gloss].join(' · '),
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(fontSize: 15, color: AppColors.plumMid),
+                      style: TextStyle(fontSize: 15, color: AppColors.plumMid),
                     ),
                   ],
                 ),
               ),
-              const Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
+              Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
             ],
           ),
         ),
@@ -212,17 +212,17 @@ class _ReviewScreenState extends State<ReviewScreen> {
         ),
         child: Row(
           children: [
-            const Icon(CupertinoIcons.star_fill, color: AppColors.plum, size: 22),
+            Icon(CupertinoIcons.star_fill, color: AppColors.plum, size: 22),
             const SizedBox(width: 10),
-            const Expanded(
+            Expanded(
               child: Text(
                 'Collection',
                 style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink),
               ),
             ),
-            Text(_saved == 1 ? '1 word' : '$_saved words', style: const TextStyle(color: AppColors.muted)),
+            Text(_saved == 1 ? '1 word' : '$_saved words', style: TextStyle(color: AppColors.muted)),
             const SizedBox(width: 6),
-            const Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
+            Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
           ],
         ),
       ),
@@ -235,7 +235,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
           for (final level in const [5, 4, 3, 2, 1])
             ActionChip(
               label: Text('N$level'),
-              labelStyle: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.roseDeep),
+              labelStyle: TextStyle(fontWeight: FontWeight.w700, color: AppColors.roseDeep),
               backgroundColor: Colors.white.withValues(alpha: 0.85),
               side: BorderSide.none,
               shape: const StadiumBorder(),
@@ -269,7 +269,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text(
+                  Text(
                     'Browse by topic',
                     style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink),
                   ),
@@ -277,12 +277,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                     data.goals.take(3).map((g) => g.title).join(' · '),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(fontSize: 14, color: AppColors.muted),
+                    style: TextStyle(fontSize: 14, color: AppColors.muted),
                   ),
                 ],
               ),
             ),
-            const Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
+            Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
           ],
         ),
       ),
@@ -310,10 +310,10 @@ class _ReviewScreenState extends State<ReviewScreen> {
             ),
       child: Row(
         children: [
-          const Icon(CupertinoIcons.search, color: AppColors.plumSoft, size: 20),
+          Icon(CupertinoIcons.search, color: AppColors.plumSoft, size: 20),
           const SizedBox(width: 10),
           Expanded(
-            child: Text(label, style: const TextStyle(fontSize: 16, color: AppColors.muted)),
+            child: Text(label, style: TextStyle(fontSize: 16, color: AppColors.muted)),
           ),
         ],
       ),
@@ -324,7 +324,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
   Widget build(BuildContext context) {
     final data = _data;
     final learned = _learned;
-    const title = Padding(
+    final title = Padding(
       padding: EdgeInsets.only(bottom: 18),
       child: Text(
         'Review',
@@ -338,9 +338,9 @@ class _ReviewScreenState extends State<ReviewScreen> {
         children: [
           title,
           if (_error != null)
-            const Text("Couldn't load your review.", style: TextStyle(color: AppColors.muted))
+            Text("Couldn't load your review.", style: TextStyle(color: AppColors.muted))
           else
-            const Center(child: CircularProgressIndicator(color: AppColors.plum)),
+            Center(child: CircularProgressIndicator(color: AppColors.plum)),
         ],
       );
     }
@@ -354,7 +354,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
         const SizedBox(height: 16),
         _ForgottenCard(count: count, onPractice: quiz.isEmpty ? null : () => _practise(quiz), onSeeList: _seeList),
         const SizedBox(height: 26),
-        const Text(
+        Text(
           'Free practice',
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
         ),
@@ -368,7 +368,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 name: 'Vocabulary',
                 count: learned.words.length,
                 unit: 'words',
-                color: const Color(0xFFD2689C),
+                color: AppColors.rose,
                 onTap: () => _practise(wordPractice(learned.words, data, _random)),
               ),
               const SizedBox(width: 10),
@@ -437,7 +437,7 @@ class _Heading extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: 12),
     child: Text(
       text,
-      style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
+      style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.ink),
     ),
   );
 }
@@ -456,7 +456,9 @@ class _Panel extends StatelessWidget {
       decoration: BoxDecoration(
         color: Colors.white.withValues(alpha: 0.85),
         borderRadius: const BorderRadius.all(Radius.circular(18)),
-        boxShadow: const [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 4), blurRadius: 12)],
+        boxShadow: [
+          BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 4), blurRadius: 12),
+        ],
       ),
       child: child,
     ),
@@ -473,10 +475,10 @@ class _ForgottenCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.fromLTRB(18, 16, 12, 12),
-      decoration: const BoxDecoration(
+      decoration: BoxDecoration(
         color: AppColors.rose,
         borderRadius: BorderRadius.all(Radius.circular(22)),
-        boxShadow: [BoxShadow(color: Color(0xFFA84A79), offset: Offset(0, 6))],
+        boxShadow: [BoxShadow(color: Color.lerp(AppColors.rose, Colors.black, 0.2)!, offset: const Offset(0, 6))],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -573,7 +575,9 @@ class _SkillTile extends StatelessWidget {
             decoration: BoxDecoration(
               color: Colors.white.withValues(alpha: 0.85),
               borderRadius: const BorderRadius.all(Radius.circular(18)),
-              boxShadow: const [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 4), blurRadius: 12)],
+              boxShadow: [
+                BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 4), blurRadius: 12),
+              ],
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -588,10 +592,10 @@ class _SkillTile extends StatelessWidget {
                   name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.ink),
+                  style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.ink),
                 ),
                 const SizedBox(height: 2),
-                Text(detail, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+                Text(detail, style: TextStyle(fontSize: 12.5, color: AppColors.muted)),
               ],
             ),
           ),
@@ -642,9 +646,9 @@ class _ForgottenListPageState extends State<_ForgottenListPage> {
         title: const Text('Forgotten words'),
       ),
       body: cards == null
-          ? const Center(child: CircularProgressIndicator(color: AppColors.plum))
+          ? Center(child: CircularProgressIndicator(color: AppColors.plum))
           : cards.isEmpty
-          ? const Center(
+          ? Center(
               child: Text('No forgotten words', style: TextStyle(fontSize: 16, color: AppColors.muted)),
             )
           : ListView(
@@ -674,7 +678,7 @@ class _ForgottenListPageState extends State<_ForgottenListPage> {
                                   [if (reading != word) reading, c.meaning].where((s) => s.isNotEmpty).join(' · '),
                                   maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(fontSize: 14, color: AppColors.muted),
+                                  style: TextStyle(fontSize: 14, color: AppColors.muted),
                                 ),
                               ],
                             ),

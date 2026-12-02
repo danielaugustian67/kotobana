@@ -98,11 +98,11 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
   Widget _body() {
     final words = _words;
     if (_error != null) {
-      return const Center(
+      return Center(
         child: Text("Couldn't load the vocabulary.", style: TextStyle(color: AppColors.muted)),
       );
     }
-    if (words == null) return const Center(child: CircularProgressIndicator(color: AppColors.plum));
+    if (words == null) return Center(child: CircularProgressIndicator(color: AppColors.plum));
 
     final continueId = _lessons.where((l) => _results[l.id]?.status != 'done').firstOrNull?.id;
     // Header, a level header before each level's first lesson, the lessons, then the credit.
@@ -117,7 +117,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
       itemCount: items.length,
       itemBuilder: (context, i) => switch (items[i]) {
         'header' => _Header(learned: learned, total: words.length),
-        'credit' => const Padding(
+        'credit' => Padding(
           padding: EdgeInsets.only(top: 18),
           child: Text(
             'Vocabulary data: JMdict © EDRDG, CC BY-SA 4.0',
@@ -156,7 +156,7 @@ class _Header extends StatelessWidget {
         children: [
           Text(
             '$learned / $total words learned',
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
+            style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
           ),
           const SizedBox(height: 8),
           ClipRRect(
@@ -164,7 +164,7 @@ class _Header extends StatelessWidget {
             child: LinearProgressIndicator(
               value: total == 0 ? 0 : learned / total,
               minHeight: 8,
-              backgroundColor: const Color(0xB3D6C6E2),
+              backgroundColor: AppColors.line,
               color: AppColors.rose,
               semanticsLabel: 'Vocabulary progress',
             ),
@@ -192,9 +192,9 @@ class _LevelHeader extends StatelessWidget {
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: levelColor(level)),
           ),
           const SizedBox(width: 12),
-          const Expanded(child: Divider(color: Color(0x33A794CF))),
+          Expanded(child: Divider(color: AppColors.petal.withValues(alpha: 0.2))),
           const SizedBox(width: 12),
-          Text('$learned / $total', style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+          Text('$learned / $total', style: TextStyle(fontSize: 12.5, color: AppColors.muted)),
         ],
       ),
     );
@@ -231,7 +231,9 @@ class _LessonTile extends StatelessWidget {
             color: Colors.white.withValues(alpha: isContinue ? 0.95 : 0.74),
             borderRadius: const BorderRadius.all(Radius.circular(18)),
             border: isContinue ? Border.all(color: color, width: 1.5) : null,
-            boxShadow: const [BoxShadow(color: Color(0x0F5A4885), offset: Offset(0, 4), blurRadius: 12)],
+            boxShadow: [
+              BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.06), offset: Offset(0, 4), blurRadius: 12),
+            ],
           ),
           child: Row(
             children: [
@@ -254,7 +256,7 @@ class _LessonTile extends StatelessWidget {
                       children: [
                         Text(
                           'Lesson ${lesson.number}',
-                          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
+                          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
                         ),
                         const SizedBox(width: 10),
                         Expanded(

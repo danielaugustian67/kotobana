@@ -150,7 +150,7 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
               builder: (context, value, _) => LinearProgressIndicator(
                 value: value,
                 minHeight: 10,
-                backgroundColor: const Color(0xB3D6C6E2),
+                backgroundColor: AppColors.line,
                 color: color,
                 semanticsLabel: 'Lesson progress',
               ),
@@ -256,7 +256,9 @@ class _WordCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: Colors.white.withValues(alpha: 0.8),
             borderRadius: const BorderRadius.all(Radius.circular(28)),
-            boxShadow: const [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 6), blurRadius: 20)],
+            boxShadow: [
+              BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 6), blurRadius: 20),
+            ],
           ),
           child: Column(
             children: [
@@ -287,19 +289,16 @@ class _WordCard extends StatelessWidget {
                 Text(
                   word.reading,
                   locale: const Locale('ja'),
-                  style: const TextStyle(fontSize: 20, color: AppColors.plumMid),
+                  style: TextStyle(fontSize: 20, color: AppColors.plumMid),
                 ),
               ],
               const SizedBox(height: 4),
-              Text(
-                toRomaji(word.reading),
-                style: const TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3),
-              ),
+              Text(toRomaji(word.reading), style: TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3)),
             ],
           ),
         ),
         const SizedBox(height: 24),
-        const Text(
+        Text(
           'Meaning',
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
         ),
@@ -347,7 +346,7 @@ class _QuestionView extends StatelessWidget {
           QuizKind.meaning => 'Pick the meaning',
           QuizKind.audio => 'Listen and pick the meaning',
           QuizKind.word => 'Pick the word',
-        }, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted)),
+        }, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted)),
         const SizedBox(height: 14),
         SizedBox(
           height: 180, // speaker + revealed word, hiragana and romaji
@@ -366,7 +365,7 @@ class _QuestionView extends StatelessWidget {
               QuizKind.word => Text(
                 q.word.meaning,
                 textAlign: TextAlign.center,
-                style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w600, color: AppColors.ink),
+                style: TextStyle(fontSize: 26, fontWeight: FontWeight.w600, color: AppColors.ink),
               ),
             },
           ),
@@ -439,7 +438,7 @@ class _Reading extends StatelessWidget {
             style: GoogleFonts.notoSerifJp(fontSize: wordSize, color: AppColors.ink),
           ),
         if (!above && (hasKanji || !showWord)) hiragana,
-        Text(toRomaji(word.reading), style: const TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3)),
+        Text(toRomaji(word.reading), style: TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3)),
       ],
     );
   }
@@ -504,7 +503,7 @@ class _Option extends StatelessWidget {
                             locale: const Locale('ja'),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(fontSize: 15, color: AppColors.muted),
+                            style: TextStyle(fontSize: 15, color: AppColors.muted),
                           ),
                         ),
                       ),
@@ -515,7 +514,7 @@ class _Option extends StatelessWidget {
                           toRomaji(r),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(fontSize: 14, color: AppColors.muted),
+                          style: TextStyle(fontSize: 14, color: AppColors.muted),
                         ),
                       ),
                     ),
@@ -555,7 +554,7 @@ class _Result extends StatelessWidget {
               child: const Icon(CupertinoIcons.checkmark_alt, size: 44, color: Colors.white),
             ),
             const SizedBox(height: 18),
-            const Text(
+            Text(
               'Lesson complete',
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink),
             ),
@@ -564,7 +563,7 @@ class _Result extends StatelessWidget {
               '$correct/$total',
               style: TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: color),
             ),
-            const Text('correct answers', style: TextStyle(fontSize: 15, color: AppColors.muted)),
+            Text('correct answers', style: TextStyle(fontSize: 15, color: AppColors.muted)),
           ],
         ),
       ),

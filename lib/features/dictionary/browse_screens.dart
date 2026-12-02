@@ -59,7 +59,7 @@ class _LevelWordsScreenState extends State<LevelWordsScreen> {
         if (i == 0) {
           return Padding(
             padding: const EdgeInsets.only(bottom: 6),
-            child: Text('$_count words', style: const TextStyle(color: AppColors.muted)),
+            child: Text('$_count words', style: TextStyle(color: AppColors.muted)),
           );
         }
         final b = _at(i - 1);
@@ -123,10 +123,10 @@ class TopicListScreen extends StatelessWidget {
             contentPadding: const EdgeInsets.symmetric(horizontal: 6),
             title: Text(
               g.title,
-              style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink),
+              style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.ink),
             ),
-            subtitle: Text('N${g.level} · ${g.words.length} words', style: const TextStyle(color: AppColors.muted)),
-            trailing: const Icon(Icons.chevron_right_rounded, color: AppColors.plumSoft),
+            subtitle: Text('N${g.level} · ${g.words.length} words', style: TextStyle(color: AppColors.muted)),
+            trailing: Icon(Icons.chevron_right_rounded, color: AppColors.plumSoft),
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(
                 builder: (_) => TopicWordsScreen(

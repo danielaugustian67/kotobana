@@ -23,13 +23,13 @@ class SplashScreen extends StatelessWidget {
         children: [
           // object-position: 62% center
           Image.asset(
-            'assets/images/splash_bg.jpg',
+            AppTheme.current.value.images.splash.$1,
             fit: BoxFit.cover,
             alignment: const Alignment(0.24, 0),
             // Pixel-art look: decode tiny, upscale with nearest-neighbour. Lower cacheWidth = bigger pixels.
             cacheWidth: 220,
             filterQuality: FilterQuality.none,
-            semanticLabel: 'Mount Fuji at dusk with a pagoda and cherry blossoms',
+            semanticLabel: AppTheme.current.value.images.splash.$2,
           ),
           const Positioned(
             left: 0,
@@ -66,7 +66,7 @@ class SplashScreen extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 4),
-                      const Text(
+                      Text(
                         'Japanese Learning',
                         style: TextStyle(fontSize: 15, letterSpacing: 0.3, color: AppColors.plumSoft),
                       ),

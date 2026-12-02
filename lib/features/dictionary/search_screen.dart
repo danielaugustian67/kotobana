@@ -122,7 +122,7 @@ class _SearchScreenState extends State<SearchScreen> {
           if (_query.isEmpty && _recent.isNotEmpty)
             Row(
               children: [
-                const Expanded(
+                Expanded(
                   child: Text(
                     'Recent',
                     style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.muted),
@@ -139,7 +139,7 @@ class _SearchScreenState extends State<SearchScreen> {
               ],
             ),
           if (_query.isNotEmpty && _hits.isEmpty)
-            const Padding(
+            Padding(
               padding: EdgeInsets.only(top: 40),
               child: Center(
                 child: Text('No words found.', style: TextStyle(color: AppColors.muted)),
@@ -197,7 +197,7 @@ class WordRow extends StatelessWidget {
                   gloss,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(fontSize: 14, color: AppColors.plumMid),
+                  style: TextStyle(fontSize: 14, color: AppColors.plumMid),
                 ),
               ],
             ),
@@ -205,11 +205,11 @@ class WordRow extends StatelessWidget {
           if (jlpt case final level?)
             Text(
               'N$level',
-              style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
+              style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
             ),
           if (onTap != null) ...[
             const SizedBox(width: 6),
-            const Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
+            Icon(CupertinoIcons.chevron_right, size: 16, color: AppColors.plumSoft),
           ],
         ],
       ),

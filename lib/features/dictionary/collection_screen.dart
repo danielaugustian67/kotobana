@@ -54,7 +54,7 @@ class _CollectionScreenState extends State<CollectionScreen> {
       body: words == null
           ? const SizedBox.shrink()
           : words.isEmpty
-          ? const Center(
+          ? Center(
               child: Padding(
                 padding: EdgeInsets.all(32),
                 child: Text(

@@ -45,7 +45,7 @@ class _HintButtonState extends State<HintButton> {
             child: Text(
               widget.hint,
               locale: const Locale('ja'), // Japanese words in it get Japanese glyphs
-              style: const TextStyle(fontSize: 14.5, height: 1.35, color: AppColors.ink),
+              style: TextStyle(fontSize: 14.5, height: 1.35, color: AppColors.ink),
             ),
           ),
         ],

@@ -124,12 +124,12 @@ class _Row extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(label, style: const TextStyle(fontSize: 14, color: AppColors.ink)),
+                  Text(label, style: TextStyle(fontSize: 14, color: AppColors.ink)),
                   if (hint.isNotEmpty)
                     Text(
                       hint,
                       locale: const Locale('ja'),
-                      style: const TextStyle(fontSize: 13, color: AppColors.muted),
+                      style: TextStyle(fontSize: 13, color: AppColors.muted),
                     ),
                 ],
               ),
@@ -145,12 +145,12 @@ class _Row extends StatelessWidget {
                     Text(
                       value.kana,
                       locale: const Locale('ja'),
-                      style: const TextStyle(fontSize: 13, color: AppColors.muted),
+                      style: TextStyle(fontSize: 13, color: AppColors.muted),
                     ),
                 ],
               ),
             ),
-            const Icon(Icons.volume_up_rounded, size: 18, color: AppColors.plumSoft),
+            Icon(Icons.volume_up_rounded, size: 18, color: AppColors.plumSoft),
           ],
         ),
       ),
