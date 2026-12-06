@@ -38,6 +38,7 @@ class AuthException implements Exception {
     'invalid_email' => 'Enter a valid email address.',
     'invalid_google_token' => 'Google sign-in failed. Please try again.',
     'google_unsupported' => 'Google sign-in is not available here. Use email instead.',
+    'google_canceled' => "Google sign-in didn't finish. Check your internet and try again, or use email.",
     'invalid_code' => 'That code is wrong or has expired.',
     'confirm_email' => 'Check your email to confirm your account, then sign in.',
     'rate_limited' => 'Too many attempts. Wait a minute and try again.',
@@ -83,8 +84,8 @@ class AuthApi {
     return user;
   }
 
-  /// Opens Google's account picker, then signs in to Supabase. Null when the user cancels.
-  Future<AuthUser?> signInWithGoogle() async {
+  /// Opens Google's account picker, then signs in to Supabase.
+  Future<AuthUser> signInWithGoogle() async {
     final g = GoogleSignIn.instance;
     final ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
     _googleInit ??= g.initialize(
@@ -98,7 +99,9 @@ class AuthApi {
     try {
       idToken = (await g.authenticate()).authentication.idToken;
     } on GoogleSignInException catch (e) {
-      if (e.code == GoogleSignInExceptionCode.canceled) return null;
+      // Credential Manager also reports failures after an account is picked (e.g. "[16] Account reauth failed") as
+      // canceled, so a silent return looked like a dead button: always say it didn't finish.
+      if (e.code == GoogleSignInExceptionCode.canceled) throw const AuthException('google_canceled');
       throw const AuthException('invalid_google_token');
     }
     if (idToken == null) throw const AuthException('invalid_google_token');

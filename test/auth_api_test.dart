@@ -165,6 +165,10 @@ void main() {
     expect(await api.restore(), isNotNull);
   });
 
+  test('a Google sign-in that ends without a token says so instead of staying silent', () {
+    expect(const AuthException('google_canceled').message, startsWith("Google sign-in didn't finish."));
+  });
+
   test('register maps taken emails, and asks to confirm when no session comes back', () async {
     FlutterSecureStorage.setMockInitialValues({});
     final api = AuthApi(

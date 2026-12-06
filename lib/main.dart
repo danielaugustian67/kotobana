@@ -113,7 +113,7 @@ class _AuthGateState extends State<AuthGate> {
   Future<void> _googleLogin() async {
     try {
       final user = await widget.api.signInWithGoogle();
-      if (user != null && mounted) setState(() => _user = user);
+      if (mounted) setState(() => _user = user);
     } on AuthException catch (e) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
