@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
+import '../notes/floating_note.dart';
+import '../notes/notes.dart';
 import '../../core/svg/svg_path.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/pressable.dart';
@@ -141,136 +143,139 @@ class _KanjiPracticeScreenState extends State<KanjiPracticeScreen> with SingleTi
     final color = levelColor(entry.level);
     final score = _score;
     final passed = score?.passed ?? false;
-    return Scaffold(
-      backgroundColor: AppColors.mistTop,
-      appBar: AppBar(
+    return NoteTopicScope(
+      topic: NoteTopic.kanji(entry.kanji),
+      child: Scaffold(
         backgroundColor: AppColors.mistTop,
-        surfaceTintColor: Colors.transparent,
-        foregroundColor: AppColors.ink,
-        title: Text(
-          'N${entry.level} · ${_i + 1} / ${widget.kanji.length}',
-          style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
+        appBar: AppBar(
+          backgroundColor: AppColors.mistTop,
+          surfaceTintColor: Colors.transparent,
+          foregroundColor: AppColors.ink,
+          title: Text(
+            'N${entry.level} · ${_i + 1} / ${widget.kanji.length}',
+            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
+          ),
+          actions: [
+            IconButton(
+              tooltip: 'Previous kanji',
+              onPressed: _i == 0 ? null : () => _go(_i - 1),
+              icon: const Icon(CupertinoIcons.chevron_left),
+            ),
+            IconButton(
+              tooltip: 'Next kanji',
+              onPressed: _i == widget.kanji.length - 1 ? null : () => _go(_i + 1),
+              icon: const Icon(CupertinoIcons.chevron_right),
+            ),
+            const SizedBox(width: 6),
+          ],
         ),
-        actions: [
-          IconButton(
-            tooltip: 'Previous kanji',
-            onPressed: _i == 0 ? null : () => _go(_i - 1),
-            icon: const Icon(CupertinoIcons.chevron_left),
-          ),
-          IconButton(
-            tooltip: 'Next kanji',
-            onPressed: _i == widget.kanji.length - 1 ? null : () => _go(_i + 1),
-            icon: const Icon(CupertinoIcons.chevron_right),
-          ),
-          const SizedBox(width: 6),
-        ],
-      ),
-      body: SafeArea(
-        top: false,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(22, 4, 22, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              _ReadCard(
-                entry: entry,
-                meaning: widget.meanings[entry.kanji],
-                strokeCount: _paths.length,
-                written: _written.contains(entry.kanji),
-                color: color,
-                onSpeak: _say,
-              ),
-              const SizedBox(height: 14),
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      'Write it',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
-                    ),
-                  ),
-                  TextButton.icon(
-                    onPressed: _watch,
-                    style: TextButton.styleFrom(foregroundColor: color),
-                    icon: const Icon(CupertinoIcons.play_circle, size: 18),
-                    label: const Text('Watch'),
-                  ),
-                  const SizedBox(width: 4),
-                  FilterChip(
-                    label: const Text('Guide'),
-                    selected: _guide,
-                    onSelected: (v) => setState(() => _guide = v),
-                    selectedColor: color.withValues(alpha: 0.16),
-                    checkmarkColor: color,
-                    side: BorderSide(color: color.withValues(alpha: 0.4)),
-                    backgroundColor: Colors.white.withValues(alpha: 0.6),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              Expanded(
-                child: LayoutBuilder(
-                  builder: (context, box) {
-                    _canvas = math.min(box.maxWidth, box.maxHeight);
-                    return Center(child: _canvasView(color, score));
-                  },
+        body: SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(22, 4, 22, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                _ReadCard(
+                  entry: entry,
+                  meaning: widget.meanings[entry.kanji],
+                  strokeCount: _paths.length,
+                  written: _written.contains(entry.kanji),
+                  color: color,
+                  onSpeak: _say,
                 ),
-              ),
-              SizedBox(
-                height: 44,
-                child: Center(
-                  child: score == null
-                      ? null
-                      : Text(
-                          writingFeedback(score),
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            fontSize: 14.5,
-                            fontWeight: FontWeight.w600,
-                            color: passed ? _good : AppColors.plumMid,
+                const SizedBox(height: 14),
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        'Write it',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
+                      ),
+                    ),
+                    TextButton.icon(
+                      onPressed: _watch,
+                      style: TextButton.styleFrom(foregroundColor: color),
+                      icon: const Icon(CupertinoIcons.play_circle, size: 18),
+                      label: const Text('Watch'),
+                    ),
+                    const SizedBox(width: 4),
+                    FilterChip(
+                      label: const Text('Guide'),
+                      selected: _guide,
+                      onSelected: (v) => setState(() => _guide = v),
+                      selectedColor: color.withValues(alpha: 0.16),
+                      checkmarkColor: color,
+                      side: BorderSide(color: color.withValues(alpha: 0.4)),
+                      backgroundColor: Colors.white.withValues(alpha: 0.6),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                Expanded(
+                  child: LayoutBuilder(
+                    builder: (context, box) {
+                      _canvas = math.min(box.maxWidth, box.maxHeight);
+                      return Center(child: _canvasView(color, score));
+                    },
+                  ),
+                ),
+                SizedBox(
+                  height: 44,
+                  child: Center(
+                    child: score == null
+                        ? null
+                        : Text(
+                            writingFeedback(score),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 14.5,
+                              fontWeight: FontWeight.w600,
+                              color: passed ? _good : AppColors.plumMid,
+                            ),
                           ),
-                        ),
+                  ),
                 ),
-              ),
-              Row(
-                children: [
-                  Expanded(
-                    child: Pressable(
-                      child: OutlinedButton(
-                        onPressed: _ink.isEmpty ? null : withHaptic(_clear),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: AppColors.plum,
-                          side: BorderSide(color: color.withValues(alpha: 0.5)),
-                          minimumSize: const Size.fromHeight(52),
-                          shape: const StadiumBorder(),
+                Row(
+                  children: [
+                    Expanded(
+                      child: Pressable(
+                        child: OutlinedButton(
+                          onPressed: _ink.isEmpty ? null : withHaptic(_clear),
+                          style: OutlinedButton.styleFrom(
+                            foregroundColor: AppColors.plum,
+                            side: BorderSide(color: color.withValues(alpha: 0.5)),
+                            minimumSize: const Size.fromHeight(52),
+                            shape: const StadiumBorder(),
+                          ),
+                          child: Text(score == null || passed ? 'Clear' : 'Try again'),
                         ),
-                        child: Text(score == null || passed ? 'Clear' : 'Try again'),
                       ),
                     ),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Pressable(
-                      child: FilledButton(
-                        onPressed: passed
-                            ? (_i == widget.kanji.length - 1 ? () => Navigator.of(context).pop() : () => _go(_i + 1))
-                            : (_ink.isEmpty || score != null ? null : _check),
-                        style: FilledButton.styleFrom(
-                          backgroundColor: color,
-                          foregroundColor: Colors.white,
-                          minimumSize: const Size.fromHeight(52),
-                          shape: const StadiumBorder(),
-                          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Pressable(
+                        child: FilledButton(
+                          onPressed: passed
+                              ? (_i == widget.kanji.length - 1 ? () => Navigator.of(context).pop() : () => _go(_i + 1))
+                              : (_ink.isEmpty || score != null ? null : _check),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size.fromHeight(52),
+                            shape: const StadiumBorder(),
+                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                          ),
+                          child: Text(passed ? (_i == widget.kanji.length - 1 ? 'Done' : 'Next') : 'Check'),
                         ),
-                        child: Text(passed ? (_i == widget.kanji.length - 1 ? 'Done' : 'Next') : 'Check'),
                       ),
                     ),
-                  ),
-                ],
-              ),
-            ],
+                  ],
+                ),
+              ],
+            ),
           ),
         ),
       ),

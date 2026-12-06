@@ -3,6 +3,8 @@ import 'dart:math' as math;
 import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
 
+import '../notes/floating_note.dart';
+import '../notes/notes.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/lesson_back_button.dart';
@@ -87,75 +89,78 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
   Widget build(BuildContext context) {
     final color = levelColor(widget.lesson.level);
     final label = _done ? 'Done' : (_step == _quiz.length - 1 ? 'See result' : 'Next');
-    return PopScope<double>(
-      canPop: !_done, // system back on the result page pops the score too
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) Navigator.of(context).pop(_score);
-      },
-      child: Scaffold(
-        backgroundColor: AppColors.mistTop,
-        appBar: AppBar(
+    return NoteTopicScope(
+      topic: NoteTopic.lesson(widget.lesson.id, widget.lesson.level, widget.lesson.number),
+      child: PopScope<double>(
+        canPop: !_done, // system back on the result page pops the score too
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) Navigator.of(context).pop(_score);
+        },
+        child: Scaffold(
           backgroundColor: AppColors.mistTop,
-          surfaceTintColor: Colors.transparent,
-          foregroundColor: AppColors.ink,
-          leading: IconButton(
-            tooltip: 'Close lesson',
-            icon: const Icon(CupertinoIcons.xmark),
-            onPressed: () => Navigator.of(context).pop(_done ? _score : null),
-          ),
-          title: ClipRRect(
-            borderRadius: const BorderRadius.all(Radius.circular(5)),
-            child: TweenAnimationBuilder<double>(
-              tween: Tween(end: _step / _quiz.length),
-              duration: const Duration(milliseconds: 300),
-              builder: (context, value, _) => LinearProgressIndicator(
-                value: value,
-                minHeight: 10,
-                backgroundColor: AppColors.line,
-                color: color,
-                semanticsLabel: 'Lesson progress',
+          appBar: AppBar(
+            backgroundColor: AppColors.mistTop,
+            surfaceTintColor: Colors.transparent,
+            foregroundColor: AppColors.ink,
+            leading: IconButton(
+              tooltip: 'Close lesson',
+              icon: const Icon(CupertinoIcons.xmark),
+              onPressed: () => Navigator.of(context).pop(_done ? _score : null),
+            ),
+            title: ClipRRect(
+              borderRadius: const BorderRadius.all(Radius.circular(5)),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: _step / _quiz.length),
+                duration: const Duration(milliseconds: 300),
+                builder: (context, value, _) => LinearProgressIndicator(
+                  value: value,
+                  minHeight: 10,
+                  backgroundColor: AppColors.line,
+                  color: color,
+                  semanticsLabel: 'Lesson progress',
+                ),
               ),
             ),
           ),
-        ),
-        body: SafeArea(
-          child: Column(
-            children: [
-              Expanded(
-                child: AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 250),
-                  child: KeyedSubtree(
-                    key: ValueKey(_step),
-                    child: _done
-                        ? LessonComplete(correct: _correct, total: _quiz.length, color: color)
-                        : _question(_quiz[_step], color),
+          body: SafeArea(
+            child: Column(
+              children: [
+                Expanded(
+                  child: AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 250),
+                    child: KeyedSubtree(
+                      key: ValueKey(_step),
+                      child: _done
+                          ? LessonComplete(correct: _correct, total: _quiz.length, color: color)
+                          : _question(_quiz[_step], color),
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Row(
-                  children: [
-                    if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
-                    Expanded(
-                      child: Pressable(
-                        child: FilledButton(
-                          onPressed: withHaptic(_done || _picked != null ? _next : null),
-                          style: FilledButton.styleFrom(
-                            backgroundColor: color,
-                            foregroundColor: Colors.white,
-                            minimumSize: const Size.fromHeight(54),
-                            shape: const StadiumBorder(),
-                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
+                  child: Row(
+                    children: [
+                      if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
+                      Expanded(
+                        child: Pressable(
+                          child: FilledButton(
+                            onPressed: withHaptic(_done || _picked != null ? _next : null),
+                            style: FilledButton.styleFrom(
+                              backgroundColor: color,
+                              foregroundColor: Colors.white,
+                              minimumSize: const Size.fromHeight(54),
+                              shape: const StadiumBorder(),
+                              textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                            ),
+                            child: Text(label),
                           ),
-                          child: Text(label),
                         ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

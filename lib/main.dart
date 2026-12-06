@@ -8,13 +8,16 @@ import 'core/audio/background_music.dart';
 import 'core/theme/app_colors.dart';
 import 'features/auth/email_login_screen.dart';
 import 'features/home/home_screen.dart';
+import 'features/notes/floating_note.dart';
+import 'features/notes/notes.dart';
 import 'features/splash/splash_screen.dart';
 
 const _noOverlay = ButtonStyle(overlayColor: WidgetStatePropertyAll(Colors.transparent));
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await AppTheme.load(); // before the first frame, so the saved theme never flashes Sakura first
+  // Before the first frame, so the saved theme never flashes Sakura first.
+  await (AppTheme.load(), FloatingNotes.load()).wait;
   runApp(KotobanaApp(api: AuthApi()));
 }
 
@@ -47,7 +50,9 @@ class KotobanaApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: AppColors.petal),
         fontFamily: GoogleFonts.notoSansJp().fontFamily,
       ),
+      navigatorKey: FloatingNotes.navigatorKey,
       navigatorObservers: [routeObserver],
+      builder: FloatingNoteLayer.wrap,
       home: AuthGate(api: api),
     );
   }
@@ -98,17 +103,15 @@ class _AuthGateState extends State<AuthGate> {
     super.initState();
     widget.api.restore().then((u) {
       if (!mounted) return;
-      setState(() {
-        _user = u;
-        _restoring = false;
-      });
+      setState(() => _restoring = false);
+      _setUser(u);
     });
   }
 
   Future<void> _emailLogin() async {
     final user = await Navigator.of(context)
         .push<AuthUser>(MaterialPageRoute(builder: (_) => EmailLoginScreen(api: widget.api)));
-    if (user != null && mounted) setState(() => _user = user);
+    if (user != null && mounted) _setUser(user);
   }
 
   Future<void> _googleLogin() async {
@@ -117,7 +120,7 @@ class _AuthGateState extends State<AuthGate> {
     _googleBusy = true;
     try {
       final user = await widget.api.signInWithGoogle();
-      if (mounted) setState(() => _user = user);
+      if (mounted) _setUser(user);
     } on AuthException catch (e) {
       _toast(e.message);
     } catch (e, st) {
@@ -138,9 +141,13 @@ class _AuthGateState extends State<AuthGate> {
 
   Future<void> _logout() async {
     await widget.api.logout();
-    if (mounted) {
-      setState(() => _user = null);
-    }
+    if (mounted) _setUser(null);
+  }
+
+  /// Signs the app in or out, the floating note's account included.
+  void _setUser(AuthUser? user) {
+    setState(() => _user = user);
+    FloatingNotes.signIn(user == null ? null : Notes(api: widget.api, userId: user.id));
   }
 
   /// Splash zooms in and fades out while Home settles in; logout plays it backwards.

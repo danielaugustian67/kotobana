@@ -124,7 +124,6 @@ class AuthApi {
     return google(idToken);
   }
 
-
   /// Signs in with a Google ID token (from google_sign_in, issued for the web client ID).
   Future<AuthUser> google(String idToken) async {
     try {

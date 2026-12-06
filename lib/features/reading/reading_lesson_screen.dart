@@ -3,6 +3,8 @@ import 'dart:math' as math;
 import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
 
+import '../notes/floating_note.dart';
+import '../notes/notes.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/pressable.dart';
@@ -58,160 +60,163 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
       for (final (i, q) in _questions.indexed)
         if (_picked[i] != null) q.from,
     };
-    return Scaffold(
-      backgroundColor: AppColors.mistTop,
-      appBar: AppBar(
-        leading: IconButton(
-          tooltip: 'Close lesson',
-          icon: const Icon(CupertinoIcons.xmark),
-          onPressed: () => Navigator.of(context).pop(),
-        ),
-        title: Text(
-          '${p.type[0].toUpperCase()}${p.type.substring(1)}',
-          style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
-        ),
+    return NoteTopicScope(
+      topic: NoteTopic.lesson(widget.lesson.id, widget.lesson.level, widget.lesson.number),
+      child: Scaffold(
         backgroundColor: AppColors.mistTop,
-        foregroundColor: AppColors.ink,
-        surfaceTintColor: Colors.transparent,
-        actions: [
-          IconButton(
-            tooltip: 'Read aloud',
-            color: color,
-            onPressed: _readAloud,
-            icon: const Icon(CupertinoIcons.speaker_2_fill),
+        appBar: AppBar(
+          leading: IconButton(
+            tooltip: 'Close lesson',
+            icon: const Icon(CupertinoIcons.xmark),
+            onPressed: () => Navigator.of(context).pop(),
           ),
-          const SizedBox(width: 6),
-        ],
-      ),
-      body: SafeArea(
-        child: Column(
-          children: [
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsets.fromLTRB(22, 4, 22, 12),
-                children: [
-                  // Wrap, not Row: a long title pushes the switch onto its own line on narrow phones.
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 6,
-                    crossAxisAlignment: WrapCrossAlignment.center,
-                    children: [
-                      Furigana(p.title, fontSize: 21, ruby: _ruby),
-                      FilterChip(
-                        label: const Text('Kana · romaji'),
-                        selected: _ruby,
-                        onSelected: (v) => setState(() => _ruby = v),
-                        selectedColor: color.withValues(alpha: 0.16),
-                        checkmarkColor: color,
-                        side: BorderSide(color: color.withValues(alpha: 0.4)),
-                        backgroundColor: Colors.white.withValues(alpha: 0.6),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-                  Container(
-                    padding: const EdgeInsets.fromLTRB(10, 10, 10, 10),
-                    decoration: BoxDecoration(
-                      color: Color(0xE6FFFFFF),
-                      borderRadius: BorderRadius.all(Radius.circular(20)),
-                      boxShadow: [
-                        BoxShadow(
-                          color: AppColors.petalStroke.withValues(alpha: 0.08),
-                          offset: Offset(0, 6),
-                          blurRadius: 20,
-                        ),
-                      ],
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
+          title: Text(
+            '${p.type[0].toUpperCase()}${p.type.substring(1)}',
+            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
+          ),
+          backgroundColor: AppColors.mistTop,
+          foregroundColor: AppColors.ink,
+          surfaceTintColor: Colors.transparent,
+          actions: [
+            IconButton(
+              tooltip: 'Read aloud',
+              color: color,
+              onPressed: _readAloud,
+              icon: const Icon(CupertinoIcons.speaker_2_fill),
+            ),
+            const SizedBox(width: 6),
+          ],
+        ),
+        body: SafeArea(
+          child: Column(
+            children: [
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(22, 4, 22, 12),
+                  children: [
+                    // Wrap, not Row: a long title pushes the switch onto its own line on narrow phones.
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 6,
+                      crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
-                        for (final (i, s) in p.sentences.indexed)
-                          AnimatedContainer(
-                            key: ValueKey('sentence-$i${lit.contains(i) ? '-lit' : ''}'),
-                            duration: const Duration(milliseconds: 250),
-                            padding: const EdgeInsets.fromLTRB(8, 6, 8, 6),
-                            decoration: BoxDecoration(
-                              color: lit.contains(i) ? color.withValues(alpha: 0.12) : Colors.transparent,
-                              borderRadius: const BorderRadius.all(Radius.circular(12)),
-                            ),
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Furigana(s.ja, fontSize: 19, ruby: _ruby),
-                                if (_ruby) ...[
-                                  const SizedBox(height: 2),
-                                  Text(kanaOf(s.ja), style: TextStyle(fontSize: 14.5, color: color)),
-                                  Text(s.romaji, style: TextStyle(fontSize: 13.5, color: AppColors.muted)),
-                                ],
-                                if (_translation) ...[
-                                  const SizedBox(height: 2),
-                                  Text(s.en, style: TextStyle(fontSize: 14.5, color: AppColors.plumSoft)),
-                                ],
-                              ],
-                            ),
-                          ),
+                        Furigana(p.title, fontSize: 21, ruby: _ruby),
+                        FilterChip(
+                          label: const Text('Kana · romaji'),
+                          selected: _ruby,
+                          onSelected: (v) => setState(() => _ruby = v),
+                          selectedColor: color.withValues(alpha: 0.16),
+                          checkmarkColor: color,
+                          side: BorderSide(color: color.withValues(alpha: 0.4)),
+                          backgroundColor: Colors.white.withValues(alpha: 0.6),
+                        ),
                       ],
                     ),
-                  ),
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: TextButton.icon(
-                      onPressed: () => setState(() => _translation = !_translation),
-                      style: TextButton.styleFrom(foregroundColor: color),
-                      icon: Icon(_translation ? CupertinoIcons.chevron_up : CupertinoIcons.chevron_down, size: 16),
-                      label: Text(_translation ? 'Hide translation' : 'Show translation'),
-                    ),
-                  ),
-                  for (final (qi, q) in _questions.indexed) ...[
-                    const SizedBox(height: 14),
-                    Text(
-                      '${qi + 1}. ${q.q}',
-                      style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
-                    ),
-                    HintButton(readingHint(p, q), color: color, key: ValueKey('hint-$qi')),
-                    const SizedBox(height: 6),
-                    for (final (i, option) in q.options.indexed) ...[
-                      AnswerTile(
-                        key: ValueKey('q$qi-option-$i'),
-                        semanticLabel: option,
-                        state: _picked[qi] == null
-                            ? null
-                            : i == q.answer
-                            ? true
-                            : i == _picked[qi]
-                            ? false
-                            : null,
-                        onTap: _picked[qi] == null ? () => setState(() => _picked[qi] = i) : null,
-                        child: Text(
-                          option,
-                          style: TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600, color: AppColors.ink),
-                        ),
+                    const SizedBox(height: 12),
+                    Container(
+                      padding: const EdgeInsets.fromLTRB(10, 10, 10, 10),
+                      decoration: BoxDecoration(
+                        color: Color(0xE6FFFFFF),
+                        borderRadius: BorderRadius.all(Radius.circular(20)),
+                        boxShadow: [
+                          BoxShadow(
+                            color: AppColors.petalStroke.withValues(alpha: 0.08),
+                            offset: Offset(0, 6),
+                            blurRadius: 20,
+                          ),
+                        ],
                       ),
-                      const SizedBox(height: 8),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (final (i, s) in p.sentences.indexed)
+                            AnimatedContainer(
+                              key: ValueKey('sentence-$i${lit.contains(i) ? '-lit' : ''}'),
+                              duration: const Duration(milliseconds: 250),
+                              padding: const EdgeInsets.fromLTRB(8, 6, 8, 6),
+                              decoration: BoxDecoration(
+                                color: lit.contains(i) ? color.withValues(alpha: 0.12) : Colors.transparent,
+                                borderRadius: const BorderRadius.all(Radius.circular(12)),
+                              ),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Furigana(s.ja, fontSize: 19, ruby: _ruby),
+                                  if (_ruby) ...[
+                                    const SizedBox(height: 2),
+                                    Text(kanaOf(s.ja), style: TextStyle(fontSize: 14.5, color: color)),
+                                    Text(s.romaji, style: TextStyle(fontSize: 13.5, color: AppColors.muted)),
+                                  ],
+                                  if (_translation) ...[
+                                    const SizedBox(height: 2),
+                                    Text(s.en, style: TextStyle(fontSize: 14.5, color: AppColors.plumSoft)),
+                                  ],
+                                ],
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: TextButton.icon(
+                        onPressed: () => setState(() => _translation = !_translation),
+                        style: TextButton.styleFrom(foregroundColor: color),
+                        icon: Icon(_translation ? CupertinoIcons.chevron_up : CupertinoIcons.chevron_down, size: 16),
+                        label: Text(_translation ? 'Hide translation' : 'Show translation'),
+                      ),
+                    ),
+                    for (final (qi, q) in _questions.indexed) ...[
+                      const SizedBox(height: 14),
+                      Text(
+                        '${qi + 1}. ${q.q}',
+                        style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
+                      ),
+                      HintButton(readingHint(p, q), color: color, key: ValueKey('hint-$qi')),
+                      const SizedBox(height: 6),
+                      for (final (i, option) in q.options.indexed) ...[
+                        AnswerTile(
+                          key: ValueKey('q$qi-option-$i'),
+                          semanticLabel: option,
+                          state: _picked[qi] == null
+                              ? null
+                              : i == q.answer
+                              ? true
+                              : i == _picked[qi]
+                              ? false
+                              : null,
+                          onTap: _picked[qi] == null ? () => setState(() => _picked[qi] = i) : null,
+                          child: Text(
+                            option,
+                            style: TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600, color: AppColors.ink),
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                      ],
                     ],
                   ],
-                ],
-              ),
-            ),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-              child: Pressable(
-                child: FilledButton(
-                  onPressed: withHaptic(
-                    allAnswered ? () => Navigator.of(context).pop(_correct / _questions.length) : null,
-                  ),
-                  style: FilledButton.styleFrom(
-                    backgroundColor: color,
-                    foregroundColor: Colors.white,
-                    minimumSize: const Size.fromHeight(54),
-                    shape: const StadiumBorder(),
-                    textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
-                  ),
-                  child: Text(allAnswered ? 'Finish · $_correct/${_questions.length}' : 'Answer every question'),
                 ),
               ),
-            ),
-          ],
+              Padding(
+                padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
+                child: Pressable(
+                  child: FilledButton(
+                    onPressed: withHaptic(
+                      allAnswered ? () => Navigator.of(context).pop(_correct / _questions.length) : null,
+                    ),
+                    style: FilledButton.styleFrom(
+                      backgroundColor: color,
+                      foregroundColor: Colors.white,
+                      minimumSize: const Size.fromHeight(54),
+                      shape: const StadiumBorder(),
+                      textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                    ),
+                    child: Text(allAnswered ? 'Finish · $_correct/${_questions.length}' : 'Answer every question'),
+                  ),
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:google_fonts/google_fonts.dart';
 
+import '../notes/floating_note.dart';
+import '../notes/notes.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/lesson_back_button.dart';
@@ -125,96 +127,99 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
         : q == null
         ? (_step == _cards - 1 ? 'Start quiz' : 'Next')
         : (_step == _cards + _quiz.length - 1 ? 'See result' : 'Next');
-    return PopScope<double>(
-      canPop: !_done, // system back on the result page pops the score too
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) Navigator.of(context).pop(_score);
-      },
-      child: Scaffold(
-        backgroundColor: AppColors.mistTop,
-        appBar: AppBar(
+    return NoteTopicScope(
+      topic: NoteTopic.lesson(widget.lesson.id, widget.lesson.level, widget.lesson.number),
+      child: PopScope<double>(
+        canPop: !_done, // system back on the result page pops the score too
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) Navigator.of(context).pop(_score);
+        },
+        child: Scaffold(
           backgroundColor: AppColors.mistTop,
-          surfaceTintColor: Colors.transparent,
-          foregroundColor: AppColors.ink,
-          leading: IconButton(
-            tooltip: 'Close lesson',
-            icon: const Icon(CupertinoIcons.xmark),
-            // A finished quiz counts however the user leaves.
-            onPressed: () => Navigator.of(context).pop(_done ? _score : null),
-          ),
-          title: ClipRRect(
-            borderRadius: const BorderRadius.all(Radius.circular(5)),
-            child: TweenAnimationBuilder<double>(
-              tween: Tween(end: _step / (_cards + _quiz.length)),
-              duration: const Duration(milliseconds: 300),
-              builder: (context, value, _) => LinearProgressIndicator(
-                value: value,
-                minHeight: 10,
-                backgroundColor: AppColors.line,
-                color: color,
-                semanticsLabel: 'Lesson progress',
+          appBar: AppBar(
+            backgroundColor: AppColors.mistTop,
+            surfaceTintColor: Colors.transparent,
+            foregroundColor: AppColors.ink,
+            leading: IconButton(
+              tooltip: 'Close lesson',
+              icon: const Icon(CupertinoIcons.xmark),
+              // A finished quiz counts however the user leaves.
+              onPressed: () => Navigator.of(context).pop(_done ? _score : null),
+            ),
+            title: ClipRRect(
+              borderRadius: const BorderRadius.all(Radius.circular(5)),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: _step / (_cards + _quiz.length)),
+                duration: const Duration(milliseconds: 300),
+                builder: (context, value, _) => LinearProgressIndicator(
+                  value: value,
+                  minHeight: 10,
+                  backgroundColor: AppColors.line,
+                  color: color,
+                  semanticsLabel: 'Lesson progress',
+                ),
               ),
             ),
           ),
-        ),
-        body: SafeArea(
-          child: Column(
-            children: [
-              Expanded(
-                child: AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 250),
-                  child: KeyedSubtree(
-                    key: ValueKey(_step),
-                    child: _done
-                        ? _Result(
-                            correct: _correct,
-                            total: _quiz.length,
-                            color: color,
-                            words: widget.lesson.words,
-                            forgotten: widget.forgotten,
-                          )
-                        : q == null
-                        ? _WordCard(
-                            word: widget.lesson.words[_step],
-                            color: color,
-                            onSpeak: _say,
-                            forgotten: widget.forgotten,
-                          )
-                        : _QuestionView(
-                            question: q,
-                            picked: _picked,
-                            showReading: _audioFailed,
-                            readings: _readings,
-                            onPick: _picked == null ? _pick : null,
-                            onSpeak: _say,
-                          ),
+          body: SafeArea(
+            child: Column(
+              children: [
+                Expanded(
+                  child: AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 250),
+                    child: KeyedSubtree(
+                      key: ValueKey(_step),
+                      child: _done
+                          ? _Result(
+                              correct: _correct,
+                              total: _quiz.length,
+                              color: color,
+                              words: widget.lesson.words,
+                              forgotten: widget.forgotten,
+                            )
+                          : q == null
+                          ? _WordCard(
+                              word: widget.lesson.words[_step],
+                              color: color,
+                              onSpeak: _say,
+                              forgotten: widget.forgotten,
+                            )
+                          : _QuestionView(
+                              question: q,
+                              picked: _picked,
+                              showReading: _audioFailed,
+                              readings: _readings,
+                              onPick: _picked == null ? _pick : null,
+                              onSpeak: _say,
+                            ),
+                    ),
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
-                child: Row(
-                  children: [
-                    if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
-                    Expanded(
-                      child: Pressable(
-                        child: FilledButton(
-                          onPressed: q != null && _picked == null ? null : withHaptic(_next),
-                          style: FilledButton.styleFrom(
-                            backgroundColor: color,
-                            foregroundColor: Colors.white,
-                            minimumSize: const Size.fromHeight(54),
-                            shape: const StadiumBorder(),
-                            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(22, 8, 22, 16),
+                  child: Row(
+                    children: [
+                      if (_step > 0 && !_done) LessonBackButton(color: color, onPressed: _back),
+                      Expanded(
+                        child: Pressable(
+                          child: FilledButton(
+                            onPressed: q != null && _picked == null ? null : withHaptic(_next),
+                            style: FilledButton.styleFrom(
+                              backgroundColor: color,
+                              foregroundColor: Colors.white,
+                              minimumSize: const Size.fromHeight(54),
+                              shape: const StadiumBorder(),
+                              textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                            ),
+                            child: Text(label),
                           ),
-                          child: Text(label),
                         ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
