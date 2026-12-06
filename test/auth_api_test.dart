@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:google_sign_in/google_sign_in.dart' show GoogleSignInExceptionCode;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:kotobana/core/api/auth_api.dart';
@@ -166,6 +165,15 @@ void main() {
     expect(await api.restore(), isNotNull);
   });
 
+  test('a Google sign-in that ends without a token says so instead of staying silent', () {
+    expect(const AuthException('google_canceled').message, startsWith("Google sign-in didn't finish."));
+    // Google's own reason is shown too, so a user can send a screenshot of why it failed.
+    expect(
+      const AuthException('google_canceled', 'canceled: [16] Account reauth failed.').message,
+      endsWith('\n(canceled: [16] Account reauth failed.)'),
+    );
+  });
+
   test('register maps taken emails, and asks to confirm when no session comes back', () async {
     FlutterSecureStorage.setMockInitialValues({});
     final api = AuthApi(
@@ -241,18 +249,5 @@ void main() {
 
   test('defaults to the Supabase project', () {
     expect(defaultApiBase(), 'https://lfrxpggovgwumkyavajl.supabase.co');
-  });
-
-  test('google errors: real cancel is silent, misconfigured app is reported', () {
-    String? code(GoogleSignInExceptionCode c, [String? d]) => AuthApi.googleErrorCode(c, d);
-    expect(code(GoogleSignInExceptionCode.canceled, 'activity is cancelled by the user.'), isNull);
-    expect(code(GoogleSignInExceptionCode.canceled), isNull);
-    // Credential Manager's "cancel" for an unregistered SHA-1 / package name.
-    expect(code(GoogleSignInExceptionCode.canceled, '[16] Account reauth failed.'), 'google_config');
-    expect(code(GoogleSignInExceptionCode.unknownError, '[28444] Developer console is not set up correctly.'), 'google_config');
-    expect(code(GoogleSignInExceptionCode.clientConfigurationError), 'google_config');
-    expect(code(GoogleSignInExceptionCode.providerConfigurationError), 'google_config');
-    expect(code(GoogleSignInExceptionCode.interrupted), 'invalid_google_token');
-    expect(const AuthException('google_config').message, contains("isn't set up"));
   });
 }

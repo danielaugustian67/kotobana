@@ -28,17 +28,22 @@ class AuthUser {
 
 /// Error from Supabase, mapped to an app code, or `network` when it can't be reached.
 class AuthException implements Exception {
-  const AuthException(this.code);
+  const AuthException(this.code, [this.detail]);
   final String code;
 
-  String get message => switch (code) {
+  /// The provider's own reason (e.g. Google's), shown under the message so a screenshot says why it failed.
+  final String? detail;
+
+  String get message => detail == null ? _text : '$_text\n($detail)';
+
+  String get _text => switch (code) {
     'invalid_credentials' => 'Wrong email or password.',
     'email_exists' => 'An account with this email already exists.',
     'weak_password' => 'Password must be 8–128 characters.',
     'invalid_email' => 'Enter a valid email address.',
     'invalid_google_token' => 'Google sign-in failed. Please try again.',
     'google_unsupported' => 'Google sign-in is not available here. Use email instead.',
-    'google_config' => "Google sign-in isn't set up for this app build. Use email for now.",
+    'google_canceled' => "Google sign-in didn't finish. Check your internet and try again, or use email.",
     'invalid_code' => 'That code is wrong or has expired.',
     'confirm_email' => 'Check your email to confirm your account, then sign in.',
     'rate_limited' => 'Too many attempts. Wait a minute and try again.',
@@ -84,8 +89,8 @@ class AuthApi {
     return user;
   }
 
-  /// Opens Google's account picker, then signs in to Supabase. Null when the user cancels.
-  Future<AuthUser?> signInWithGoogle() async {
+  /// Opens Google's account picker, then signs in to Supabase.
+  Future<AuthUser> signInWithGoogle() async {
     final g = GoogleSignIn.instance;
     final ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
     try {
@@ -96,8 +101,7 @@ class AuthApi {
     } catch (e) {
       // A failed init would otherwise be cached and rethrown on every tap.
       _googleInit = null;
-      debugPrint('Google sign-in init failed: $e');
-      throw const AuthException('google_config');
+      throw AuthException('invalid_google_token', 'initialize: $e');
     }
     // shortcut: web needs Google's rendered button (renderButton) instead of authenticate(); add it if the web build gets sign-in.
     if (!g.supportsAuthenticate()) throw const AuthException('google_unsupported');
@@ -105,35 +109,21 @@ class AuthApi {
     try {
       idToken = (await g.authenticate()).authentication.idToken;
     } on GoogleSignInException catch (e) {
-      debugPrint('Google sign-in failed: ${e.code.name} ${e.description}');
-      final code = googleErrorCode(e.code, e.description);
-      if (code == null) return null;
-      throw AuthException(code);
+      // Credential Manager also reports failures after an account is picked (e.g. "[16] Account reauth failed") as
+      // canceled, so a silent return looked like a dead button: always say it didn't finish.
+      final detail = '${e.code.name}: ${e.description ?? '-'}';
+      throw AuthException(
+        e.code == GoogleSignInExceptionCode.canceled ? 'google_canceled' : 'invalid_google_token',
+        detail,
+      );
     } catch (e) {
       // PlatformException etc. from the plugin: never let it escape silently.
-      debugPrint('Google sign-in failed: $e');
-      throw const AuthException('invalid_google_token');
+      throw AuthException('invalid_google_token', '$e');
     }
     if (idToken == null) throw const AuthException('invalid_google_token');
     return google(idToken);
   }
 
-  /// App code for a google_sign_in failure; null for a real user cancel.
-  /// Android's Credential Manager reports a misconfigured app (APK's SHA-1 not registered on an Android
-  /// OAuth client, wrong package name) as a *cancel* with "[16] Account reauth failed" or "[28444] Developer
-  /// console is not set up correctly", so those are told apart by the message.
-  @visibleForTesting
-  static String? googleErrorCode(GoogleSignInExceptionCode code, String? description) {
-    final d = description ?? '';
-    final misconfigured = RegExp(r'\[(10|16|28444)\]|reauth|developer console', caseSensitive: false).hasMatch(d);
-    return switch (code) {
-      GoogleSignInExceptionCode.canceled => misconfigured ? 'google_config' : null,
-      GoogleSignInExceptionCode.clientConfigurationError ||
-      GoogleSignInExceptionCode.providerConfigurationError => 'google_config',
-      _ when misconfigured => 'google_config',
-      _ => 'invalid_google_token',
-    };
-  }
 
   /// Signs in with a Google ID token (from google_sign_in, issued for the web client ID).
   Future<AuthUser> google(String idToken) async {

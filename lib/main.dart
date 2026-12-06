@@ -117,7 +117,7 @@ class _AuthGateState extends State<AuthGate> {
     _googleBusy = true;
     try {
       final user = await widget.api.signInWithGoogle();
-      if (user != null && mounted) setState(() => _user = user);
+      if (mounted) setState(() => _user = user);
     } on AuthException catch (e) {
       _toast(e.message);
     } catch (e, st) {
