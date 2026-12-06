@@ -28,10 +28,15 @@ class AuthUser {
 
 /// Error from Supabase, mapped to an app code, or `network` when it can't be reached.
 class AuthException implements Exception {
-  const AuthException(this.code);
+  const AuthException(this.code, [this.detail]);
   final String code;
 
-  String get message => switch (code) {
+  /// The provider's own reason (e.g. Google's), shown under the message so a screenshot says why it failed.
+  final String? detail;
+
+  String get message => detail == null ? _text : '$_text\n($detail)';
+
+  String get _text => switch (code) {
     'invalid_credentials' => 'Wrong email or password.',
     'email_exists' => 'An account with this email already exists.',
     'weak_password' => 'Password must be 8–128 characters.',
@@ -101,8 +106,11 @@ class AuthApi {
     } on GoogleSignInException catch (e) {
       // Credential Manager also reports failures after an account is picked (e.g. "[16] Account reauth failed") as
       // canceled, so a silent return looked like a dead button: always say it didn't finish.
-      if (e.code == GoogleSignInExceptionCode.canceled) throw const AuthException('google_canceled');
-      throw const AuthException('invalid_google_token');
+      final detail = '${e.code.name}: ${e.description ?? '-'}';
+      throw AuthException(
+        e.code == GoogleSignInExceptionCode.canceled ? 'google_canceled' : 'invalid_google_token',
+        detail,
+      );
     }
     if (idToken == null) throw const AuthException('invalid_google_token');
     return google(idToken);

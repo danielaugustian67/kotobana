@@ -167,6 +167,11 @@ void main() {
 
   test('a Google sign-in that ends without a token says so instead of staying silent', () {
     expect(const AuthException('google_canceled').message, startsWith("Google sign-in didn't finish."));
+    // Google's own reason is shown too, so a user can send a screenshot of why it failed.
+    expect(
+      const AuthException('google_canceled', 'canceled: [16] Account reauth failed.').message,
+      endsWith('\n(canceled: [16] Account reauth failed.)'),
+    );
   });
 
   test('register maps taken emails, and asks to confirm when no session comes back', () async {
