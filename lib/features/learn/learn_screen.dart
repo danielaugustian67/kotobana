@@ -125,7 +125,7 @@ class _LearnScreenState extends State<LearnScreen> {
   Widget build(BuildContext context) {
     final data = _data;
     final padding = EdgeInsets.fromLTRB(22, 14, 22, 32 + MediaQuery.paddingOf(context).bottom);
-    const title = SizedBox(
+    final title = SizedBox(
       height: _titleH,
       child: Text(
         'Learning Path',
@@ -138,9 +138,9 @@ class _LearnScreenState extends State<LearnScreen> {
         children: [
           title,
           if (_error != null)
-            const Text("Couldn't load the learning path.", style: TextStyle(color: AppColors.muted))
+            Text("Couldn't load the learning path.", style: TextStyle(color: AppColors.muted))
           else
-            const Center(child: CircularProgressIndicator(color: AppColors.plum)),
+            Center(child: CircularProgressIndicator(color: AppColors.plum)),
         ],
       );
     }
@@ -231,6 +231,9 @@ const _levelTitles = {
 
 /// [color] darkened for a 3D lip.
 Color _lipOf(Color color) => Color.lerp(color, Colors.black, 0.25)!;
+
+/// Face of a node not started yet: the theme's page tint, washed out.
+Color get _lockedFace => Color.lerp(AppColors.lavender, Colors.white, 0.5)!;
 
 class _LevelHeader extends StatelessWidget {
   const _LevelHeader({required this.level, required this.title});
@@ -400,8 +403,8 @@ class _NodeRow extends StatelessWidget {
                     left: x - _nodeW / 2,
                     top: top,
                     child: _Bump(
-                      face: fresh ? const Color(0xFFE6DDEE) : color,
-                      lip: fresh ? const Color(0xFFCBBEDB) : _lipOf(color),
+                      face: fresh ? _lockedFace : color,
+                      lip: fresh ? AppColors.lavender : _lipOf(color),
                       width: _nodeW,
                       height: _nodeH,
                       radius: const BorderRadius.all(Radius.elliptical(_nodeW / 2, _nodeH / 2)),
@@ -416,7 +419,7 @@ class _NodeRow extends StatelessWidget {
                               style: TextStyle(
                                 fontSize: 24,
                                 fontWeight: FontWeight.w800,
-                                color: fresh ? const Color(0xFFA396BB) : Colors.white,
+                                color: fresh ? AppColors.navIdle : Colors.white,
                               ),
                             ),
                     ),
@@ -494,7 +497,7 @@ class _StartBubbleState extends State<_StartBubble> with SingleTickerProviderSta
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: const BorderRadius.all(Radius.circular(12)),
-                border: Border.all(color: const Color(0xFFE6DDEE), width: 2),
+                border: Border.all(color: _lockedFace, width: 2),
               ),
               child: Text(
                 'START',
@@ -565,7 +568,7 @@ class _NodeCard extends StatelessWidget {
               const SizedBox(height: 14),
               _Bump(
                 face: Colors.white,
-                lip: const Color(0xFFEBD9E6),
+                lip: Color.lerp(color, Colors.white, 0.75)!,
                 height: 48,
                 radius: const BorderRadius.all(Radius.circular(14)),
                 label: label,

@@ -378,7 +378,7 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
       body: Stack(
         children: [
           // Seigaiha waves, faint, bottom-right (the top-left ones are in the hero).
-          const Positioned(
+          Positioned(
             right: -10,
             bottom: 128,
             child: _Seigaiha(size: Size(70, 70), fadeFrom: Alignment.bottomRight, fill: _Home.page),
@@ -462,28 +462,44 @@ int doneThisWeek(Map<String, LessonResult> results, DateTime now) {
   return results.values.where((r) => r.status == 'done' && !(r.completedAt?.isBefore(monday) ?? true)).length;
 }
 
-/// Colours and type sampled from the Home mockup.
+/// Colours and type sampled from the Home mockup (Sakura), with a Matcha and a Momiji counterpart for each.
 abstract final class _Home {
-  static const page = Color(0xFFF8ECEE);
-  static const hero = Color(0xFFFBF2F0);
-  static const card = Color(0xFFFCF5F3);
-  static const ink = Color(0xFF2A1D38);
-  static const body = Color(0xFF3A2E4A);
-  static const muted = Color(0xFF85778C);
-  static const icon = Color(0xFF6E5E7A);
-  static const purple = Color(0xFF9368AB);
-  static const purpleText = Color(0xFF7E5C9F);
-  static const track = Color(0xFFEADDE6);
-  static const badge = Color(0xFFFBDFE4);
-  static const badgeText = Color(0xFFD66385);
-  static const shadow = [BoxShadow(color: Color(0x0F8A5A78), offset: Offset(0, 4), blurRadius: 14)];
+  static Color _pick(int sakura, int matcha, int momiji) => Color(switch (AppTheme.current.value) {
+    AppTheme.sakura => sakura,
+    AppTheme.matcha => matcha,
+    AppTheme.momiji => momiji,
+  });
+
+  static Color get page => _pick(0xFFF8ECEE, 0xFFEEF3E8, 0xFFFAEDE4);
+  static Color get hero => _pick(0xFFFBF2F0, 0xFFF4F8EF, 0xFFFCF3EC);
+  static Color get card => _pick(0xFFFCF5F3, 0xFFF8FBF4, 0xFFFDF7F2);
+  static Color get ink => _pick(0xFF2A1D38, 0xFF1F2E1C, 0xFF3A2218);
+  static Color get body => _pick(0xFF3A2E4A, 0xFF2F4A2C, 0xFF4A2E22);
+  static Color get muted => _pick(0xFF85778C, 0xFF6F8268, 0xFF8E7366);
+  static Color get icon => _pick(0xFF6E5E7A, 0xFF5A6E54, 0xFF7A5E50);
+  static Color get purple => _pick(0xFF9368AB, 0xFF5E9A48, 0xFFD2683A);
+  static Color get purpleText => _pick(0xFF7E5C9F, 0xFF4A7A3C, 0xFFB0502A);
+  static Color get track => _pick(0xFFEADDE6, 0xFFDCE8D2, 0xFFF0DCCC);
+  static Color get badge => _pick(0xFFFBDFE4, 0xFFE3F0D6, 0xFFFBE0D0);
+  static Color get badgeText => _pick(0xFFD66385, 0xFF4A8A36, 0xFFC8502E);
+  static Color get border => _pick(0xFFFFFAF8, 0xFFFAFDF7, 0xFFFFFBF7);
+  static Color get chevron => _pick(0xFF8E7995, 0xFF7A8E73, 0xFF9A7C6E);
+  static Color get progressBg => _pick(0xFFF0E3E7, 0xFFE3EDDB, 0xFFF3E3D6);
+  static Color get wave => _pick(0xFFEAD5D9, 0xFFD6E3CC, 0xFFF0D8C8); // seigaiha lines
+  static Color get petal => _pick(0xFFF4A7BC, 0xFFA8CF8E, 0xFFF2A06A);
+  static Color get petalCore => _pick(0xFFE0708F, 0xFF6FA855, 0xFFD9622E);
+  static Color get loosePetal => _pick(0xE6F3AFC2, 0xE6B5D69E, 0xE6F4AE80);
+  static Color get shadowTint => _pick(0xFF8A5A78, 0xFF4E6A44, 0xFF8A5A3A);
+  static List<BoxShadow> get shadow => [
+    BoxShadow(color: shadowTint.withValues(alpha: 0.06), offset: const Offset(0, 4), blurRadius: 14),
+  ];
 
   /// Lora, falling back to Noto Serif JP for Japanese.
-  static TextStyle serif(double size, {FontWeight weight = FontWeight.w400, Color color = ink, double? height}) =>
+  static TextStyle serif(double size, {FontWeight weight = FontWeight.w400, Color? color, double? height}) =>
       GoogleFonts.lora(
         fontSize: size,
         fontWeight: weight,
-        color: color,
+        color: color ?? ink,
         height: height,
       ).copyWith(fontFamilyFallback: [GoogleFonts.notoSerifJp().fontFamily!]);
 }
@@ -714,17 +730,17 @@ class ComingSoon extends StatelessWidget {
             Container(
               width: 72,
               height: 72,
-              decoration: const BoxDecoration(shape: BoxShape.circle, color: AppColors.lilacCard),
+              decoration: BoxDecoration(shape: BoxShape.circle, color: AppColors.lilacCard),
               child: Icon(icon, size: 32, color: AppColors.petalStroke),
             ),
             const SizedBox(height: 16),
             Text(
               title,
               textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: AppColors.ink),
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: AppColors.ink),
             ),
             const SizedBox(height: 6),
-            const Text('Coming soon', style: TextStyle(fontSize: 14, color: AppColors.muted)),
+            Text('Coming soon', style: TextStyle(fontSize: 14, color: AppColors.muted)),
             if (action != null) ...[const SizedBox(height: 24), action],
           ],
         ),
@@ -760,13 +776,13 @@ class _Hero extends StatelessWidget {
     return Container(
       height: top + 248,
       clipBehavior: Clip.antiAlias,
-      decoration: const BoxDecoration(
+      decoration: BoxDecoration(
         color: _Home.hero,
         borderRadius: BorderRadius.vertical(bottom: Radius.circular(32)),
       ),
       child: Stack(
         children: [
-          const Positioned(
+          Positioned(
             left: -20,
             top: -24,
             child: _Seigaiha(size: Size(170, 92), fadeFrom: Alignment.topLeft, fill: _Home.hero),
@@ -821,7 +837,7 @@ class _Hero extends StatelessWidget {
               child: IconButton(
                 onPressed: withHaptic(onNotifications),
                 tooltip: 'Daily goal and reminder',
-                icon: const Icon(CupertinoIcons.bell, size: 26, color: _Home.ink),
+                icon: Icon(CupertinoIcons.bell, size: 26, color: _Home.ink),
               ),
             ),
           ),
@@ -840,7 +856,10 @@ class _Hero extends StatelessWidget {
                         style: _Home.serif(13, color: _Home.body),
                       ),
                       const SizedBox(width: 4),
-                      const CustomPaint(size: Size(15, 15), painter: _SakuraPainter(flower: true)),
+                      CustomPaint(
+                        size: Size(15, 15),
+                        painter: _SakuraPainter(flower: true, theme: AppTheme.current.value),
+                      ),
                     ],
                   ),
                 ),
@@ -907,11 +926,11 @@ class _Hero extends StatelessWidget {
                           child: Row(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              const Icon(CupertinoIcons.calendar, size: 14, color: _Home.icon),
+                              Icon(CupertinoIcons.calendar, size: 14, color: _Home.icon),
                               const SizedBox(width: 8),
                               Text('Keep going!', style: _Home.serif(11, color: _Home.body)),
                               const SizedBox(width: 8),
-                              const Icon(CupertinoIcons.chevron_right, size: 11, color: _Home.body),
+                              Icon(CupertinoIcons.chevron_right, size: 11, color: _Home.body),
                             ],
                           ),
                         ),
@@ -933,11 +952,7 @@ class _Hero extends StatelessWidget {
 class _HeroImage extends StatefulWidget {
   const _HeroImage();
 
-  static const _images = [
-    ('assets/images/home_hero.png', 'Girl in a kimono under cherry blossoms with Mount Fuji and a pagoda'),
-    ('assets/images/home_hero2.png', 'Boy and a cat on a temple balcony under cherry blossoms'),
-    ('assets/images/home_hero3.png', 'Lake with a red bridge, a pagoda and Mount Fuji under cherry blossoms'),
-  ];
+  static List<(String, String)> get _images => AppTheme.current.value.images.heroes;
 
   @override
   State<_HeroImage> createState() => _HeroImageState();
@@ -973,7 +988,8 @@ class _HeroImageState extends State<_HeroImage> {
 
   @override
   Widget build(BuildContext context) {
-    final (path, label) = _HeroImage._images[_i];
+    final images = _HeroImage._images;
+    final (path, label) = images[_i % images.length];
     return AnimatedSwitcher(
       duration: const Duration(milliseconds: 900),
       child: Image.asset(
@@ -997,7 +1013,7 @@ class _AccentBar extends StatelessWidget {
   Widget build(BuildContext context) => Container(
     width: 3,
     height: height,
-    decoration: const BoxDecoration(color: _Home.purple, borderRadius: BorderRadius.all(Radius.circular(2))),
+    decoration: BoxDecoration(color: _Home.purple, borderRadius: BorderRadius.all(Radius.circular(2))),
   );
 }
 
@@ -1021,7 +1037,10 @@ class _SectionHeader extends StatelessWidget {
           Positioned(
             left: petal.dx,
             top: petal.dy,
-            child: const CustomPaint(size: Size(18, 18), painter: _SakuraPainter(flower: false)),
+            child: CustomPaint(
+              size: Size(18, 18),
+              painter: _SakuraPainter(flower: false, theme: AppTheme.current.value),
+            ),
           ),
         Row(
           children: [
@@ -1040,7 +1059,7 @@ class _SectionHeader extends StatelessWidget {
                     children: [
                       Text(action, style: _Home.serif(11.5, color: _Home.body)),
                       const SizedBox(width: 8),
-                      const Icon(CupertinoIcons.chevron_right, size: 11, color: _Home.muted),
+                      Icon(CupertinoIcons.chevron_right, size: 11, color: _Home.muted),
                     ],
                   ),
                 ),
@@ -1055,7 +1074,7 @@ class _SectionHeader extends StatelessWidget {
 BoxDecoration _cardDecoration(double radius) => BoxDecoration(
   color: _Home.card,
   borderRadius: BorderRadius.all(Radius.circular(radius)),
-  border: Border.all(color: const Color(0xFFFFFAF8), width: 1.2),
+  border: Border.all(color: _Home.border, width: 1.2),
   boxShadow: _Home.shadow,
 );
 
@@ -1081,11 +1100,11 @@ class _ContinueCard extends StatelessWidget {
                   child: ClipRRect(
                     borderRadius: const BorderRadius.all(Radius.circular(13)),
                     child: Image.asset(
-                      'assets/images/home_torii.jpg',
+                      AppTheme.current.value.images.torii.$1,
                       width: 114,
                       fit: BoxFit.cover,
                       filterQuality: FilterQuality.medium,
-                      semanticLabel: 'Torii gate in a lake with cherry blossoms',
+                      semanticLabel: AppTheme.current.value.images.torii.$2,
                     ),
                   ),
                 ),
@@ -1127,10 +1146,12 @@ class _ContinueCard extends StatelessWidget {
               child: Container(
                 width: 36,
                 height: 36,
-                decoration: const BoxDecoration(
+                decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   color: _Home.purple,
-                  boxShadow: [BoxShadow(color: Color(0x339368AB), offset: Offset(0, 4), blurRadius: 10)],
+                  boxShadow: [
+                    BoxShadow(color: _Home.purple.withValues(alpha: 0.2), offset: Offset(0, 4), blurRadius: 10),
+                  ],
                 ),
                 child: const Icon(CupertinoIcons.arrow_right, size: 19, color: Colors.white),
               ),
@@ -1187,7 +1208,7 @@ class _SkillRow extends StatelessWidget {
                       const SizedBox(width: 7),
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 1),
-                        decoration: const BoxDecoration(
+                        decoration: BoxDecoration(
                           color: _Home.badge,
                           borderRadius: BorderRadius.all(Radius.circular(8)),
                         ),
@@ -1214,7 +1235,7 @@ class _SkillRow extends StatelessWidget {
                             child: LinearProgressIndicator(
                               value: s.total == 0 ? 0 : done / s.total,
                               minHeight: 4,
-                              backgroundColor: const Color(0xFFF0E3E7),
+                              backgroundColor: _Home.progressBg,
                               color: s.tint,
                             ),
                           ),
@@ -1235,7 +1256,7 @@ class _SkillRow extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 11.5),
-            const Icon(CupertinoIcons.chevron_right, size: 18, color: Color(0xFF8E7995)),
+            Icon(CupertinoIcons.chevron_right, size: 18, color: _Home.chevron),
           ],
         ),
       ),
@@ -1262,7 +1283,9 @@ class _BottomNav extends StatelessWidget {
         decoration: BoxDecoration(
           color: _Home.card.withValues(alpha: 0.97),
           borderRadius: const BorderRadius.all(Radius.circular(22)),
-          boxShadow: const [BoxShadow(color: Color(0x148A5A78), offset: Offset(0, 6), blurRadius: 18)],
+          boxShadow: [
+            BoxShadow(color: _Home.shadowTint.withValues(alpha: 0.08), offset: const Offset(0, 6), blurRadius: 18),
+          ],
         ),
         child: Row(
           children: [
@@ -1366,8 +1389,9 @@ class _ReviewIconPainter extends CustomPainter {
 
 /// A sakura flower (five notched petals) or a single loose petal.
 class _SakuraPainter extends CustomPainter {
-  const _SakuraPainter({required this.flower});
+  const _SakuraPainter({required this.flower, required this.theme});
   final bool flower;
+  final AppTheme theme; // colours come from it, so a theme change repaints
 
   static Path _petal(double len) {
     final w = len * 0.55;
@@ -1384,7 +1408,7 @@ class _SakuraPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final c = size.center(Offset.zero);
-    final fill = Paint()..color = const Color(0xFFF4A7BC);
+    final fill = Paint()..color = _Home.petal;
     canvas.save();
     canvas.translate(c.dx, c.dy);
     if (flower) {
@@ -1393,17 +1417,17 @@ class _SakuraPainter extends CustomPainter {
         canvas.drawPath(_petal(len), fill);
         canvas.rotate(2 * math.pi / 5);
       }
-      canvas.drawCircle(Offset.zero, len * 0.16, Paint()..color = const Color(0xFFE0708F));
+      canvas.drawCircle(Offset.zero, len * 0.16, Paint()..color = _Home.petalCore);
     } else {
       canvas.rotate(0.9);
       canvas.translate(0, size.height * 0.45);
-      canvas.drawPath(_petal(size.height * 0.9), fill..color = const Color(0xE6F3AFC2));
+      canvas.drawPath(_petal(size.height * 0.9), fill..color = _Home.loosePetal);
     }
     canvas.restore();
   }
 
   @override
-  bool shouldRepaint(_SakuraPainter old) => old.flower != flower;
+  bool shouldRepaint(_SakuraPainter old) => old.flower != flower || old.theme != theme;
 }
 
 /// Seigaiha (blue-sea-wave) pattern, faded out away from its corner.
@@ -1439,7 +1463,7 @@ class _SeigaihaPainter extends CustomPainter {
     const r = 26.0;
     final fill = Paint()..color = background;
     final line = Paint()
-      ..color = const Color(0xFFEAD5D9)
+      ..color = _Home.wave
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1;
     // Each row overlaps the one above by half a radius; later rows paint over earlier ones.

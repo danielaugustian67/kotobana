@@ -6,13 +6,11 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Release keystore from android/key.properties (git-ignored; CI writes it from secrets). Google Sign-In
-// only works when the APK's SHA-1 is registered on an Android OAuth client, so the key must not change.
-val keystoreProperties = Properties().apply {
-    val file = rootProject.file("key.properties")
-    if (file.exists()) file.inputStream().use { load(it) }
+// Release key (android/key.properties + app/release.jks, both gitignored; CI writes them from secrets).
+// Its SHA-1 is registered as the Android OAuth client in Google Cloud, so Google sign-in needs it.
+val keyProps = Properties().apply {
+    rootProject.file("key.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
 }
-val hasReleaseKey = keystoreProperties.getProperty("storeFile") != null
 
 android {
     namespace = "com.kotobana.kotobana"
@@ -42,21 +40,20 @@ android {
     }
 
     signingConfigs {
-        if (hasReleaseKey) {
-            create("release") {
-                storeFile = file(keystoreProperties.getProperty("storeFile"))
-                storePassword = keystoreProperties.getProperty("storePassword")
-                keyAlias = keystoreProperties.getProperty("keyAlias")
-                keyPassword = keystoreProperties.getProperty("keyPassword")
+        create("release") {
+            if (!keyProps.isEmpty) {
+                storeFile = file(keyProps.getProperty("storeFile"))
+                storePassword = keyProps.getProperty("storePassword")
+                keyAlias = keyProps.getProperty("keyAlias")
+                keyPassword = keyProps.getProperty("keyPassword")
             }
         }
     }
 
     buildTypes {
         release {
-            // Without key.properties, fall back to the debug key so `flutter run --release` still works
-            // (Google Sign-In then needs that machine's debug SHA-1 registered).
-            signingConfig = signingConfigs.getByName(if (hasReleaseKey) "release" else "debug")
+            // Without key.properties (fresh clone) fall back to the debug key; Google sign-in won't work in that build.
+            signingConfig = signingConfigs.getByName(if (keyProps.isEmpty) "debug" else "release")
         }
     }
 }

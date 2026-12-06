@@ -96,10 +96,10 @@ class _ListeningScreenState extends State<ListeningScreen> {
     final lessons = _lessons;
     if (_error != null) {
       return Center(
-        child: Text("Couldn't load $_kind.", style: const TextStyle(color: AppColors.muted)),
+        child: Text("Couldn't load $_kind.", style: TextStyle(color: AppColors.muted)),
       );
     }
-    if (lessons == null) return const Center(child: CircularProgressIndicator(color: AppColors.plum));
+    if (lessons == null) return Center(child: CircularProgressIndicator(color: AppColors.plum));
 
     final continueId = lessons.where((l) => _results[l.id]?.status != 'done').firstOrNull?.id;
     int total([int? level]) =>
@@ -147,7 +147,7 @@ class _Header extends StatelessWidget {
         children: [
           Text(
             '$heard / $total sentences ${speaking ? 'said' : 'understood'}',
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
+            style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
           ),
           const SizedBox(height: 8),
           ClipRRect(
@@ -155,7 +155,7 @@ class _Header extends StatelessWidget {
             child: LinearProgressIndicator(
               value: total == 0 ? 0 : heard / total,
               minHeight: 8,
-              backgroundColor: const Color(0xB3D6C6E2),
+              backgroundColor: AppColors.line,
               color: AppColors.rose,
               semanticsLabel: speaking ? 'Speaking progress' : 'Listening progress',
             ),
@@ -190,9 +190,9 @@ class _LevelHeader extends StatelessWidget {
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: levelColor(level)),
           ),
           const SizedBox(width: 12),
-          const Expanded(child: Divider(color: Color(0x33A794CF))),
+          Expanded(child: Divider(color: AppColors.petal.withValues(alpha: 0.2))),
           const SizedBox(width: 12),
-          Text('$heard / $total', style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+          Text('$heard / $total', style: TextStyle(fontSize: 12.5, color: AppColors.muted)),
         ],
       ),
     );
@@ -235,7 +235,9 @@ class _LessonTile extends StatelessWidget {
             color: Colors.white.withValues(alpha: isContinue ? 0.95 : 0.74),
             borderRadius: const BorderRadius.all(Radius.circular(18)),
             border: isContinue ? Border.all(color: color, width: 1.5) : null,
-            boxShadow: const [BoxShadow(color: Color(0x0F5A4885), offset: Offset(0, 4), blurRadius: 12)],
+            boxShadow: [
+              BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.06), offset: Offset(0, 4), blurRadius: 12),
+            ],
           ),
           child: Row(
             children: [
@@ -256,7 +258,7 @@ class _LessonTile extends StatelessWidget {
                   children: [
                     Text(
                       'Lesson ${lesson.number}',
-                      style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
+                      style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
                     ),
                     const SizedBox(height: 3),
                     Text(

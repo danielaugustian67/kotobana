@@ -95,17 +95,17 @@ class _GoalScreenState extends State<GoalScreen> {
         children: [
           Text(
             goal.title,
-            style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.ink),
+            style: TextStyle(fontSize: 26, fontWeight: FontWeight.w700, color: AppColors.ink),
           ),
           const SizedBox(height: 6),
-          Text(goal.canDo, style: const TextStyle(fontSize: 15, color: AppColors.muted)),
+          Text(goal.canDo, style: TextStyle(fontSize: 15, color: AppColors.muted)),
           const SizedBox(height: 14),
           ClipRRect(
             borderRadius: const BorderRadius.all(Radius.circular(4)),
             child: LinearProgressIndicator(
               value: finished / _steps.length,
               minHeight: 8,
-              backgroundColor: const Color(0xB3D6C6E2),
+              backgroundColor: AppColors.line,
               color: color,
               semanticsLabel: 'Goal progress',
             ),
@@ -202,7 +202,7 @@ class _StepRow extends StatelessWidget {
                   children: [
                     Text(
                       step.title,
-                      style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink),
+                      style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.ink),
                     ),
                     const SizedBox(height: 2),
                     Text(

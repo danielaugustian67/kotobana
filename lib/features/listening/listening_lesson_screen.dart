@@ -111,7 +111,7 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
               builder: (context, value, _) => LinearProgressIndicator(
                 value: value,
                 minHeight: 10,
-                backgroundColor: const Color(0xB3D6C6E2),
+                backgroundColor: AppColors.line,
                 color: color,
                 semanticsLabel: 'Lesson progress',
               ),
@@ -169,7 +169,7 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
       children: [
         Text(
           '${_step + 1} / ${_quiz.length} · Listen and pick the meaning',
-          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
+          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
         ),
         const SizedBox(height: 18),
         Row(
@@ -220,20 +220,20 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
                 const SizedBox(height: 4),
                 Text(
                   chunkTextsOf(q.sentence.romaji).join(' '),
-                  style: const TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
+                  style: TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
                 ),
               ],
             ),
           )
         else
-          const SizedBox(
+          SizedBox(
             height: 64,
             child: Center(
               child: Text('Tap to listen again', style: TextStyle(fontSize: 13.5, color: AppColors.muted)),
             ),
           ),
         if (_noVoice && !answered)
-          const Padding(
+          Padding(
             padding: EdgeInsets.only(top: 8),
             child: Text(
               'No Japanese voice on this device, so the sentence is shown.',
@@ -265,7 +265,7 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
               onTap: answered ? null : () => _pick(i),
               child: Text(
                 option,
-                style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
+                style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
               ),
             ),
           ),

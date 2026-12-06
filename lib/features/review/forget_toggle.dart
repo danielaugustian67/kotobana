@@ -8,10 +8,10 @@ import 'forgotten_words.dart';
 
 /// 🔖 for one word: puts it on the forgotten list or takes it off. Reads its state from the list.
 class ForgetToggle extends StatefulWidget {
-  const ForgetToggle({super.key, required this.word, required this.forgotten, this.color = AppColors.plum});
+  const ForgetToggle({super.key, required this.word, required this.forgotten, this.color});
   final VocabWord word;
   final ForgottenWords forgotten;
-  final Color color;
+  final Color? color; // defaults to the theme's plum
 
   @override
   State<ForgetToggle> createState() => _ForgetToggleState();
@@ -36,7 +36,7 @@ class _ForgetToggleState extends State<ForgetToggle> {
   @override
   Widget build(BuildContext context) => IconButton(
     tooltip: _on ? 'Forgotten · tap to unmark' : 'Mark as forgotten',
-    color: widget.color,
+    color: widget.color ?? AppColors.plum,
     icon: Icon(_on ? CupertinoIcons.bookmark_fill : CupertinoIcons.bookmark),
     onPressed: _toggle,
   );
@@ -55,7 +55,7 @@ class ForgetList extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'Mark the words you still forget',
             style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
           ),
@@ -83,7 +83,7 @@ class ForgetList extends StatelessWidget {
                           [if (w.reading != w.word) w.reading, w.meaning].where((s) => s.isNotEmpty).join(' · '),
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(fontSize: 14, color: AppColors.muted),
+                          style: TextStyle(fontSize: 14, color: AppColors.muted),
                         ),
                       ],
                     ),

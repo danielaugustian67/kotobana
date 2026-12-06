@@ -183,7 +183,7 @@ class _KanjiPracticeScreenState extends State<KanjiPracticeScreen> with SingleTi
               const SizedBox(height: 14),
               Row(
                 children: [
-                  const Expanded(
+                  Expanded(
                     child: Text(
                       'Write it',
                       maxLines: 1,
@@ -291,7 +291,9 @@ class _KanjiPracticeScreenState extends State<KanjiPracticeScreen> with SingleTi
             color: score == null ? Colors.white : (passed ? _good : _bad),
             width: score == null ? 1 : 2,
           ),
-          boxShadow: const [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 6), blurRadius: 20)],
+          boxShadow: [
+            BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 6), blurRadius: 20),
+          ],
         ),
         child: ClipRRect(
           borderRadius: const BorderRadius.all(Radius.circular(23)),
@@ -364,7 +366,9 @@ class _ReadCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: Colors.white.withValues(alpha: 0.8),
         borderRadius: const BorderRadius.all(Radius.circular(22)),
-        boxShadow: const [BoxShadow(color: Color(0x0F5A4885), offset: Offset(0, 4), blurRadius: 12)],
+        boxShadow: [
+          BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.06), offset: Offset(0, 4), blurRadius: 12),
+        ],
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -391,12 +395,12 @@ class _ReadCard extends StatelessWidget {
                 if (meaning case final meaning?)
                   Text(
                     meaning,
-                    style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
                   ),
                 Wrap(
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
-                    Text('$strokeCount strokes', style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+                    Text('$strokeCount strokes', style: TextStyle(fontSize: 12.5, color: AppColors.muted)),
                     if (written) ...[
                       const SizedBox(width: 8),
                       const Icon(CupertinoIcons.checkmark_seal_fill, size: 15, color: _good),
@@ -435,17 +439,17 @@ class _ReadCard extends StatelessWidget {
                                         Text(
                                           r,
                                           locale: const Locale('ja'),
-                                          style: const TextStyle(fontSize: 14, color: AppColors.ink),
+                                          style: TextStyle(fontSize: 14, color: AppColors.ink),
                                         ),
                                         // The dot only marks where okurigana starts; romaji reads it as one word.
                                         Text(
                                           toRomaji(r.replaceAll('.', '')),
-                                          style: const TextStyle(fontSize: 11.5, color: AppColors.muted),
+                                          style: TextStyle(fontSize: 11.5, color: AppColors.muted),
                                         ),
                                       ],
                                     ),
                                   if (readings.length > 6)
-                                    const Text('…', style: TextStyle(fontSize: 14, color: AppColors.muted)),
+                                    Text('…', style: TextStyle(fontSize: 14, color: AppColors.muted)),
                                 ],
                               ),
                             ),
@@ -455,7 +459,7 @@ class _ReadCard extends StatelessWidget {
                     ),
                 const SizedBox(height: 4),
                 if (entry.examples.isEmpty)
-                  const Text('Example words are coming soon.', style: TextStyle(fontSize: 13, color: AppColors.muted))
+                  Text('Example words are coming soon.', style: TextStyle(fontSize: 13, color: AppColors.muted))
                 else
                   for (final (word, reading) in entry.examples)
                     Pressable(
@@ -478,14 +482,14 @@ class _ReadCard extends StatelessWidget {
                                   children: [
                                     TextSpan(
                                       text: '  ${toRomaji(reading)}',
-                                      style: const TextStyle(color: AppColors.muted),
+                                      style: TextStyle(color: AppColors.muted),
                                     ),
                                   ],
                                 ),
                                 locale: const Locale('ja'),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(fontSize: 13, color: AppColors.plumMid),
+                                style: TextStyle(fontSize: 13, color: AppColors.plumMid),
                               ),
                             ),
                             Icon(CupertinoIcons.speaker_2_fill, size: 15, color: color),

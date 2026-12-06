@@ -159,7 +159,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
             child: LinearProgressIndicator(
               value: _quiz.isEmpty ? 1 : _step / _quiz.length,
               minHeight: 10,
-              backgroundColor: const Color(0xB3D6C6E2),
+              backgroundColor: AppColors.line,
               color: color,
               semanticsLabel: 'Check progress',
             ),
@@ -225,7 +225,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
       children: [
         Text(
           '${_step + 1} / ${_quiz.length} · ${q.ask}',
-          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
+          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted),
         ),
         const SizedBox(height: 22),
         Center(
@@ -244,7 +244,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
                   q.prompt,
                   locale: const Locale('ja'),
                   textAlign: TextAlign.center,
-                  style: const TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: AppColors.ink),
+                  style: TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: AppColors.ink),
                 ),
         ),
         if (q.reading case final reading? when answered) ...[
@@ -258,7 +258,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
           Text(
             toRomaji(reading),
             textAlign: TextAlign.center,
-            style: const TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3),
+            style: TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.3),
           ),
         ],
         const SizedBox(height: 26),
@@ -279,13 +279,10 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
               children: [
                 Text(
                   option,
-                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
                 ),
                 if (_kanaOnly.hasMatch(option))
-                  Text(
-                    toRomaji(option),
-                    style: const TextStyle(fontSize: 13, color: AppColors.muted, letterSpacing: 0.3),
-                  ),
+                  Text(toRomaji(option), style: TextStyle(fontSize: 13, color: AppColors.muted, letterSpacing: 0.3)),
               ],
             ),
           ),

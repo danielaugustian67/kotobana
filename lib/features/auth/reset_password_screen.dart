@@ -80,7 +80,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                           ? 'If an account exists for ${_email.text.trim()}, we sent it a code.'
                           : "Enter your email and we'll send you a reset code.",
                       textAlign: TextAlign.center,
-                      style: const TextStyle(fontSize: 14, color: AppColors.plumSoft),
+                      style: TextStyle(fontSize: 14, color: AppColors.plumSoft),
                     ),
                     const SizedBox(height: 24),
                     TextFormField(

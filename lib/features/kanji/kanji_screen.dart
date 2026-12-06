@@ -94,11 +94,11 @@ class _KanjiScreenState extends State<KanjiScreen> {
   Widget _body() {
     final kanji = _kanji;
     if (_error != null) {
-      return const Center(
+      return Center(
         child: Text("Couldn't load the kanji.", style: TextStyle(color: AppColors.muted)),
       );
     }
-    if (kanji == null) return const Center(child: CircularProgressIndicator(color: AppColors.plum));
+    if (kanji == null) return Center(child: CircularProgressIndicator(color: AppColors.plum));
 
     final levels = [
       for (final n in [5, 4, 3, 2, 1])
@@ -142,7 +142,7 @@ class _KanjiScreenState extends State<KanjiScreen> {
         ],
         SliverPadding(
           padding: EdgeInsets.fromLTRB(22, 18, 22, 24 + MediaQuery.paddingOf(context).bottom),
-          sliver: const SliverToBoxAdapter(
+          sliver: SliverToBoxAdapter(
             child: Text(
               'Stroke order: KanjiVG © Ulrich Apel, CC BY-SA 3.0',
               textAlign: TextAlign.center,
@@ -167,7 +167,7 @@ class _Header extends StatelessWidget {
       children: [
         Text(
           '$written / $total kanji written',
-          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
+          style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
         ),
         const SizedBox(height: 8),
         ClipRRect(
@@ -175,13 +175,13 @@ class _Header extends StatelessWidget {
           child: LinearProgressIndicator(
             value: total == 0 ? 0 : written / total,
             minHeight: 8,
-            backgroundColor: const Color(0xB3D6C6E2),
+            backgroundColor: AppColors.line,
             color: AppColors.rose,
             semanticsLabel: 'Kanji progress',
           ),
         ),
         const SizedBox(height: 10),
-        const Text(
+        Text(
           'Tap a kanji to hear its words, watch the stroke order and write it.',
           style: TextStyle(fontSize: 13, color: AppColors.muted),
         ),
@@ -207,9 +207,9 @@ class _LevelHeader extends StatelessWidget {
             style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: levelColor(level)),
           ),
           const SizedBox(width: 12),
-          const Expanded(child: Divider(color: Color(0x33A794CF))),
+          Expanded(child: Divider(color: AppColors.petal.withValues(alpha: 0.2))),
           const SizedBox(width: 12),
-          Text('$written / $total', style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+          Text('$written / $total', style: TextStyle(fontSize: 12.5, color: AppColors.muted)),
         ],
       ),
     );
@@ -233,7 +233,9 @@ class _KanjiTile extends StatelessWidget {
           color: written ? color.withValues(alpha: 0.12) : Colors.white.withValues(alpha: 0.74),
           borderRadius: const BorderRadius.all(Radius.circular(14)),
           border: written ? Border.all(color: color.withValues(alpha: 0.6), width: 1.2) : null,
-          boxShadow: const [BoxShadow(color: Color(0x0F5A4885), offset: Offset(0, 3), blurRadius: 8)],
+          boxShadow: [
+            BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.06), offset: Offset(0, 3), blurRadius: 8),
+          ],
         ),
         child: Stack(
           children: [

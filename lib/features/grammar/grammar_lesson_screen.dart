@@ -132,7 +132,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
               builder: (context, value, _) => LinearProgressIndicator(
                 value: value,
                 minHeight: 10,
-                backgroundColor: const Color(0xB3D6C6E2),
+                backgroundColor: AppColors.line,
                 color: color,
                 semanticsLabel: 'Lesson progress',
               ),
@@ -202,12 +202,12 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
   }
 }
 
-const _box = BoxDecoration(
+final _box = BoxDecoration(
   color: Color(0xCCFFFFFF),
   borderRadius: BorderRadius.all(Radius.circular(20)),
-  boxShadow: [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 6), blurRadius: 20)],
+  boxShadow: [BoxShadow(color: AppColors.petalStroke.withValues(alpha: 0.08), offset: Offset(0, 6), blurRadius: 20)],
 );
-const _muted = TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted);
+final _muted = TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: AppColors.muted);
 
 class _SpeakButton extends StatelessWidget {
   const _SpeakButton({required this.kana, required this.onSpeak, required this.color});
@@ -264,11 +264,11 @@ class _Sentence extends StatelessWidget {
               else
                 Text(
                   chunkTextsOf(example.romaji).join(' '),
-                  style: const TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
+                  style: TextStyle(fontSize: 14, color: AppColors.muted, letterSpacing: 0.2),
                 ),
               if (english) ...[
                 const SizedBox(height: 4),
-                Text(example.en, style: const TextStyle(fontSize: 15, color: AppColors.plumSoft)),
+                Text(example.en, style: TextStyle(fontSize: 15, color: AppColors.plumSoft)),
               ],
             ],
           ),
@@ -302,7 +302,7 @@ class _Word extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Furigana(ja, fontSize: 16, center: true),
-            Text(romaji, style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
+            Text(romaji, style: TextStyle(fontSize: 11.5, color: AppColors.muted)),
             Text(
               meaning,
               style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: color),
@@ -348,14 +348,14 @@ class _PointCard extends StatelessWidget {
                 Text(
                   point.romaji,
                   textAlign: TextAlign.center,
-                  style: const TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.2),
+                  style: TextStyle(fontSize: 15, color: AppColors.muted, letterSpacing: 0.2),
                 ),
               ],
               const SizedBox(height: 10),
               Text(
                 inlineReadings(point.meaning),
                 textAlign: TextAlign.center,
-                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: AppColors.plumSoft),
               ),
             ],
           ),
@@ -363,12 +363,12 @@ class _PointCard extends StatelessWidget {
         const SizedBox(height: 18),
         Text(
           'Form: ${inlineReadings(point.form)}',
-          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
+          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
         ),
         const SizedBox(height: 6),
-        Text(inlineReadings(point.note), style: const TextStyle(fontSize: 15, height: 1.4, color: AppColors.plumSoft)),
+        Text(inlineReadings(point.note), style: TextStyle(fontSize: 15, height: 1.4, color: AppColors.plumSoft)),
         const SizedBox(height: 18),
-        const Text(
+        Text(
           'Examples',
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
         ),
@@ -473,7 +473,7 @@ class _QuestionView extends StatelessWidget {
               ? Furigana(option, fontSize: 22)
               : Text(
                   option,
-                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
                 ),
         ),
       ),
@@ -500,7 +500,7 @@ class _QuestionView extends StatelessWidget {
     return [
       Text(
         q.example!.en,
-        style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: AppColors.ink),
+        style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: AppColors.ink),
       ),
       const SizedBox(height: 16),
       if (typing)
@@ -508,7 +508,7 @@ class _QuestionView extends StatelessWidget {
           initialValue: typed,
           enabled: onToggleTyping != null,
           onChanged: onTyped,
-          style: const TextStyle(fontSize: 20, color: AppColors.ink),
+          style: TextStyle(fontSize: 20, color: AppColors.ink),
           decoration: const InputDecoration(
             hintText: 'Type it in Japanese or romaji',
             filled: true,
@@ -631,20 +631,20 @@ class LessonComplete extends StatelessWidget {
             const SizedBox(height: 18),
             Text(
               title,
-              style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink),
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.ink),
             ),
             const SizedBox(height: 10),
             Text(
               '$correct/$total',
               style: TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: color),
             ),
-            const Text('correct answers', style: TextStyle(fontSize: 15, color: AppColors.muted)),
+            Text('correct answers', style: TextStyle(fontSize: 15, color: AppColors.muted)),
             if (note case final note?) ...[
               const SizedBox(height: 14),
               Text(
                 note,
                 textAlign: TextAlign.center,
-                style: const TextStyle(fontSize: 15, color: AppColors.muted),
+                style: TextStyle(fontSize: 15, color: AppColors.muted),
               ),
             ],
           ],

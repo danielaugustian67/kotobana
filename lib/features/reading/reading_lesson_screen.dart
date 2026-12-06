@@ -111,10 +111,16 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
                   const SizedBox(height: 12),
                   Container(
                     padding: const EdgeInsets.fromLTRB(10, 10, 10, 10),
-                    decoration: const BoxDecoration(
+                    decoration: BoxDecoration(
                       color: Color(0xE6FFFFFF),
                       borderRadius: BorderRadius.all(Radius.circular(20)),
-                      boxShadow: [BoxShadow(color: Color(0x145A4885), offset: Offset(0, 6), blurRadius: 20)],
+                      boxShadow: [
+                        BoxShadow(
+                          color: AppColors.petalStroke.withValues(alpha: 0.08),
+                          offset: Offset(0, 6),
+                          blurRadius: 20,
+                        ),
+                      ],
                     ),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -135,11 +141,11 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
                                 if (_ruby) ...[
                                   const SizedBox(height: 2),
                                   Text(kanaOf(s.ja), style: TextStyle(fontSize: 14.5, color: color)),
-                                  Text(s.romaji, style: const TextStyle(fontSize: 13.5, color: AppColors.muted)),
+                                  Text(s.romaji, style: TextStyle(fontSize: 13.5, color: AppColors.muted)),
                                 ],
                                 if (_translation) ...[
                                   const SizedBox(height: 2),
-                                  Text(s.en, style: const TextStyle(fontSize: 14.5, color: AppColors.plumSoft)),
+                                  Text(s.en, style: TextStyle(fontSize: 14.5, color: AppColors.plumSoft)),
                                 ],
                               ],
                             ),
@@ -160,7 +166,7 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
                     const SizedBox(height: 14),
                     Text(
                       '${qi + 1}. ${q.q}',
-                      style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
+                      style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.ink),
                     ),
                     HintButton(readingHint(p, q), color: color, key: ValueKey('hint-$qi')),
                     const SizedBox(height: 6),
@@ -178,7 +184,7 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
                         onTap: _picked[qi] == null ? () => setState(() => _picked[qi] = i) : null,
                         child: Text(
                           option,
-                          style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600, color: AppColors.ink),
+                          style: TextStyle(fontSize: 15.5, fontWeight: FontWeight.w600, color: AppColors.ink),
                         ),
                       ),
                       const SizedBox(height: 8),

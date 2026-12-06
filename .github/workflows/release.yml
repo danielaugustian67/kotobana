@@ -25,29 +25,20 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      # Google Sign-In needs a fixed signing key: the runner's debug key is new on every run, so its SHA-1 never
-      # matches the Android OAuth client. Secrets: ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD,
-      # ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD.
-      - name: Release keystore
+      # The runner's debug key is new on every run, so its SHA-1 never matches Google Cloud: sign with the fixed release key.
+      - name: Write release signing key
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
-          if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "::warning::No ANDROID_KEYSTORE_BASE64 secret: APKs get a throwaway debug key and Google Sign-In will fail."
-            exit 0
+          if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ]; then
+            echo "::error::Add the ANDROID_KEYSTORE_BASE64 and ANDROID_KEYSTORE_PASSWORD secrets (Google sign-in needs the release key)."
+            exit 1
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.jks
-          {
-            echo "storeFile=release.jks"
-            echo "storePassword=$STORE_PASSWORD"
-            echo "keyAlias=$KEY_ALIAS"
-            echo "keyPassword=$KEY_PASSWORD"
-          } > android/key.properties
+          printf 'storeFile=release.jks\nstorePassword=%s\nkeyAlias=upload\nkeyPassword=%s\n' "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > android/key.properties
       - run: flutter build apk --release --split-per-abi
-      # The SHA-1 to register on the Android OAuth client (package com.kotobana.kotobana) in Google Cloud.
+      # The SHA-1 that must be on the Android OAuth client (package com.kotobana.kotobana) in Google Cloud.
       - name: Signing certificate
         run: keytool -printcert -jarfile build/app/outputs/flutter-apk/app-arm64-v8a-release.apk | grep -E 'SHA1|SHA256'
       - run: |
