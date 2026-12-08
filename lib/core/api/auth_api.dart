@@ -89,16 +89,24 @@ class AuthApi {
     return user;
   }
 
-  /// Opens Google's account picker, then signs in to Supabase.
+  Future<void> _initGoogle() async {
+    final ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
+    try {
+      await (_googleInit ??= GoogleSignIn.instance.initialize(
+        clientId: kIsWeb ? googleWebClientId : (ios ? googleIosClientId : null),
+        serverClientId: kIsWeb ? null : googleWebClientId,
+      ));
+    } catch (e) {
+      // A failed init would otherwise be cached and rethrown on every tap.
+      _googleInit = null;
+      throw AuthException('invalid_google_token', 'initialize: $e');
+    }
+  }
+
+  /// Opens Google's account picker, then signs in to Supabase. Not on the web: see [googleWebSignIns].
   Future<AuthUser> signInWithGoogle() async {
     final g = GoogleSignIn.instance;
-    final ios = !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
-    _googleInit ??= g.initialize(
-      clientId: kIsWeb ? googleWebClientId : (ios ? googleIosClientId : null),
-      serverClientId: kIsWeb ? null : googleWebClientId,
-    );
-    await _googleInit;
-    // shortcut: web needs Google's rendered button (renderButton) instead of authenticate(); add it if the web build gets sign-in.
+    await _initGoogle();
     if (!g.supportsAuthenticate()) throw const AuthException('google_unsupported');
     final String? idToken;
     try {
@@ -111,9 +119,36 @@ class AuthApi {
         e.code == GoogleSignInExceptionCode.canceled ? 'google_canceled' : 'invalid_google_token',
         detail,
       );
+    } catch (e) {
+      // PlatformException etc. from the plugin: never let it escape silently.
+      throw AuthException('invalid_google_token', '$e');
     }
     if (idToken == null) throw const AuthException('invalid_google_token');
     return google(idToken);
+  }
+
+  /// Web: Google's SDK signs in only from its own rendered button (googleWebButton), never from a call. Listening
+  /// initializes it; each sign-in from the button then comes out as a Supabase user, each failure as an
+  /// [AuthException] error event (the stream stays open for the next try).
+  Stream<AuthUser> googleWebSignIns() async* {
+    await _initGoogle();
+    yield* GoogleSignIn.instance.authenticationEvents
+        .handleError(
+          (Object e) => switch (e) {
+            GoogleSignInException(:final code, :final description) => throw AuthException(
+              'invalid_google_token',
+              '${code.name}: ${description ?? '-'}',
+            ),
+            _ => throw e,
+          },
+          test: (e) => e is GoogleSignInException,
+        )
+        .asyncExpand((event) async* {
+          if (event is! GoogleSignInAuthenticationEventSignIn) return;
+          final idToken = event.user.authentication.idToken;
+          if (idToken == null) throw const AuthException('invalid_google_token');
+          yield await google(idToken);
+        });
   }
 
   /// Signs in with a Google ID token (from google_sign_in, issued for the web client ID).

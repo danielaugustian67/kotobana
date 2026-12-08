@@ -7,6 +7,8 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../core/study_day.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/pressable.dart';
+import '../notes/floating_note.dart';
+import '../notes/notes_screen.dart';
 import 'daily_stats.dart';
 import 'reminders.dart';
 import 'streak.dart';
@@ -251,6 +253,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
         const SizedBox(height: 26),
         const _Heading('Theme'),
         const _Card(child: _ThemePicker()),
+        if (FloatingNotes.notes.value case final notes?) ...[
+          const SizedBox(height: 26),
+          const _Heading('Notes'),
+          _Card(child: NoteSettings(notes: notes)),
+        ],
         const SizedBox(height: 26),
         _Heading('Today · ${days[today]?.xp ?? 0} / ${_goal.xp} XP'),
         _Card(

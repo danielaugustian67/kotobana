@@ -1,5 +1,7 @@
+import 'dart:async';
+
 import 'package:flutter/cupertino.dart' show CupertinoPageTransition, CupertinoPageTransitionsBuilder;
-import 'package:flutter/foundation.dart' show defaultTargetPlatform;
+import 'package:flutter/foundation.dart' show debugPrint, defaultTargetPlatform, kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -8,13 +10,17 @@ import 'core/audio/background_music.dart';
 import 'core/theme/app_colors.dart';
 import 'features/auth/email_login_screen.dart';
 import 'features/home/home_screen.dart';
+import 'features/notes/floating_note.dart';
+import 'features/notes/notes.dart';
+import 'features/splash/google_web_button.dart';
 import 'features/splash/splash_screen.dart';
 
 const _noOverlay = ButtonStyle(overlayColor: WidgetStatePropertyAll(Colors.transparent));
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await AppTheme.load(); // before the first frame, so the saved theme never flashes Sakura first
+  // Before the first frame, so the saved theme never flashes Sakura first.
+  await (AppTheme.load(), FloatingNotes.load()).wait;
   runApp(KotobanaApp(api: AuthApi()));
 }
 
@@ -47,7 +53,9 @@ class KotobanaApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: AppColors.petal),
         fontFamily: GoogleFonts.notoSansJp().fontFamily,
       ),
+      navigatorKey: FloatingNotes.navigatorKey,
       navigatorObservers: [routeObserver],
+      builder: FloatingNoteLayer.wrap,
       home: AuthGate(api: api),
     );
   }
@@ -84,10 +92,15 @@ class AuthGate extends StatefulWidget {
 class _AuthGateState extends State<AuthGate> {
   AuthUser? _user;
   var _restoring = true;
+  var _googleBusy = false;
   final _music = BackgroundMusic();
+
+  /// Web only: sign-ins from Google's rendered button.
+  StreamSubscription<AuthUser>? _webGoogle;
 
   @override
   void dispose() {
+    _webGoogle?.cancel();
     _music.dispose();
     super.dispose();
   }
@@ -95,38 +108,59 @@ class _AuthGateState extends State<AuthGate> {
   @override
   void initState() {
     super.initState();
+    if (kIsWeb) {
+      _webGoogle = widget.api.googleWebSignIns().listen(
+        (user) => mounted ? _setUser(user) : null,
+        onError: (Object e) => _toast(e is AuthException ? e.message : const AuthException('internal').message),
+      );
+    }
     widget.api.restore().then((u) {
       if (!mounted) return;
-      setState(() {
-        _user = u;
-        _restoring = false;
-      });
+      setState(() => _restoring = false);
+      _setUser(u);
     });
   }
 
   Future<void> _emailLogin() async {
     final user = await Navigator.of(context)
         .push<AuthUser>(MaterialPageRoute(builder: (_) => EmailLoginScreen(api: widget.api)));
-    if (user != null && mounted) setState(() => _user = user);
+    if (user != null && mounted) _setUser(user);
   }
 
   Future<void> _googleLogin() async {
+    // A second tap while the picker is up would start another request and interrupt the first.
+    if (_googleBusy) return;
+    _googleBusy = true;
     try {
       final user = await widget.api.signInWithGoogle();
-      if (mounted) setState(() => _user = user);
+      if (mounted) _setUser(user);
     } on AuthException catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context)
-        ..hideCurrentSnackBar()
-        ..showSnackBar(SnackBar(content: Text(e.message)));
+      _toast(e.message);
+    } catch (e, st) {
+      // Anything unexpected must still surface, or the tap looks like it did nothing.
+      debugPrint('Google login error: $e\n$st');
+      _toast(const AuthException('internal').message);
+    } finally {
+      _googleBusy = false;
     }
+  }
+
+  void _toast(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
   }
 
   Future<void> _logout() async {
     await widget.api.logout();
-    if (mounted) {
-      setState(() => _user = null);
-    }
+    if (mounted) _setUser(null);
+  }
+
+  /// Signs the app in or out, the floating note's account included.
+  void _setUser(AuthUser? user) {
+    setState(() => _user = user);
+    FloatingNotes.signIn(user == null ? null : Notes(api: widget.api, userId: user.id));
   }
 
   /// Splash zooms in and fades out while Home settles in; logout plays it backwards.
@@ -166,6 +200,6 @@ class _AuthGateState extends State<AuthGate> {
         userId: user.id,
       );
     }
-    return SplashScreen(onGoogle: _googleLogin, onEmail: _emailLogin);
+    return SplashScreen(onGoogle: _googleLogin, onEmail: _emailLogin, googleButton: kIsWeb ? googleWebButton : null);
   }
 }

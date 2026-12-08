@@ -71,6 +71,8 @@ void main() {
       expect(q.prompt, q.word!.word);
       expect(q.options.length, 4);
     }
+    // The forgotten list is practised whole.
+    expect(wordPractice(thirty, data, r, n: null).map((q) => q.word).toSet(), thirty.toSet());
     final kanji = data.kanji.where((k) => k.level == 5 && k.examples.isNotEmpty).take(12).toList();
     final kq = kanjiPractice(kanji, data, r);
     expect(kq.length, 10);

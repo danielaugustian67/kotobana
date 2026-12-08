@@ -338,7 +338,7 @@ List<String> goalProblems(
     if (g.title.trim().isEmpty || g.canDo.trim().isEmpty) bad('empty title or canDo');
     try {
       final lesson = goalSteps(g, words: words, kanji: kanji, points: points).first.lesson as VocabLesson;
-      // A bare word takes its first entry, which can be a meaningless variant row (ほう read より).
+      // A bare word takes its first entry; a row the data build left without a meaning must not reach a lesson.
       for (final w in lesson.words.where((w) => w.meaning.isEmpty)) {
         bad('${w.word} has no meaning');
       }

@@ -55,6 +55,25 @@ void main() {
     expect((google, email), (1, 1));
   });
 
+  testWidgets("On the web, Google's own button takes the Google row, as wide as the row", (tester) async {
+    double? width;
+    await tester.pumpWidget(
+      MaterialApp(
+        home: SplashScreen(
+          onEmail: () {},
+          googleButton: (w) {
+            width = w;
+            return const Text('Google button');
+          },
+        ),
+      ),
+    );
+    expect(find.text('Google button'), findsOneWidget);
+    expect(find.text('Continue with Google'), findsNothing);
+    expect(find.text('Continue with Email'), findsOneWidget);
+    expect(width, 340); // the buttons' max width on the 800 px test screen
+  });
+
   testWidgets('Home shows greeting, progress and lessons', (tester) async {
     await tester.pumpWidget(const MaterialApp(home: HomeScreen(name: 'Guest')));
 
@@ -145,11 +164,11 @@ void main() {
     final row = find.text('Vocabulary');
     await tester.ensureVisible(row);
     await tester.pumpAndSettle();
-    expect(find.text('0/699'), findsOneWidget);
+    expect(find.text('0/694'), findsOneWidget);
     await tester.tap(row);
     await tester.pumpAndSettle();
     expect(find.text('Coming soon'), findsNothing);
-    expect(find.text('0 / 8484 words learned'), findsOneWidget);
+    expect(find.text('0 / 8466 words learned'), findsOneWidget);
   });
 
   testWidgets('Grammar opens its lesson list and shows real N5 progress', (tester) async {

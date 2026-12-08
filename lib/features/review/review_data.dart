@@ -78,10 +78,14 @@ Learned learnedItems(
   );
 }
 
-List<T> _some<T>(Iterable<T> items, math.Random random, int n) => ([...items]..shuffle(random)).take(n).toList();
+/// Up to [n] of [items] in random order; all of them when [n] is null.
+List<T> _some<T>(Iterable<T> items, math.Random random, int? n) {
+  final all = [...items]..shuffle(random);
+  return n == null ? all : all.take(n).toList();
+}
 
-/// "What does this word mean?" for up to [n] of [words]; words with no meaning are left out.
-List<CheckQuestion> wordPractice(List<VocabWord> words, LevelData data, math.Random random, {int n = 10}) => [
+/// "What does this word mean?" for up to [n] of [words] (all with null); words with no meaning are left out.
+List<CheckQuestion> wordPractice(List<VocabWord> words, LevelData data, math.Random random, {int? n = 10}) => [
   for (final w in _some(words.where((w) => w.meaning.isNotEmpty), random, n))
     choiceQuestion(
       random,

@@ -83,15 +83,7 @@ void main() {
       }.difference(lower);
       final dropped = l != 5
           ? const <String>{}
-          : {
-              'キロ|キログラム',
-              'キログラム|キロ',
-              'キロ|キロメートル',
-              'キロメートル|キロ',
-              'じゃ|じゃあ',
-              'じゃあ|じゃ', //
-              'そうして|そして', 'そして|そうして',
-            };
+          : {'キロ|キログラム', 'キログラム|キロ', 'キロ|キロメートル', 'キロメートル|キロ', 'じゃ|じゃあ', 'そうして|そして', 'そして|そうして'};
       // A goal word without |reading stands for every reading of that word.
       final covered = {
         for (final u in units)
@@ -115,14 +107,16 @@ void main() {
   test('goalProblems catches a bare kanji, a reused word, a word without meaning, a wrong example reading and missing sentences', () {
     final bad = PathGoal.parse('''[
       {"id":"a","title":"A","canDo":"x","words":["名前"],"kanji":[{"kanji":"日","meaning":"day","words":[["一日","いちにち"],["日本","にほん"]]}],"grammar":["desu"],"sentences":[{"ja":"名前です。","romaji":"namae desu","en":"x"}]},
-      {"id":"b","title":"B","canDo":"x","words":["名前","ほう"],"kanji":[{"kanji":"本","meaning":"book","words":[["本","ほんX"],["日本","にほん"]]}],"grammar":["ka"],"sentences":[]}
+      {"id":"b","title":"B","canDo":"x","words":["名前","ほげ"],"kanji":[{"kanji":"本","meaning":"book","words":[["本","ほんX"],["日本","にほん"]]}],"grammar":["ka"],"sentences":[]}
     ]''', 5);
-    final problems = goalProblems(bad, words: words, kanji: kanji, points: points).join('\n');
+    // Every bundled word has a meaning now; ほげ stands in for a row the data build left without one.
+    final withBlank = [...words, const VocabWord('ほげ', 'ほげ', 5, '')];
+    final problems = goalProblems(bad, words: withBlank, kanji: kanji, points: points).join('\n');
     expect(problems, contains('kanji without furigana'));
     expect(problems, contains('b: 名前 is already in a'));
     expect(problems, contains('ほんX'));
     expect(problems, contains('10 sentences'));
-    expect(problems, contains('b: ほう has no meaning')); // its first entry is the ほう|より row
+    expect(problems, contains('b: ほげ has no meaning'));
   });
 
   test('every goal finds its words, kanji and patterns in the data', () {

@@ -293,6 +293,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final db = _db;
     final label = db != null
         ? 'Search words…'
+        : _dbError is UnsupportedError
+        ? 'Dictionary search is in the mobile app.'
         : _dbError != null
         ? "Couldn't open the dictionary."
         : 'Preparing dictionary…';
@@ -345,7 +347,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
       );
     }
     final count = _cards.values.where((c) => c.onList).length;
-    final quiz = wordPractice(forgottenWords(_cards, data), data, _random);
+    // Every word on the list, so a long list doesn't wait on the shuffle to bring a word round.
+    final quiz = wordPractice(forgottenWords(_cards, data), data, _random, n: null);
     return ListView(
       padding: padding,
       children: [

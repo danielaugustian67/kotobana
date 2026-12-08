@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
@@ -16,6 +17,7 @@ Future<DictionaryDb> openDictionary() => _dictionary ??= _open().catchError((Obj
 });
 
 Future<DictionaryDb> _open() async {
+  if (kIsWeb) throw UnsupportedError('The dictionary is not available on the web.');
   final support = await getApplicationSupportDirectory();
   final path = await DbInstaller(targetDir: Directory(p.join(support.path, 'db'))).ensureInstalled('dictionary.db');
   return DictionaryDb.open(path);

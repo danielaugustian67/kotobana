@@ -12,7 +12,7 @@ class VocabWord {
   final String reading;
   final int level;
 
-  /// English glosses from JMdict; '' for the few dataset words JMdict has no match for.
+  /// English glosses from JMdict (tool/vocab_fixes.py for rows the dataset conversion broke); never empty in the asset.
   final String meaning;
 
   static List<VocabWord> parse(String json) => [
