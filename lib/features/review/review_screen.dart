@@ -293,6 +293,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final db = _db;
     final label = db != null
         ? 'Search words…'
+        : _dbError is UnsupportedError
+        ? 'Dictionary search is in the mobile app.'
         : _dbError != null
         ? "Couldn't open the dictionary."
         : 'Preparing dictionary…';

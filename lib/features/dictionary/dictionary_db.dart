@@ -1,6 +1,7 @@
 import 'package:sqlite3/common.dart';
 
-import 'package:sqlite3/sqlite3.dart';
+// FFI SQLite can't compile for the web, so the web build gets a stub that throws.
+import 'sqlite_native.dart' if (dart.library.js_interop) 'sqlite_web.dart' as native;
 
 /// Read-only access to `dictionary.db` (PRD §9.A).
 ///
@@ -14,11 +15,11 @@ class DictionaryDb {
   /// Minimum SQLite version for the FTS5 trigram tokenizer.
   static const minSqlite = 3034000;
 
-  factory DictionaryDb.open(String path) => DictionaryDb.of(sqlite3.open(path, mode: OpenMode.readOnly));
+  factory DictionaryDb.open(String path) => DictionaryDb.of(native.openReadOnly(path));
 
   factory DictionaryDb.of(CommonDatabase db) {
-    if (sqlite3.version.versionNumber < minSqlite) {
-      throw StateError('SQLite ${sqlite3.version.versionNumber} is too old for FTS5 trigram (need ≥ 3.34)');
+    if (native.sqliteVersion() < minSqlite) {
+      throw StateError('SQLite ${native.sqliteVersion()} is too old for FTS5 trigram (need ≥ 3.34)');
     }
     // Fail fast if the file is not a pipeline-built dictionary or FTS5 is missing.
     db.select("SELECT rowid FROM words_fts_jp WHERE words_fts_jp MATCH '\"たべる\"' LIMIT 1");
