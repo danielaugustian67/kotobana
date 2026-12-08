@@ -38,6 +38,7 @@ dependencies:
   http: ^1.6.0
   flutter_secure_storage: ^11.2.0
   google_sign_in: ^7.2.0
+  google_sign_in_web: ^1.1.3 # renderButton: the web can only sign in through Google's own button
   uuid: ^4.6.0
   flutter_tts: ^4.2.5
   just_audio: ^0.10.6

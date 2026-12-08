@@ -112,4 +112,4 @@ jobs:
           body: |
             **Android:** most phones use `arm64-v8a`; older 32-bit phones `armeabi-v7a`.
             **iOS:** the IPA is unsigned. Install it with Sideloadly or SideStore using your Apple ID.
-            **Web:** unzip `kotobana-*-web.zip` onto any static host (Firebase Hosting, Netlify, Vercel, Nginx) at the site root. It needs a web server; opening `index.html` as a file won't work. Sign in with email; Google sign-in and dictionary search are in the mobile apps only.
+            **Web:** unzip `kotobana-*-web.zip` onto any static host (Firebase Hosting, Netlify, Vercel, Nginx) at the site root. It needs a web server; opening `index.html` as a file won't work. Google sign-in works once the site's origin is in the web OAuth client's Authorized JavaScript origins; dictionary search is in the mobile apps only.

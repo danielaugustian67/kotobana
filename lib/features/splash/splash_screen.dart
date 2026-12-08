@@ -9,10 +9,14 @@ import '../../core/widgets/pressable.dart';
 
 /// Splash page of the Sakura UI kit (designed at 390x844).
 class SplashScreen extends StatelessWidget {
-  const SplashScreen({super.key, this.onGoogle, this.onEmail});
+  const SplashScreen({super.key, this.onGoogle, this.onEmail, this.googleButton});
 
   final VoidCallback? onGoogle;
   final VoidCallback? onEmail;
+
+  /// Shown instead of our Google button when given (the web, where only Google's own button can sign in); gets the
+  /// button row's width.
+  final Widget Function(double width)? googleButton;
 
   @override
   Widget build(BuildContext context) {
@@ -82,12 +86,18 @@ class SplashScreen extends StatelessWidget {
                       constraints: const BoxConstraints(maxWidth: 340),
                       child: Column(
                         children: [
-                          _AuthButton(
-                            filled: true,
-                            icon: const CustomPaint(size: Size(20, 20), painter: _GoogleLogoPainter()),
-                            label: 'Continue with Google',
-                            onTap: onGoogle,
-                          ),
+                          if (googleButton case final button?)
+                            SizedBox(
+                              height: 54,
+                              child: LayoutBuilder(builder: (context, box) => Center(child: button(box.maxWidth))),
+                            )
+                          else
+                            _AuthButton(
+                              filled: true,
+                              icon: const CustomPaint(size: Size(20, 20), painter: _GoogleLogoPainter()),
+                              label: 'Continue with Google',
+                              onTap: onGoogle,
+                            ),
                           const SizedBox(height: 12),
                           _AuthButton(
                             filled: false,

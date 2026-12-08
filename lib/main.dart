@@ -1,5 +1,7 @@
+import 'dart:async';
+
 import 'package:flutter/cupertino.dart' show CupertinoPageTransition, CupertinoPageTransitionsBuilder;
-import 'package:flutter/foundation.dart' show debugPrint, defaultTargetPlatform;
+import 'package:flutter/foundation.dart' show debugPrint, defaultTargetPlatform, kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -10,6 +12,7 @@ import 'features/auth/email_login_screen.dart';
 import 'features/home/home_screen.dart';
 import 'features/notes/floating_note.dart';
 import 'features/notes/notes.dart';
+import 'features/splash/google_web_button.dart';
 import 'features/splash/splash_screen.dart';
 
 const _noOverlay = ButtonStyle(overlayColor: WidgetStatePropertyAll(Colors.transparent));
@@ -92,8 +95,12 @@ class _AuthGateState extends State<AuthGate> {
   var _googleBusy = false;
   final _music = BackgroundMusic();
 
+  /// Web only: sign-ins from Google's rendered button.
+  StreamSubscription<AuthUser>? _webGoogle;
+
   @override
   void dispose() {
+    _webGoogle?.cancel();
     _music.dispose();
     super.dispose();
   }
@@ -101,6 +108,12 @@ class _AuthGateState extends State<AuthGate> {
   @override
   void initState() {
     super.initState();
+    if (kIsWeb) {
+      _webGoogle = widget.api.googleWebSignIns().listen(
+        (user) => mounted ? _setUser(user) : null,
+        onError: (Object e) => _toast(e is AuthException ? e.message : const AuthException('internal').message),
+      );
+    }
     widget.api.restore().then((u) {
       if (!mounted) return;
       setState(() => _restoring = false);
@@ -187,6 +200,6 @@ class _AuthGateState extends State<AuthGate> {
         userId: user.id,
       );
     }
-    return SplashScreen(onGoogle: _googleLogin, onEmail: _emailLogin);
+    return SplashScreen(onGoogle: _googleLogin, onEmail: _emailLogin, googleButton: kIsWeb ? googleWebButton : null);
   }
 }
