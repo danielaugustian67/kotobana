@@ -14,6 +14,8 @@ import pathlib
 import urllib.request
 from xml.etree.ElementTree import iterparse
 
+from vocab_fixes import BROKEN, fixed  # tool/ is on sys.path when this script runs, even with -I
+
 root = pathlib.Path(__file__).resolve().parent.parent
 jmdict = root / 'dataset/JMdict_e.gz'
 if not jmdict.exists():
@@ -126,13 +128,16 @@ FIXES = {
 
 
 def row(w, r, lvl):
+    if (broken := fixed(w, r, lvl)) is not False:
+        return broken  # a row the CSV conversion broke: repaired, or None to drop
     if (w, r, lvl) in FIXES:
         return [FIXES[w, r, lvl][0], r, lvl, FIXES[w, r, lvl][1]]
     return [w, r, lvl, meaning(w, r)]
 
 
-rows = [row(w, r, lvl) for lvl in (5, 4, 3, 2, 1) for w, r, l in vocab if l == lvl]
-assert len(rows) == len(vocab) and rows[0][2] == 5, 'every word once, N5 first'
+rows = [x for lvl in (5, 4, 3, 2, 1) for w, r, l in vocab if l == lvl if (x := row(w, r, lvl)) is not None]
+dropped = sum(1 for f in BROKEN.values() if f is None)
+assert len(rows) == len(vocab) - dropped and rows[0][2] == 5, 'every word once, N5 first'
 out = root / 'assets/data/vocab.json'
 out.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'{len(rows)} words, {sum(1 for r in rows if not r[3])} without meaning -> {out}')

@@ -145,11 +145,11 @@ void main() {
     final row = find.text('Vocabulary');
     await tester.ensureVisible(row);
     await tester.pumpAndSettle();
-    expect(find.text('0/699'), findsOneWidget);
+    expect(find.text('0/694'), findsOneWidget);
     await tester.tap(row);
     await tester.pumpAndSettle();
     expect(find.text('Coming soon'), findsNothing);
-    expect(find.text('0 / 8484 words learned'), findsOneWidget);
+    expect(find.text('0 / 8466 words learned'), findsOneWidget);
   });
 
   testWidgets('Grammar opens its lesson list and shows real N5 progress', (tester) async {

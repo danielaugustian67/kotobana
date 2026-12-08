@@ -57,11 +57,23 @@ void main() {
     }
   });
 
-  test('the bundled asset has 699 N5 words in 70 lessons', () async {
+  test('the bundled asset has 694 N5 words in 70 lessons', () async {
     final lessons = buildVocabLessons(await VocabWord.load());
     expect(lessons.where((l) => l.level == 5).length, 70);
-    expect(lessons.where((l) => l.level == 5).fold(0, (n, l) => n + l.words.length), 699);
+    expect(lessons.where((l) => l.level == 5).fold(0, (n, l) => n + l.words.length), 694);
     expect(lessons.first.words.first.meaning, contains('to meet'));
+  });
+
+  test('every word has a meaning, and none is a swapped pair or a part-of-speech note', () async {
+    final words = await VocabWord.load();
+    expect(words.where((w) => w.meaning.isEmpty).map((w) => '${w.word}/${w.reading}'), isEmpty);
+    expect(words.where((w) => w.reading.startsWith('（')).map((w) => w.word), isEmpty);
+    final n5 = {
+      for (final w in words)
+        if (w.level == 5) '${w.word}|${w.reading}',
+    };
+    expect(n5, containsAll(['いい|いい', 'よい|よい', 'じゃあ|じゃあ', 'より|より', 'ほう|ほう']));
+    expect(n5, isNot(anyOf(contains('いい|よい'), contains('よい|いい'))));
   });
 
   test("kana words get their own meaning, not a homophone's", () async {

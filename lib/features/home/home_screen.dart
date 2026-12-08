@@ -633,7 +633,7 @@ const List<_Skill> _skills = [
     body: 'Everyday words, step by step',
     level: 'N5',
     done: 0,
-    total: 699,
+    total: 694,
   ),
   (
     icon: CupertinoIcons.pencil,
