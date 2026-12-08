@@ -345,7 +345,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
       );
     }
     final count = _cards.values.where((c) => c.onList).length;
-    final quiz = wordPractice(forgottenWords(_cards, data), data, _random);
+    // Every word on the list, so a long list doesn't wait on the shuffle to bring a word round.
+    final quiz = wordPractice(forgottenWords(_cards, data), data, _random, n: null);
     return ListView(
       padding: padding,
       children: [
