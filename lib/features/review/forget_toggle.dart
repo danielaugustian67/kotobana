@@ -42,58 +42,46 @@ class _ForgetToggleState extends State<ForgetToggle> {
   );
 }
 
-/// A result page's words, each with its 🔖.
-class ForgetList extends StatelessWidget {
-  const ForgetList({super.key, required this.words, required this.forgotten});
-  final List<VocabWord> words;
-  final ForgottenWords forgotten;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 22),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+/// A result page's words, each with its 🔖: rows for a ListView, which builds only the ones on screen (each 🔖 reads
+/// the stored list, and a long practice has hundreds).
+List<Widget> forgetRows(List<VocabWord> words, ForgottenWords forgotten) => [
+  Padding(
+    padding: const EdgeInsets.fromLTRB(22, 0, 22, 8),
+    child: Text(
+      'Mark the words you still forget',
+      style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
+    ),
+  ),
+  for (final w in words)
+    Container(
+      margin: const EdgeInsets.fromLTRB(22, 0, 22, 8),
+      padding: const EdgeInsets.fromLTRB(14, 8, 4, 8),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.8),
+        borderRadius: const BorderRadius.all(Radius.circular(16)),
+      ),
+      child: Row(
         children: [
-          Text(
-            'Mark the words you still forget',
-            style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.ink),
-          ),
-          const SizedBox(height: 8),
-          for (final w in words)
-            Container(
-              margin: const EdgeInsets.only(bottom: 8),
-              padding: const EdgeInsets.fromLTRB(14, 8, 4, 8),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.8),
-                borderRadius: const BorderRadius.all(Radius.circular(16)),
-              ),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          w.word,
-                          locale: const Locale('ja'),
-                          style: GoogleFonts.notoSerifJp(fontSize: 20, color: AppColors.ink),
-                        ),
-                        Text(
-                          [if (w.reading != w.word) w.reading, w.meaning].where((s) => s.isNotEmpty).join(' · '),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(fontSize: 14, color: AppColors.muted),
-                        ),
-                      ],
-                    ),
-                  ),
-                  ForgetToggle(word: w, forgotten: forgotten),
-                ],
-              ),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  w.word,
+                  locale: const Locale('ja'),
+                  style: GoogleFonts.notoSerifJp(fontSize: 20, color: AppColors.ink),
+                ),
+                Text(
+                  [if (w.reading != w.word) w.reading, w.meaning].where((s) => s.isNotEmpty).join(' · '),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(fontSize: 14, color: AppColors.muted),
+                ),
+              ],
             ),
+          ),
+          ForgetToggle(word: w, forgotten: forgotten),
         ],
       ),
-    );
-  }
-}
+    ),
+];

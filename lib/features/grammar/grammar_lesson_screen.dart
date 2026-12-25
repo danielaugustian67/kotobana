@@ -8,6 +8,7 @@ import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../learn/learn_screen.dart' show levelColor;
+import '../notes/notes_view.dart';
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 import 'furigana.dart';
 import 'grammar_data.dart';
@@ -114,6 +115,7 @@ class _GrammarLessonScreenState extends State<GrammarLessonScreen> {
       },
       child: Scaffold(
         backgroundColor: AppColors.mistTop,
+        floatingActionButton: const NotesButton(),
         appBar: AppBar(
           backgroundColor: AppColors.mistTop,
           surfaceTintColor: Colors.transparent,
@@ -323,7 +325,7 @@ class _PointCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Container(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 22),
@@ -421,7 +423,7 @@ class _QuestionView extends StatelessWidget {
   Widget build(BuildContext context) {
     final q = question;
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Text(switch (q.kind) {
           GrammarQuizKind.blank => 'Fill in the blank',

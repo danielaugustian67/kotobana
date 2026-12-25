@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/cupertino.dart' show CupertinoIcons;
 import 'package:flutter/material.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../../core/theme/app_colors.dart';
@@ -19,7 +20,6 @@ import '../learn/goal_check.dart';
 import '../profile/daily_stats.dart';
 import '../learn/goal_screen.dart' show LevelData, doneIn;
 import '../learn/learn_screen.dart' show loadLevelData;
-import '../listening/listening_data.dart';
 import '../listening/listening_lesson_screen.dart';
 import '../speaking/speaking_lesson_screen.dart';
 import '../vocab/vocab_progress.dart';
@@ -114,34 +114,92 @@ class _ReviewScreenState extends State<ReviewScreen> {
     }
   }
 
-  Future<void> _practise(List<CheckQuestion> questions) async {
-    final score = await Navigator.of(context).push<double>(
-      MaterialPageRoute(
-        builder: (_) => GoalCheckScreen(
-          color: AppColors.rose,
-          questions: questions,
-          forgotten: widget.forgotten,
-          review: true,
-          passTitle: 'Practice done',
+  static const _sizeKey = 'practice_size'; // the last size picked; 0: all
+
+  /// Asks how many of the [count] [unit] to practise; null when dismissed. With one choice only, it isn't asked.
+  Future<int?> _askSize(String name, int count, String unit) async {
+    final sizes = [
+      for (final n in const [10, 20, 50])
+        if (n < count) n,
+      0,
+    ];
+    if (sizes.length == 1) return count;
+    const store = FlutterSecureStorage();
+    // A storage failure only loses the highlight.
+    final last = int.tryParse(await store.read(key: _sizeKey).catchError((_) => null) ?? '') ?? 10;
+    if (!mounted) return null;
+    final size = await showModalBottomSheet<int>(
+      context: context,
+      showDragHandle: true,
+      builder: (context) => SafeArea(
+        child: Container(
+          width: double.infinity,
+          padding: const EdgeInsets.fromLTRB(22, 0, 22, 20),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('$name · $count $unit', style: TextStyle(fontSize: 14, color: AppColors.muted)),
+              const SizedBox(height: 2),
+              const _Heading('How many questions?'),
+              Wrap(
+                spacing: 10,
+                runSpacing: 10,
+                children: [
+                  for (final n in sizes)
+                    ChoiceChip(
+                      label: Text(n == 0 ? 'All' : '$n'),
+                      selected: n == (sizes.contains(last) ? last : 0),
+                      showCheckmark: false,
+                      labelStyle: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.roseDeep),
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+                      backgroundColor: Colors.white,
+                      selectedColor: AppColors.rose.withValues(alpha: 0.25),
+                      side: BorderSide.none,
+                      shape: const StadiumBorder(),
+                      onSelected: (_) => Navigator.of(context).pop(n),
+                    ),
+                ],
+              ),
+            ],
+          ),
         ),
       ),
     );
-    if (score != null) {
-      await widget.stats?.review(answered: questions.length, correct: (score * questions.length).round());
-    }
+    if (size == null) return null;
+    store.write(key: _sizeKey, value: '$size').ignore();
+    return size == 0 ? count : size;
+  }
+
+  /// Runs a practice of as many as the user picks; what was answered counts, also when it is closed early.
+  Future<void> _practise(
+    String name,
+    int count,
+    String unit,
+    Widget Function(int n, void Function(int answered, int correct) onProgress) screen,
+  ) async {
+    final n = await _askSize(name, count, unit);
+    if (n == null || !mounted) return;
+    var answered = 0, correct = 0;
+    final page = screen(n, (a, c) => (answered, correct) = (a, c));
+    await Navigator.of(context).push<double>(MaterialPageRoute(builder: (_) => page));
+    if (answered > 0) await widget.stats?.review(answered: answered, correct: correct);
     await _load();
   }
 
-  /// A listening or speaking lesson of learned sentences; its score counts like a quiz's.
-  Future<void> _practiseSentences(Widget Function(ListeningLesson lesson) screen) async {
-    final lesson = sentencePractice(_learned!.sentences, _random);
-    final score = await Navigator.of(context).push<double>(MaterialPageRoute(builder: (_) => screen(lesson)));
-    if (score != null) {
-      final n = lesson.sentences.length;
-      await widget.stats?.review(answered: n, correct: (score * n).round());
-    }
-    await _load();
-  }
+  Future<void> _quiz(String name, int count, String unit, List<CheckQuestion> Function(int n) questions) => _practise(
+    name,
+    count,
+    unit,
+    (n, onProgress) => GoalCheckScreen(
+      color: AppColors.rose,
+      questions: questions(n),
+      forgotten: widget.forgotten,
+      review: true,
+      passTitle: 'Practice done',
+      onProgress: onProgress,
+    ),
+  );
 
   Future<void> _seeList() async {
     await Navigator.of(context)
@@ -345,14 +403,25 @@ class _ReviewScreenState extends State<ReviewScreen> {
       );
     }
     final count = _cards.values.where((c) => c.onList).length;
-    final quiz = wordPractice(forgottenWords(_cards, data), data, _random);
+    final forgotten = forgottenWords(_cards, data).where((w) => w.meaning.isNotEmpty).toList();
     return ListView(
       padding: padding,
       children: [
         title,
         _searchBox(data),
         const SizedBox(height: 16),
-        _ForgottenCard(count: count, onPractice: quiz.isEmpty ? null : () => _practise(quiz), onSeeList: _seeList),
+        _ForgottenCard(
+          count: count,
+          onPractice: forgotten.isEmpty
+              ? null
+              : () => _quiz(
+                  'Forgotten words',
+                  forgotten.length,
+                  'words',
+                  (n) => wordPractice(forgotten, data, _random, n: n),
+                ),
+          onSeeList: _seeList,
+        ),
         const SizedBox(height: 26),
         Text(
           'Free practice',
@@ -369,7 +438,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 count: learned.words.length,
                 unit: 'words',
                 color: AppColors.rose,
-                onTap: () => _practise(wordPractice(learned.words, data, _random)),
+                onTap: () => _quiz(
+                  'Vocabulary',
+                  learned.words.length,
+                  'words',
+                  (n) => wordPractice(learned.words, data, _random, n: n),
+                ),
               ),
               const SizedBox(width: 10),
               _SkillTile(
@@ -378,7 +452,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 count: learned.kanji.length,
                 unit: 'kanji',
                 color: const Color(0xFF7E62A6),
-                onTap: () => _practise(kanjiPractice(learned.kanji, data, _random)),
+                onTap: () => _quiz(
+                  'Kanji',
+                  learned.kanji.length,
+                  'kanji',
+                  (n) => kanjiPractice(learned.kanji, data, _random, n: n),
+                ),
               ),
               const SizedBox(width: 10),
               _SkillTile(
@@ -387,7 +466,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 count: learned.points.length,
                 unit: 'patterns',
                 color: const Color(0xFF3F9A62),
-                onTap: () => _practise(grammarPractice(learned.points, data, _random)),
+                onTap: () => _quiz(
+                  'Grammar',
+                  learned.points.length,
+                  'patterns',
+                  (n) => grammarPractice(learned.points, data, _random, n: n),
+                ),
               ),
             ],
           ),
@@ -403,10 +487,14 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 count: learned.sentences.length,
                 unit: 'sentences',
                 color: const Color(0xFF4F84C4),
-                onTap: () => _practiseSentences(
-                  (lesson) => ListeningLessonScreen(
-                    lesson: lesson,
+                onTap: () => _practise(
+                  'Listening',
+                  learned.sentences.length,
+                  'sentences',
+                  (n, onProgress) => ListeningLessonScreen(
+                    lesson: sentencePractice(learned.sentences, _random, n: n),
                     levelSentences: [for (final g in data.goals) ...g.sentences],
+                    onProgress: onProgress,
                   ),
                 ),
               ),
@@ -417,7 +505,15 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 count: learned.sentences.length,
                 unit: 'sentences',
                 color: const Color(0xFFD9692F),
-                onTap: () => _practiseSentences((lesson) => SpeakingLessonScreen(lesson: lesson)),
+                onTap: () => _practise(
+                  'Speaking',
+                  learned.sentences.length,
+                  'sentences',
+                  (n, onProgress) => SpeakingLessonScreen(
+                    lesson: sentencePractice(learned.sentences, _random, n: n),
+                    onProgress: onProgress,
+                  ),
+                ),
               ),
             ],
           ),

@@ -3,7 +3,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/services.dart' show ByteData, rootBundle;
 
-import '../grammar/grammar_data.dart' show GrammarExample, plainOf;
+import '../grammar/furigana.dart' show inlineReadings;
+import '../grammar/grammar_data.dart' show GrammarExample;
 import '../vocab/vocab_progress.dart' show LessonResult;
 
 class ReadingQuestion {
@@ -21,7 +22,7 @@ class ReadingQuestion {
 /// Points at the sentence that holds [q]'s answer. Japanese only: its romaji can spell a name that is the answer.
 String readingHint(ReadingPassage p, ReadingQuestion q) {
   final s = p.sentences[q.from];
-  return 'The answer is in this sentence: ${plainOf(s.ja).replaceAll(' ', '')}';
+  return 'The answer is in this sentence: ${inlineReadings(s.ja).replaceAll(' ', '')}';
 }
 
 /// A short text from `assets/data/reading_n<level>.json`: a title and sentences in `{kanji|kana}` markup with

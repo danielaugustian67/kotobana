@@ -41,6 +41,10 @@ void main() {
     }
   }
 
+  /// Whether [text] has kanji without a reading in （ ） after it.
+  bool bareKanji(String text) =>
+      RegExp(r'[一-鿿㐀-䶿々]').hasMatch(text.replaceAll(RegExp(r'(?<=in: |, )[^（,]+（[^）]*）|[一-鿿㐀-䶿々]+（[^）]*）'), ''));
+
   test('vocab hints point the way for every word and question kind', () {
     for (final w in allWords.where((w) => w.meaning.isNotEmpty)) {
       for (final kind in QuizKind.values) {
@@ -116,6 +120,15 @@ void main() {
         ];
         for (final q in questions) {
           expectSafe(q.hint ?? '', q.options[q.answer], '${q.ask} ${q.prompt}');
+          if (q.ask != 'How is this read?') {
+            final bare = [
+              if (bareKanji(q.prompt) && !(q.reading != null && q.readingIsHelp)) q.prompt,
+              for (final o in q.options)
+                if (bareKanji(o) && q.readings[o] == null) o,
+              if (bareKanji(q.hint ?? '')) q.hint,
+            ];
+            expect(bare, isEmpty, reason: 'kanji with no hiragana: ${g.id} ${q.ask}');
+          }
         }
         if (g.id == 'goal-n5-intro') {
           final nihon = questions.firstWhere((q) => q.prompt == '日本');

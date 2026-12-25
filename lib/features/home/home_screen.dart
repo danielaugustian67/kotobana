@@ -20,6 +20,8 @@ import '../grammar/grammar_data.dart';
 import '../grammar/grammar_screen.dart';
 import '../listening/listening_data.dart';
 import '../listening/listening_screen.dart';
+import '../notes/notes.dart';
+import '../notes/notes_view.dart';
 import '../reading/reading_data.dart';
 import '../reading/reading_screen.dart';
 import '../kanji/kanji_screen.dart';
@@ -92,6 +94,7 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
   final _reminders = Reminders();
   late final _collection = Collection(api: widget.api, userId: widget.userId);
   late final _history = SearchHistory(userId: widget.userId);
+  late final _notes = Notes(api: widget.api, userId: widget.userId);
   var _speakingDone = 0;
 
   /// The Learning Path, for the Continue card. Same storage as the Learn tab's.
@@ -113,6 +116,8 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
   @override
   void initState() {
     super.initState();
+    Notes.current = _notes;
+    _notes.sync().ignore();
     _loadCounts();
     _lifecycle = AppLifecycleListener(
       onStateChange: (state) {
@@ -193,6 +198,7 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
     _lifecycle.dispose();
     _gainSub.cancel();
     widget.music?.setWanted(false);
+    if (Notes.current == _notes) Notes.current = null;
     super.dispose();
   }
 
@@ -421,7 +427,7 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
                 onSeeAll: () => setState(() => _tab = 1),
                 weekDone: _weekDone,
                 today: _today,
-                onToday: () => setState(() => _tab = 3),
+                onToday: () => setState(() => _tab = 4),
                 onBell: _openSettings,
               ),
               1 => LearnScreen(loadData: widget.loadPathData, progress: _pathProgress, forgotten: _forgotten),
@@ -435,6 +441,10 @@ class _HomeScreenState extends State<HomeScreen> with RouteAware {
                 grammarProgress: _grammarProgress,
                 written: _writtenKanji,
                 loadData: widget.loadPathData,
+              ),
+              3 => NotesList(
+                notes: _notes,
+                padding: EdgeInsets.fromLTRB(22, 14, 22, 32 + MediaQuery.paddingOf(context).bottom),
               ),
               _ => ProfileScreen(name: widget.name, stats: _daily, onLogout: widget.onLogout),
             },
@@ -1270,7 +1280,7 @@ class _BottomNav extends StatelessWidget {
   final int index;
   final ValueChanged<int> onSelect;
 
-  static const _items = ['Home', 'Learn', 'Review', 'Profile'];
+  static const _items = ['Home', 'Learn', 'Review', 'Notes', 'Profile'];
 
   @override
   Widget build(BuildContext context) {
@@ -1314,6 +1324,7 @@ class _NavItem extends StatelessWidget {
       0 => Icon(CupertinoIcons.house_fill, size: selected ? 15 : 22, color: color),
       1 => Icon(CupertinoIcons.book, size: 22, color: color),
       2 => CustomPaint(size: const Size(22, 22), painter: _ReviewIconPainter(color)),
+      3 => Icon(CupertinoIcons.square_pencil, size: 22, color: color),
       _ => Icon(CupertinoIcons.person, size: 22, color: color),
     };
     return Semantics(

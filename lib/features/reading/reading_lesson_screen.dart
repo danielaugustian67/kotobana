@@ -10,6 +10,7 @@ import '../grammar/furigana.dart';
 import '../grammar/grammar_data.dart' show kanaOf;
 import '../grammar/grammar_lesson_screen.dart' show AnswerTile;
 import '../learn/learn_screen.dart' show levelColor;
+import '../notes/notes_view.dart';
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 import 'reading_data.dart';
 
@@ -60,6 +61,7 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
     };
     return Scaffold(
       backgroundColor: AppColors.mistTop,
+      floatingActionButton: const NotesButton(),
       appBar: AppBar(
         leading: IconButton(
           tooltip: 'Close lesson',
@@ -88,7 +90,7 @@ class _ReadingLessonScreenState extends State<ReadingLessonScreen> {
           children: [
             Expanded(
               child: ListView(
-                padding: const EdgeInsets.fromLTRB(22, 4, 22, 12),
+                padding: const EdgeInsets.fromLTRB(22, 4, 22, NotesButton.space),
                 children: [
                   // Wrap, not Row: a long title pushes the switch onto its own line on narrow phones.
                   Wrap(

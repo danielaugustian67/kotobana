@@ -6,6 +6,7 @@ import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../grammar/grammar_lesson_screen.dart' show AnswerTile, LessonComplete;
+import '../notes/notes_view.dart';
 import '../review/forget_toggle.dart';
 import '../review/forgotten_words.dart';
 import '../vocab/romaji.dart';
@@ -16,7 +17,7 @@ import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 const checkPass = 0.7;
 
 /// One multiple-choice question. [prompt] is shown big; with [speak] the prompt is heard instead (kana for TTS).
-/// [reading] (kana) is shown under the prompt and heard once answered, never before: it may be the answer.
+/// [reading] (kana) is shown under the prompt, but only once answered when it is the answer; it is heard once answered.
 class CheckQuestion {
   const CheckQuestion(
     this.ask,
@@ -27,6 +28,7 @@ class CheckQuestion {
     this.reading,
     this.hint,
     this.word,
+    this.readings = const {},
   });
   final String ask;
   final String prompt;
@@ -34,6 +36,12 @@ class CheckQuestion {
   final int answer;
   final String? speak;
   final String? reading;
+
+  /// Kana for the [options] that are kanji.
+  final Map<String, String> readings;
+
+  /// Whether [reading] may show before the answer: not when it is asked, nor when the prompt is that kana already.
+  bool get readingIsHelp => reading != prompt && reading != options[answer];
 
   /// Help toward the answer that never gives it, behind a Hint button.
   final String? hint;
@@ -55,6 +63,7 @@ class GoalCheckScreen extends StatefulWidget {
     this.passTitle = 'Goal reached',
     this.forgotten,
     this.review = false,
+    this.onProgress,
   });
   final List<CheckQuestion> questions;
   final Color color;
@@ -68,6 +77,9 @@ class GoalCheckScreen extends StatefulWidget {
 
   /// Review practice: a right answer counts toward taking its word off the forgotten list.
   final bool review;
+
+  /// Called after each answer with the totals so far, so a session closed early still counts.
+  final void Function(int answered, int correct)? onProgress;
 
   @override
   State<GoalCheckScreen> createState() => _GoalCheckScreenState();
@@ -107,6 +119,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
       _picks[_step] = i;
       if (right) _correct++;
     });
+    widget.onProgress?.call(_picks.length, _correct);
     if ((widget.forgotten, q.word) case (final forgotten?, final word?)) {
       if (!right) {
         forgotten.mark(word);
@@ -145,6 +158,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
       },
       child: Scaffold(
         backgroundColor: AppColors.mistTop,
+        floatingActionButton: const NotesButton(),
         appBar: AppBar(
           backgroundColor: AppColors.mistTop,
           surfaceTintColor: Colors.transparent,
@@ -209,11 +223,8 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
     final forgotten = widget.forgotten;
     if (forgotten == null || _words.isEmpty) return score;
     return ListView(
-      padding: const EdgeInsets.only(bottom: 12),
-      children: [
-        score,
-        ForgetList(words: _words, forgotten: forgotten),
-      ],
+      padding: const EdgeInsets.only(bottom: NotesButton.space),
+      children: [score, ...forgetRows(_words, forgotten)],
     );
   }
 
@@ -221,7 +232,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
     final answered = _picked != null;
     return ListView(
       key: ValueKey(_step),
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Text(
           '${_step + 1} / ${_quiz.length} · ${q.ask}',
@@ -247,7 +258,7 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
                   style: TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: AppColors.ink),
                 ),
         ),
-        if (q.reading case final reading? when answered) ...[
+        if (q.reading case final reading? when answered || q.readingIsHelp) ...[
           const SizedBox(height: 6),
           Text(
             reading,
@@ -281,7 +292,13 @@ class _GoalCheckScreenState extends State<GoalCheckScreen> {
                   option,
                   style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.ink),
                 ),
-                if (_kanaOnly.hasMatch(option))
+                if (q.readings[option] case final kana?)
+                  Text(
+                    '$kana (${toRomaji(kana)})',
+                    locale: const Locale('ja'),
+                    style: TextStyle(fontSize: 14, color: AppColors.muted),
+                  )
+                else if (_kanaOnly.hasMatch(option))
                   Text(toRomaji(option), style: TextStyle(fontSize: 13, color: AppColors.muted, letterSpacing: 0.3)),
               ],
             ),

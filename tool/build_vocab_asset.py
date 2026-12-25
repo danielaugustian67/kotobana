@@ -122,6 +122,12 @@ FIXES = {
     ('因る', 'よる', 2): ('因る', 'to be due to; to be caused by'),
     ('素', 'もと', 3): ('素', '(raw) material; ingredient; base'),
     ('留める', 'とめる', 3): ('留める', 'to fix (in place); to fasten; to pin'),
+    # Kana-only rows whose homophone wins: 姉妹 "sisters", 貪 "coveting", 死因と "cause of death".
+    ('しまい', 'しまい', 3): ('しまい', 'end; close; finish'),
+    ('とん', 'とん', 3): ('とん', 'ton (1,000 kg)'),
+    ('しいんと', 'しいんと', 2): ('しいんと', 'silent; (deathly) quiet'),
+    ('ミリ', 'ミリ', 2): ('ミリ', 'millimetre; milli-'),
+    ('よろしく', 'よろしく', 3): ('よろしく', 'best regards; please treat me well'),
 }
 
 

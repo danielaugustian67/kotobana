@@ -137,7 +137,7 @@ const _glyphs = {
 
 String _detail(GoalStep s) => switch (s.lesson) {
   final VocabLesson l => '${l.words.length} words',
-  final List<KanjiEntry> k => k.map((e) => e.kanji).join(' '),
+  final List<KanjiEntry> k => k.map((e) => [e.kanji, for (final r in e.readings.take(1)) '（$r）'].join()).join(' '),
   final GrammarLesson l => l.points.map((p) => inlineReadings(p.pattern)).join(' · '),
   final ListeningLesson l => '${l.sentences.length} sentences',
   _ => '10 questions · pass at ${(checkPass * 100).round()}%',

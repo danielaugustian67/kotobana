@@ -212,7 +212,10 @@ void main() {
     final nihon = quiz.firstWhere((q) => q.prompt == '日本');
     expect(nihon.options[nihon.answer], 'にほん');
     expect(nihon.reading, 'にほん', reason: 'revealed once answered');
-    expect(hi.reading, isNull);
+    expect(hi.reading, 'にち・ひ', reason: 'a kanji is never shown without hiragana');
+    expect(hi.readingIsHelp, isTrue);
+    expect(nihon.readingIsHelp, isFalse);
+    expect(sunDay.readings['日'], 'にち・ひ');
   });
 
   test('kanji quiz meaning options come from every goal, so one kanji still gets 4', () {

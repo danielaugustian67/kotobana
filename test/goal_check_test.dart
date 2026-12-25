@@ -41,6 +41,36 @@ void main() {
     expect(spoken, ['にほん'], reason: 'no reading to reveal for a meaning question');
   });
 
+  testWidgets('hiragana shows from the start unless it is the answer; kanji options carry theirs', (tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: GoalCheckScreen(
+          color: Colors.pink,
+          speak: (kana, {slow = false}) async {},
+          questions: const [
+            CheckQuestion('What does this word mean?', '学生', ['student', 'teacher'], 0, reading: 'がくせい'),
+            CheckQuestion('Which kanji means this?', 'sun; day', ['日', '本'], 0, readings: {'日': 'にち・ひ', '本': 'ほん・もと'}),
+            CheckQuestion('What does this word mean?', 'ペン', ['pen', 'book'], 0, reading: 'ペン'),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('がくせい'), findsOneWidget);
+    expect(find.text('gakusei'), findsOneWidget);
+    await tester.tap(find.text('student'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    expect(find.text('にち・ひ (nichi・hi)'), findsOneWidget);
+    expect(find.text('ほん・もと (hon・moto)'), findsOneWidget);
+    await tester.tap(find.text('日'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    expect(find.text('ペン'), findsOneWidget, reason: 'a kana word is its own reading');
+  });
+
   testWidgets('a question\'s hint stays folded until Hint is tapped, and folds again on the next one', (tester) async {
     await tester.pumpWidget(
       MaterialApp(

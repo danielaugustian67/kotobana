@@ -10,6 +10,7 @@ import '../../core/widgets/hint_button.dart';
 import '../../core/widgets/lesson_back_button.dart';
 import '../../core/widgets/pressable.dart';
 import '../learn/learn_screen.dart' show levelColor;
+import '../notes/notes_view.dart';
 import '../review/forget_toggle.dart';
 import '../review/forgotten_words.dart';
 import 'romaji.dart';
@@ -132,6 +133,7 @@ class _VocabLessonScreenState extends State<VocabLessonScreen> {
       },
       child: Scaffold(
         backgroundColor: AppColors.mistTop,
+        floatingActionButton: const NotesButton(),
         appBar: AppBar(
           backgroundColor: AppColors.mistTop,
           surfaceTintColor: Colors.transparent,
@@ -249,7 +251,7 @@ class _WordCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Container(
           padding: const EdgeInsets.fromLTRB(16, 14, 8, 28),
@@ -340,7 +342,7 @@ class _QuestionView extends StatelessWidget {
     final color = levelColor(q.word.level);
     final pickWord = q.kind == QuizKind.word;
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Text(switch (q.kind) {
           QuizKind.meaning => 'Pick the meaning',
@@ -570,11 +572,8 @@ class _Result extends StatelessWidget {
     );
     if (forgotten == null) return score;
     return ListView(
-      padding: const EdgeInsets.only(bottom: 12),
-      children: [
-        score,
-        ForgetList(words: words, forgotten: forgotten),
-      ],
+      padding: const EdgeInsets.only(bottom: NotesButton.space),
+      children: [score, ...forgetRows(words, forgotten)],
     );
   }
 }

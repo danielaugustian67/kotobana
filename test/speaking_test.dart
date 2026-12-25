@@ -41,6 +41,7 @@ void main() {
     WidgetTester tester,
     Future<String> Function() listen, {
     Future<void> Function()? stop,
+    void Function(int tried, int said)? onProgress,
   }) async {
     final popped = <double?>[];
     await tester.pumpWidget(
@@ -55,6 +56,7 @@ void main() {
                     speak: (_, {slow = false}) async {},
                     listen: listen,
                     stop: stop ?? () async {},
+                    onProgress: onProgress,
                   ),
                 ),
               ),
@@ -140,6 +142,17 @@ void main() {
     final popped = await open(tester, () async => '');
     await tapAndSettle(tester, find.text('Skip speaking'));
     expect(popped, [0.0]);
+  });
+
+  testWidgets('progress counts sentences spoken, not skipped ones, and each once', (tester) async {
+    final seen = <(int, int)>[];
+    final answers = ['あなたは先生です', '私は学生です'];
+    await open(tester, () async => answers.removeAt(0), onProgress: (tried, said) => seen.add((tried, said)));
+    await tapAndSettle(tester, find.bySemanticsLabel('Speak'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Speak'));
+    await tapAndSettle(tester, find.text('Next'));
+    await tapAndSettle(tester, find.text('Skip'));
+    expect(seen, [(1, 0), (1, 1)]);
   });
 
   testWidgets('closing before the result pops null', (tester) async {

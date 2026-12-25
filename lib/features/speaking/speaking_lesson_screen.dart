@@ -9,6 +9,7 @@ import '../grammar/grammar_data.dart';
 import '../grammar/grammar_lesson_screen.dart' show LessonComplete;
 import '../learn/learn_screen.dart' show levelColor;
 import '../listening/listening_data.dart';
+import '../notes/notes_view.dart';
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 import 'speaking_data.dart';
 
@@ -25,6 +26,7 @@ class SpeakingLessonScreen extends StatefulWidget {
     this.speak = speakJapanese,
     this.listen = listenJapanese,
     this.stop = stopListening,
+    this.onProgress,
   });
 
   final ListeningLesson lesson;
@@ -36,6 +38,9 @@ class SpeakingLessonScreen extends StatefulWidget {
   /// Ends [listen] early, when the user taps the mic again.
   final Future<void> Function() stop;
 
+  /// Called with the sentences tried and said right so far, so a practice closed early still counts.
+  final void Function(int tried, int said)? onProgress;
+
   @override
   State<SpeakingLessonScreen> createState() => _SpeakingLessonScreenState();
 }
@@ -44,6 +49,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
   List<GrammarExample> get _sentences => widget.lesson.sentences;
   var _step = 0;
   final _saidAt = <int>{}; // sentences said right; a set so going back and on does not count one twice
+  final _triedAt = <int>{}; // sentences the user spoke, right or not; skipped ones are left out
   var _listening = false;
   var _selfCheck = false; // no speech recognition on this device
   String? _heard;
@@ -74,7 +80,10 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
       setState(() {
         _heard = heard;
         if (_best == null || match.score > _best!.score) _best = match;
+        if (heard.isNotEmpty) _triedAt.add(_step);
+        if (match.passed) _saidAt.add(_step);
       });
+      widget.onProgress?.call(_triedAt.length, _said);
     } catch (_) {
       if (mounted) setState(() => _selfCheck = true);
     } finally {
@@ -87,8 +96,12 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
       Navigator.of(context).pop(_result);
       return;
     }
+    if (said) {
+      _triedAt.add(_step);
+      _saidAt.add(_step);
+      widget.onProgress?.call(_triedAt.length, _said);
+    }
     setState(() {
-      if (said || (_best?.passed ?? false)) _saidAt.add(_step);
       _step++;
       _heard = null;
       _best = null;
@@ -119,6 +132,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
       },
       child: Scaffold(
         backgroundColor: AppColors.mistTop,
+        floatingActionButton: const NotesButton(),
         appBar: AppBar(
           backgroundColor: AppColors.mistTop,
           surfaceTintColor: Colors.transparent,
@@ -211,7 +225,7 @@ class _SpeakingLessonScreenState extends State<SpeakingLessonScreen> {
   Widget _sentence(GrammarExample s, Color color) {
     final best = _best;
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Text(
           '${_step + 1} / ${_sentences.length} · Say it in Japanese',

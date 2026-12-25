@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/services.dart' show ByteData, rootBundle;
 
+import '../dictionary/normalize.dart' show katakanaToHiragana;
 import '../grammar/furigana.dart';
 import '../grammar/grammar_data.dart';
 import '../listening/listening_data.dart';
@@ -198,6 +199,7 @@ List<CheckQuestion> buildGoalCheck(
         w.word,
         w.meaning,
         levelWords.map((x) => x.meaning),
+        reading: w.reading,
         hint: meaningHint(w.meaning),
         word: w,
       ),
@@ -217,7 +219,8 @@ List<CheckQuestion> buildGoalCheck(
         p.meaning,
         levelPoints.map((x) => x.meaning),
         // No English: the example's translation can contain the meaning asked ("who").
-        hint: 'Example: ${plainOf(p.examples.first.ja)} (${chunkTextsOf(p.examples.first.romaji).join(' ')})',
+        hint:
+            'Example: ${inlineReadings(chunkTextsOf(p.examples.first.ja).join())} (${chunkTextsOf(p.examples.first.romaji).join(' ')})',
       ),
   ]..shuffle(random);
 }
@@ -233,6 +236,7 @@ CheckQuestion choiceQuestion(
   String? reading,
   String? hint,
   VocabWord? word,
+  Map<String, String> readings = const {},
 }) {
   final wrong =
       ({...pool}
@@ -250,6 +254,7 @@ CheckQuestion choiceQuestion(
     reading: reading,
     hint: hint,
     word: word,
+    readings: readings,
   );
 }
 
@@ -266,6 +271,7 @@ List<CheckQuestion> buildKanjiQuiz(
     for (final k in g.kanji) ...k.words.map((w) => w.$2),
     for (final k in levelKanji) ...k.examples.map((e) => e.$2),
   ];
+  final kanjiReadings = {for (final k in levelKanji) k.kanji: k.readings.join('・')};
   return [
     for (final k in g.kanji) ...[
       choiceQuestion(
@@ -274,6 +280,7 @@ List<CheckQuestion> buildKanjiQuiz(
         k.kanji,
         k.meaning,
         levelGoalKanji.map((x) => x.meaning),
+        reading: kanjiReadings[k.kanji],
         hint: 'You saw it in: ${k.words.map((w) => _seenWord(w, k.meaning)).join(', ')}.',
       ),
       choiceQuestion(
@@ -283,6 +290,7 @@ List<CheckQuestion> buildKanjiQuiz(
         k.kanji,
         // Another kanji with the same meaning would be a second right answer.
         levelGoalKanji.where((x) => x.meaning != k.meaning).map((x) => x.kanji),
+        readings: kanjiReadings,
         hint: 'You saw it in words read: ${k.words.map((w) => '${w.$2} (${toRomaji(w.$2)})').join(', ')}.',
       ),
       choiceQuestion(
@@ -298,11 +306,11 @@ List<CheckQuestion> buildKanjiQuiz(
   ]..shuffle(random);
 }
 
-/// A theme word with its romaji, unless the romaji spells the kanji's [meaning] (碁 "go" means go).
+/// A theme word with its hiragana and romaji; no romaji when it spells the kanji's [meaning] (碁 "go" means go).
 String _seenWord((String, String) w, String meaning) {
   final romaji = toRomaji(w.$2);
   final says = RegExp('\\b${RegExp.escape(meaning)}\\b', caseSensitive: false).hasMatch(romaji);
-  return says ? w.$1 : '${w.$1} ($romaji)';
+  return says ? '${w.$1}（${w.$2}）' : '${w.$1}（${w.$2}, $romaji）';
 }
 
 /// How each kanji of [word] can be read, to put together into [reading]. When one kanji's own reading already is
@@ -313,10 +321,10 @@ String _readingHint(String word, String reading, List<KanjiEntry> levelKanji) {
   for (final c in word.split('').where((c) => RegExp(r'[一-鿿]').hasMatch(c))) {
     final e = levelKanji.where((k) => k.kanji == c).firstOrNull;
     final sounds = {
-      for (final r in [...?e?.on, ...?e?.kun]) toRomaji(r.replaceAll(RegExp(r'[.\-]'), '')),
+      for (final r in [...?e?.on, ...?e?.kun]) katakanaToHiragana(r.replaceAll(RegExp(r'[.\-]'), '')),
     };
-    if (e == null || sounds.contains(answer)) return firstSoundHint(reading);
-    parts.add('$c can be read ${sounds.take(4).join(', ')}');
+    if (e == null || sounds.any((s) => s.contains(reading) || toRomaji(s) == answer)) return firstSoundHint(reading);
+    parts.add('$c can be read ${sounds.take(4).map((s) => '$s (${toRomaji(s)})').join(', ')}');
   }
   return parts.isEmpty ? firstSoundHint(reading) : '${parts.join('; ')}. Put the right sounds together.';
 }

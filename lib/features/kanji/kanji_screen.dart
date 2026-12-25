@@ -240,10 +240,21 @@ class _KanjiTile extends StatelessWidget {
         child: Stack(
           children: [
             Center(
-              child: Text(
-                entry.kanji,
-                locale: const Locale('ja'),
-                style: GoogleFonts.notoSerifJp(fontSize: 26, color: AppColors.ink),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    entry.readings.firstOrNull ?? '',
+                    locale: const Locale('ja'),
+                    maxLines: 1,
+                    style: TextStyle(fontSize: 11, height: 1.2, color: AppColors.muted),
+                  ),
+                  Text(
+                    entry.kanji,
+                    locale: const Locale('ja'),
+                    style: GoogleFonts.notoSerifJp(fontSize: 26, height: 1.25, color: AppColors.ink),
+                  ),
+                ],
               ),
             ),
             if (written)

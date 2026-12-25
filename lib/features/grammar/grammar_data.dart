@@ -3,6 +3,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/services.dart' show ByteData, rootBundle;
 
+import 'furigana.dart' show inlineReadings;
+
 /// One run of text; [reading] is its hiragana when [text] is kanji (`{写真|しゃしん}`), null otherwise.
 class Ruby {
   const Ruby(this.text, [this.reading]);
@@ -240,7 +242,7 @@ String grammarHint(GrammarQuestion q) {
     case GrammarQuizKind.order:
       return '$means The first word is "${q.example!.romaji.trim().split(RegExp(r'[\s/]+')).first}".';
     case GrammarQuizKind.meaning:
-      return 'It uses ${plainOf(p.pattern)}, which means "${p.meaning}".';
+      return 'It uses ${inlineReadings(p.pattern)}, which means "${p.meaning}".';
   }
 }
 

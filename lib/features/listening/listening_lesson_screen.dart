@@ -11,6 +11,7 @@ import '../grammar/furigana.dart';
 import '../grammar/grammar_data.dart';
 import '../grammar/grammar_lesson_screen.dart' show AnswerTile, LessonComplete;
 import '../learn/learn_screen.dart' show levelColor;
+import '../notes/notes_view.dart';
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 import 'listening_data.dart';
 
@@ -23,6 +24,7 @@ class ListeningLessonScreen extends StatefulWidget {
     required this.levelSentences,
     this.speak = speakJapanese,
     this.random,
+    this.onProgress,
   });
 
   final ListeningLesson lesson;
@@ -31,6 +33,9 @@ class ListeningLessonScreen extends StatefulWidget {
   final List<GrammarExample> levelSentences;
   final Future<void> Function(String kana, {bool slow}) speak;
   final math.Random? random;
+
+  /// Called after each answer with the totals so far, so a practice closed early still counts.
+  final void Function(int answered, int correct)? onProgress;
 
   @override
   State<ListeningLessonScreen> createState() => _ListeningLessonScreenState();
@@ -64,10 +69,13 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
     }
   }
 
-  void _pick(int i) => setState(() {
-    _picks[_step] = i;
-    if (i == _quiz[_step].answer) _correct++;
-  });
+  void _pick(int i) {
+    setState(() {
+      _picks[_step] = i;
+      if (i == _quiz[_step].answer) _correct++;
+    });
+    widget.onProgress?.call(_picks.length, _correct);
+  }
 
   void _next() {
     if (_done) {
@@ -94,6 +102,7 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
       },
       child: Scaffold(
         backgroundColor: AppColors.mistTop,
+        floatingActionButton: const NotesButton(),
         appBar: AppBar(
           backgroundColor: AppColors.mistTop,
           surfaceTintColor: Colors.transparent,
@@ -165,7 +174,7 @@ class _ListeningLessonScreenState extends State<ListeningLessonScreen> {
   Widget _question(ListeningQuestion q, Color color) {
     final answered = _picked != null;
     return ListView(
-      padding: const EdgeInsets.fromLTRB(22, 12, 22, 12),
+      padding: const EdgeInsets.fromLTRB(22, 12, 22, NotesButton.space),
       children: [
         Text(
           '${_step + 1} / ${_quiz.length} · Listen and pick the meaning',

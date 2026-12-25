@@ -110,7 +110,7 @@ void main() {
     expect(check.questions.map((q) => q.word).toSet(), {n5[0], n5[1]});
   });
 
-  testWidgets('a finished practice counts its answers for XP; one left early does not', (tester) async {
+  testWidgets('a practice left early counts the answers given for XP; one left unanswered does not', (tester) async {
     final stats = DailyStats();
     await pump(
       tester,
@@ -127,10 +127,49 @@ void main() {
     expect(await stats.load(), isEmpty);
     await tester.tap(find.text('Practice'));
     await tester.pumpAndSettle();
-    navigator.pop(0.5);
+    final q = tester.widget<GoalCheckScreen>(find.byType(GoalCheckScreen)).questions.first;
+    await tester.ensureVisible(find.text(q.options[q.answer]));
+    await tester.tap(find.text(q.options[q.answer]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Close check'));
     await tester.pumpAndSettle();
     final day = (await stats.load()).values.single;
-    expect((day.answered, day.correct, day.xp), (2, 1, 1));
+    expect((day.answered, day.correct, day.xp), (1, 1, 1));
+  });
+
+  testWidgets('Practice asks how many questions and remembers the pick', (tester) async {
+    List<CheckQuestion> asked() => tester.widget<GoalCheckScreen>(find.byType(GoalCheckScreen)).questions;
+    bool selected(String label) => tester.widget<ChoiceChip>(find.widgetWithText(ChoiceChip, label)).selected;
+    await pump(
+      tester,
+      stored: {
+        'forgotten_words': cards([for (final w in n5.take(25)) (wordKey(w), w.meaning)]),
+      },
+    );
+    await tester.tap(find.text('Practice'));
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(ChoiceChip, '50'), findsNothing, reason: 'only 25 words');
+    expect(selected('10'), isTrue);
+    await tester.tap(find.text('All'));
+    await tester.pumpAndSettle();
+    expect(asked().length, 25);
+    await tester.tap(find.byTooltip('Close check'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Practice'));
+    await tester.pumpAndSettle();
+    expect(selected('All'), isTrue);
+    await tester.tap(find.widgetWithText(ChoiceChip, '20'));
+    await tester.pumpAndSettle();
+    expect(asked().length, 20);
+    await tester.tap(find.byTooltip('Close check'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Practice'));
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+    expect(find.byType(GoalCheckScreen), findsNothing, reason: 'dismissing the question starts nothing');
   });
 
   testWidgets('See list removes a word', (tester) async {
@@ -330,6 +369,8 @@ void main() {
         },
       );
       await tester.scrollUntilVisible(find.text('Collection'), 200);
+      await tester.ensureVisible(find.text('Collection')); // the Word of the Day above it varies in height
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Collection'));
       await tester.pumpAndSettle();
       expect(find.text('w$id'), findsOneWidget);

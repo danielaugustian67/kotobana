@@ -122,10 +122,18 @@ ListeningLesson sentencePractice(List<GrammarExample> sentences, math.Random ran
 /// "What does this pattern mean?" for up to [n] of [points].
 List<CheckQuestion> grammarPractice(List<GrammarPoint> points, LevelData data, math.Random random, {int n = 10}) => [
   for (final p in _some(points, random, n))
-    choiceQuestion(random, 'What does this pattern mean?', inlineReadings(p.pattern), p.meaning, [
-      for (final x in data.points)
-        if (x.level == p.level) x.meaning,
-    ], hint: 'Example: ${plainOf(p.examples.first.ja)} (${chunkTextsOf(p.examples.first.romaji).join(' ')})'),
+    choiceQuestion(
+      random,
+      'What does this pattern mean?',
+      inlineReadings(p.pattern),
+      p.meaning,
+      [
+        for (final x in data.points)
+          if (x.level == p.level) x.meaning,
+      ],
+      hint:
+          'Example: ${inlineReadings(chunkTextsOf(p.examples.first.ja).join())} (${chunkTextsOf(p.examples.first.romaji).join(' ')})',
+    ),
 ];
 
 /// The words on the forgotten list; one the data lacks (marked in the dictionary) comes as level 0 with its saved meaning.

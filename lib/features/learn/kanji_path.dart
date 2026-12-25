@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../dictionary/normalize.dart' show katakanaToHiragana;
+
 /// One JLPT kanji from assets/data/kanji.json (built by tool/build_kanji_asset.py).
 class KanjiEntry {
   const KanjiEntry(this.kanji, this.level, this.examples, [this.on = const [], this.kun = const []]);
@@ -14,6 +16,11 @@ class KanjiEntry {
   /// On'yomi in katakana and kun'yomi in hiragana (`.` before okurigana), from KANJIDIC2.
   final List<String> on;
   final List<String> kun;
+
+  /// Its first on'yomi and first kun'yomi in hiragana, to show with the kanji: 日 → にち, ひ.
+  List<String> get readings => {
+    for (final r in [...on.take(1), ...kun.take(1)]) katakanaToHiragana(r.replaceAll(RegExp(r'[.\-]'), '')),
+  }.toList();
 
   static List<KanjiEntry> parse(String json) => [
     for (final row in jsonDecode(json) as List)

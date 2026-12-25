@@ -10,6 +10,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/widgets/pressable.dart';
 import '../learn/kanji_path.dart' show KanjiEntry;
 import '../learn/learn_screen.dart' show levelColor;
+import '../notes/notes_view.dart';
 import '../vocab/romaji.dart';
 import '../vocab/vocab_lesson_screen.dart' show speakJapanese;
 import 'kanji_writing.dart';
@@ -143,6 +144,7 @@ class _KanjiPracticeScreenState extends State<KanjiPracticeScreen> with SingleTi
     final passed = score?.passed ?? false;
     return Scaffold(
       backgroundColor: AppColors.mistTop,
+      floatingActionButton: const NotesButton(),
       appBar: AppBar(
         backgroundColor: AppColors.mistTop,
         surfaceTintColor: Colors.transparent,

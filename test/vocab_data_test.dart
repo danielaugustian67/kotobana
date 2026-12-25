@@ -25,6 +25,15 @@ void main() {
     expect(n5.keys.where((k) => k.startsWith('見る 観る')), isEmpty);
   });
 
+  test('every word has its reading in kana', () {
+    final kana = RegExp(r'^[ぁ-ゟ゠-ヿ ]+$'); // a space between two readings: じゅう とお
+    final bad = [
+      for (final w in VocabWord.parse(File('assets/data/vocab.json').readAsStringSync()))
+        if (!kana.hasMatch(w.reading)) '${w.word}: ${w.reading}',
+    ];
+    expect(bad, isEmpty);
+  });
+
   test('parse reads [word, reading, level, meaning] rows', () {
     final w = VocabWord.parse('[["会う","あう",5,"to meet"]]').single;
     expect((w.word, w.reading, w.level, w.meaning), ('会う', 'あう', 5, 'to meet'));
